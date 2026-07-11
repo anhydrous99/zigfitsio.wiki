@@ -1,0 +1,648 @@
+{
+  "abiFunctionCount": 89,
+  "files": [
+    {
+      "path": "API-Reference.md",
+      "sha256": "822c96d38daf2e57050ab7d54e41928f5f130c5abe5a7bea95cf68946ce04ed1"
+    },
+    {
+      "path": "Home.md",
+      "sha256": "387db0a7f92486265a5be045f6282e22992ae1f6b714968eec22257816591f15"
+    },
+    {
+      "path": "Python-API-Low-Level.md",
+      "sha256": "3bff755303daa4b76ef975b8e2c5a3bd7bf9f10cd2c1392b0cd12606ca4db880"
+    },
+    {
+      "path": "Python-API.md",
+      "sha256": "d50bbbfe63986c506cb3eec982a26b1bd800c90759e99c8379f9c3c956237734"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Class.AsciiTableHDU.md",
+      "sha256": "a4cffa99772892a73263996c98ea55ac0173cd8794c8895f9a0c5de8c1ea767b"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Class.BaseHDU.md",
+      "sha256": "8555b7f167da1c36d09e2ca1276f295861f03043541afbfe6281d7cae4192b5c"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Class.BinTableHDU.md",
+      "sha256": "168f3fda9104f720caa1d866cf538b3561d2cfeab97bd659ebb0108a5b833b5e"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Class.Column.md",
+      "sha256": "21d1cfab586cf25f45672fe48533cb888e4447b1e6736c21e3975be161714aec"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Class.CompImageHDU.md",
+      "sha256": "cb4a5d3512dfeea14862fdc4d01fd73ecd817aed0aff00bc97923ab826333adf"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Class.Finding.md",
+      "sha256": "54c35f3ee1d3dc0f9963d1f76943c84a82f1c0787533e3c114304026256c414e"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Class.FitsArray.md",
+      "sha256": "cf2ab4838e28d3a28becde8ac5529fdb50d1b34c7bed86417c9ab3b4ea72682f"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Class.FitsCompressError.md",
+      "sha256": "763651ff0a5f22c24dbb6f8b83df041a2ffc8a776836ff45a95161b2d08d1cab"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Class.FitsError.md",
+      "sha256": "e416f58567e2daf7de9c59acb456c453f9a14e1b2afdb5e08df523dee08b39ef"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Class.FitsHeaderError.md",
+      "sha256": "de9a47d4c81ef016e16989ac1b53ef13705e6b175da4e3c2a31fc394d7665cb4"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Class.FitsIOError.md",
+      "sha256": "dbd12999d5f5f4c526f5629ec112f4966c7583764eb582e68be849e7b3a935ec"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Class.FitsMemoryError.md",
+      "sha256": "80c0b17368d91702e72ac459a10d46c5665d0fab50828d616004477016ab5e8c"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Class.FitsOverflowError.md",
+      "sha256": "78a3f7afe3e0d70decb1264f2375a578db64e5cda150e42b4c343e37a89d0824"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Class.FitsStructError.md",
+      "sha256": "b33b9ba81d3b322885f6d6bf78fad43a6819955b6e5dadc815144efb7586cc08"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Class.FitsTableError.md",
+      "sha256": "2646751434e881e84ef044ff05837b5f4d6ad7d76636a37deb758893431c114a"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Class.FitsTypeError.md",
+      "sha256": "163b49ed1345f739fcde252914eb4721a1362cbf8fe63537c6dc9b779e8958b5"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Class.FitsWcsError.md",
+      "sha256": "b8ef7bebb7b0bc47d4b64b1cc3ce992ed7f5213794b04eef2457535843c6448b"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Class.HDUList.md",
+      "sha256": "3bcb49dff4db9fb50d0e98976e5bfc2ac826d941d1bb67641161e1f3145d6d75"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Class.Header.md",
+      "sha256": "4cb0d3e5ac35ba535d784fa55c0a2bb1686d01adf809d4137bfa1d2354c002a2"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Class.ImageHDU.md",
+      "sha256": "91ed50beddcd922d5e661d3b6cdc75fb283b3fb5baa8cb287120a8305c3c3ddf"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Class.KeywordNotFound.md",
+      "sha256": "652f42fb42adb2473fa4019d80c4ba2e9c775b1e48319c3e4829f692c679ea62"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Class.NotSupportedError.md",
+      "sha256": "b2013609e355636b321767e08038c01fad95a04b5b67f6d753b59e8889c3bb03"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Class.PrimaryHDU.md",
+      "sha256": "348c46bfa17d70ca53bb2d3e559aa77626d56b92ec1da425d34d06434aaf713f"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Class.TableData.md",
+      "sha256": "758bcaa0ac25c75b745a27c4101de60a4bb0fd0535071270c2514246c7286b66"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Class.TableHDU.md",
+      "sha256": "bb2b76b8e35bc4824aad497665fede85e83d1d4151bc0fc278f89c6d23a88d8a"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Function.asFitsArray.md",
+      "sha256": "f70dba85171b6dcbc1fcfd6696a776a52d2c4f6dd9ecd15c433f8a11c3b27e9a"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Function.fromBytes.md",
+      "sha256": "86adc08c6e68be26e406148eac000898b15f0f0ff53d214ca4d137840f376cdc"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Function.getData.md",
+      "sha256": "e7f0efa487825967d665ef1ad571aca4be1198583bbf3431f95a9ae18e11cd2e"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Function.getHeader.md",
+      "sha256": "aac05d9a86f7d1ca69191ab196ebbe1538c8747a8e9d3dec310492d868f3f522"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Function.getVal.md",
+      "sha256": "7347fdaf60bf5548292b7d83786a21d19eeb5339f99b649d853c33049e10faf2"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Function.imageFromArray.md",
+      "sha256": "df766885201fdf55eec3779cdfaf41905959133ce922a31b48668642e9d93d98"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Function.inferTform.md",
+      "sha256": "99d4e5098e1ce2fc7d71a1ece78912f8585dd4c30b8b86a54c72a99452644287"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Function.open.md",
+      "sha256": "b569825f041c5faec3ed1c98fba54ff68f79894a54728457b53875ecd34827d5"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Function.parseCard.md",
+      "sha256": "39addd987dbc94ca1ea589a6c7a664168017aabb1fd4825f588244e401af5379"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Function.parseCards.md",
+      "sha256": "b5da05405d705dde58ed62523f2876036bb2c0b176c8948edb4645ed214e00ca"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Function.parseValueComment.md",
+      "sha256": "7b3f5348b57c02c245f905de1fec3ae2861d34b3b8cc38e4bde8ed074f93dc98"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Function.ready.md",
+      "sha256": "6326c892e87df66f1a3b45aae9b1e205894396220546d7b7b59aabe5ce22cd39"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Function.tableFromArrays.md",
+      "sha256": "2e1a3e2aa56d71543f7306ce2560ef66255ed6689d657e5a221509c82d41eaf6"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Function.verify.md",
+      "sha256": "1ef4b528311fb4514786219dc38a0120195ea6a62388e0468f539efe414b86aa"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Function.wrapCommentary.md",
+      "sha256": "53557243fb148688464685896cc35812c1f091c98221fea7e92ef6b494ee7d9b"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Function.writeTo.md",
+      "sha256": "346a4c9a0e262c37264b99d78ca2e5ce0b79a6ccca2e4a40d3c87ae1700b98f6"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Interface.CardRec.md",
+      "sha256": "bf57ea8218b642ee314450e68e2e5b437a6f14542ec470923bc29e62a8127401"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Interface.ColumnOptions.md",
+      "sha256": "5da3f39a9d1ae0857f1d7863e5eb22cfd52aec980c61af378922b0989fa1e061"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Interface.CommentaryView.md",
+      "sha256": "246b45962555ffc3f3a8418e24a5bedaa20e54b75e3fd7c91c040b064987511b"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Interface.CompImageHDUOptions.md",
+      "sha256": "f544c17d1096a2f6a5b17f0d4dafb6d69284d5f6346ba6904a36207ac5840fd5"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Interface.ComplexColumn.md",
+      "sha256": "42ea633ed375e717e2070186ba891aba24c79097c587b3fd0f17c0ba67f214a5"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Interface.FromColumnsOptions.md",
+      "sha256": "f99d92c25b3dbaf5808fc54e03780c8ab91637445833c32991c0e94bcae4d359"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Interface.HDUOptions.md",
+      "sha256": "33201531902d1adab69032d6455eedbbe37b3c14d4056833fe66f7f063a37393"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Interface.ImageFromArrayOptions.md",
+      "sha256": "2235e7f141240a54cfc418f8a5d60662e4d94930db5a79651a6cd2a88c18117b"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Interface.ImageHDUOptions.md",
+      "sha256": "40abb52851fcd3418da2114cb4f197beccb84200d7a65db13998d08f42936001"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Interface.NumericColumn.md",
+      "sha256": "9be81a1b6fb6b036579508475d0d00508f66955b0b52fe32aa0016a0fb0e8ba2"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Interface.StringColumn.md",
+      "sha256": "bf082cf0ba1aaea3ae7115ee8f76749dbc63d9e1df4e0510336344879a1d2f57"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Interface.TableFromArraysOptions.md",
+      "sha256": "ca96514851b5b4932339291d9ea16e2709b86990b340c638b34d71849f9b198e"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Interface.TableHDUOptions.md",
+      "sha256": "bd3ecf3b76a4f24fb26e97cc0f8f036cb542b531c0290f85adb17cd7ffd0b004"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Interface.VlaColumn.md",
+      "sha256": "8205321922b5552488ebf0c2cf0f368d751535f6fbea08669874d8a117b77824"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Namespace.dtypes.md",
+      "sha256": "11d89958e007c1f297b84e3d64123fc490c4bc190988f520dbefecde04e9782f"
+    },
+    {
+      "path": "TypeScript-API-High-Level.Namespace.loader.md",
+      "sha256": "dd1d06b361618f7c7bdefc92c9b3330ce2a01c41a44fc5bbc2b8ecc30f80ef5a"
+    },
+    {
+      "path": "TypeScript-API-High-Level.TypeAlias.AnyHDU.md",
+      "sha256": "fcdd81bab5a925a4d2b3e5bdde0fea4c7d8afd76b619f61c746c528e07fa8183"
+    },
+    {
+      "path": "TypeScript-API-High-Level.TypeAlias.ColumnArray.md",
+      "sha256": "2b3f7b0500627abf765c9c6a5301b98ed9dd701aee4937a86a89b556a4ee4828"
+    },
+    {
+      "path": "TypeScript-API-High-Level.TypeAlias.ColumnData.md",
+      "sha256": "5a6c6c74eb672161bfc1c1857156fd046ac3b06399516f3b200e6919184c3afb"
+    },
+    {
+      "path": "TypeScript-API-High-Level.TypeAlias.ColumnKind.md",
+      "sha256": "9bf752931e1b801c4edbd335f9749e6b79530fc502804e1e7bcc77558757e502"
+    },
+    {
+      "path": "TypeScript-API-High-Level.TypeAlias.ColumnShape.md",
+      "sha256": "7733ae85eec873d48feda2188b94f1c55970be0ade700cefa6583ac2384003ee"
+    },
+    {
+      "path": "TypeScript-API-High-Level.TypeAlias.ColumnValues.md",
+      "sha256": "674f460e8bb295ca8776480860e93450d529f9894462dcb4460335288c713061"
+    },
+    {
+      "path": "TypeScript-API-High-Level.TypeAlias.Dtype.md",
+      "sha256": "f72b2abff789ae276bbe16dc33b74a098449f21d7b854fecdf41b68403e2ea40"
+    },
+    {
+      "path": "TypeScript-API-High-Level.TypeAlias.ElementOf.md",
+      "sha256": "242c00af20b5ac7516248236100223dde35321af62a53395ebc915e1aef7d62b"
+    },
+    {
+      "path": "TypeScript-API-High-Level.TypeAlias.HDUData.md",
+      "sha256": "62083d3eb4a7f1dafb08c2b4d9ac530a48144260e93e52c52fb3b80f5332dd6a"
+    },
+    {
+      "path": "TypeScript-API-High-Level.TypeAlias.HDUKind.md",
+      "sha256": "904348b6a521a659e31bdabfc6d33f167b1bc5820769e19c69f474b1e99ebba8"
+    },
+    {
+      "path": "TypeScript-API-High-Level.TypeAlias.HeaderValue.md",
+      "sha256": "d83506fc76a74c4b65835b1475e68d84f5727462df300f580e90f3d23845c7f1"
+    },
+    {
+      "path": "TypeScript-API-High-Level.TypeAlias.OpenMode.md",
+      "sha256": "c91f27e88eaa67e76730b1200907ea336d051606b3d7388ab02626f4ba0dae81"
+    },
+    {
+      "path": "TypeScript-API-High-Level.TypeAlias.Row.md",
+      "sha256": "f8aed56ebaeb9258ee767b2487a79e878f73543f111116372d2ceb2823d404d5"
+    },
+    {
+      "path": "TypeScript-API-High-Level.TypeAlias.RowCell.md",
+      "sha256": "bdfb25a1473d3dda5be1d2e923da8b5f029b4f4ece88ce7fe3bcc9aea749a14a"
+    },
+    {
+      "path": "TypeScript-API-High-Level.TypeAlias.TypedArray.md",
+      "sha256": "81491a28385601408f8a8073d6069d88a31a2faaf63d17606558460ab16f344f"
+    },
+    {
+      "path": "TypeScript-API-High-Level.dtypes.Function.allocDtype.md",
+      "sha256": "0b6ce9b91c477e449930b855f44d5fd770083d9b2176d8b2e409261b06eeab67"
+    },
+    {
+      "path": "TypeScript-API-High-Level.dtypes.Function.binElemDtype.md",
+      "sha256": "763cbb64a7dcdb4960f91afd531546e940430f5bf40dac8d4b3b0e00fa197c50"
+    },
+    {
+      "path": "TypeScript-API-High-Level.dtypes.Function.bitpixToDtype.md",
+      "sha256": "e26bd8b80b5414e251dcc32c216c48a0099c5df3846c8b888e7e63cb84b27ed8"
+    },
+    {
+      "path": "TypeScript-API-High-Level.dtypes.Function.dtypeOf.md",
+      "sha256": "46ed29eff8dae190c3fe889c6310580397fe4900375bda7fd20e83cc4bf4ca62"
+    },
+    {
+      "path": "TypeScript-API-High-Level.dtypes.Function.dtypeToBitpix.md",
+      "sha256": "e480955cc95572d3bae103f19cf8e15f19a476ff0fabdcefb5d6efab73d6cb9c"
+    },
+    {
+      "path": "TypeScript-API-High-Level.dtypes.Function.isComplexDtype.md",
+      "sha256": "a9a88a69fbe1834775979d659bfd2bd0be6fb565941f3ba41d1fa578e5506c7a"
+    },
+    {
+      "path": "TypeScript-API-High-Level.dtypes.Function.isIntegerDtype.md",
+      "sha256": "ad8ed3d9b11ac38b99333f2ebca1ac057f5724ef435e6554f5ccc48cb9c845a0"
+    },
+    {
+      "path": "TypeScript-API-High-Level.dtypes.Function.isUnsignedDtype.md",
+      "sha256": "cf1fa5ea0d1a6468aab102eaceec2f8da1c8476db2dce8dc3905015dcceb3ed3"
+    },
+    {
+      "path": "TypeScript-API-High-Level.dtypes.Function.itemBytes.md",
+      "sha256": "3cf091a739891b28d52d8861162238d594c4f3b48d2e1f065427a3e1d66ddda3"
+    },
+    {
+      "path": "TypeScript-API-High-Level.dtypes.Function.unsignedColDtype.md",
+      "sha256": "9c69c7324679ad15422244463a2263fe856763890a5b9481ace2cb79e3d1cb77"
+    },
+    {
+      "path": "TypeScript-API-High-Level.dtypes.Function.unsignedColTzero.md",
+      "sha256": "f1f53d08e5fd6979374d2bb15c7c653e9092d616d92d9cddc76ec533a62b6e0d"
+    },
+    {
+      "path": "TypeScript-API-High-Level.dtypes.Function.unsignedImgPlan.md",
+      "sha256": "fcf06fd82db34c1b164018b976c62930bd7b75962d75586c590ab066334f66f5"
+    },
+    {
+      "path": "TypeScript-API-High-Level.dtypes.Function.usesBigInt.md",
+      "sha256": "606649b29349d385c052977489f5c2f7b973f3e2089078bc0992c85e10f3ddca"
+    },
+    {
+      "path": "TypeScript-API-High-Level.dtypes.Function.zfCode.md",
+      "sha256": "23ebd9b20186605fcfd3d77acce0a2149081f61285ec7615532543fb57bd98c5"
+    },
+    {
+      "path": "TypeScript-API-High-Level.dtypes.Function.zfToDtype.md",
+      "sha256": "e99793c0e166aeaea620a8a739e6b76e384ba9e84e3dd692c61065fea4761004"
+    },
+    {
+      "path": "TypeScript-API-High-Level.dtypes.Interface.UnsignedImgPlan.md",
+      "sha256": "65165012f50805a9502e131fc1ac1f92b82c8f0f3d494710fc2b9b96e4a91b77"
+    },
+    {
+      "path": "TypeScript-API-High-Level.dtypes.Variable.DTYPE_TO_TFORM.md",
+      "sha256": "a2acbfcb022f1a17254ea6492f04e3cfa22285f3f0db6dd51f2b6baa59af3af5"
+    },
+    {
+      "path": "TypeScript-API-High-Level.dtypes.Variable.UNSIGNED_BZERO.md",
+      "sha256": "2afe153ded98b62bfe338a7454daaf35812b9c34773798493c0aedb27cda0214"
+    },
+    {
+      "path": "TypeScript-API-High-Level.dtypes.Variable.UNSIGNED_DTYPE.md",
+      "sha256": "923742e991c3e0478b895b9ac3e7b27a9aeeaab390f47cee1e27852eaede8f86"
+    },
+    {
+      "path": "TypeScript-API-High-Level.dtypes.Variable.ZF_TO_TFORM.md",
+      "sha256": "52d12f19179823d7a670ba60743bb9d983ba0fefbccb92fd6c26ede05a373d0d"
+    },
+    {
+      "path": "TypeScript-API-High-Level.loader.Function.findWasm.md",
+      "sha256": "4987689cfaac3dc27b7ed5ded60b5fba0dcd3e8f308fbae52970860e8076fdab"
+    },
+    {
+      "path": "TypeScript-API-High-Level.loader.Function.wasmBytesSync.md",
+      "sha256": "144628291619014d1d9dd7dff1360c712b58a938be98952c2e7e86ec68c26c99"
+    },
+    {
+      "path": "TypeScript-API-High-Level.loader.Function.wasmSourceAsync.md",
+      "sha256": "3e30441c67b84dcafaa6d8401cf6d19c674ca421fa7734e8d20cafc2303f057d"
+    },
+    {
+      "path": "TypeScript-API-High-Level.md",
+      "sha256": "884b46ab0f5af6e1a4533f6b8caabe5383ce8c92853eebbcb13475b2d4b7bd74"
+    },
+    {
+      "path": "TypeScript-API-Low-Level-Prototypes.md",
+      "sha256": "836bc237e4686f0af0c2e2f837c78c18f8678b021404a37ea36cb73e54c52130"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Function.check.md",
+      "sha256": "88170e18d642e35a0d6164ad03bd91131000783690016d124deb5e91f203ee97"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Function.decodeColInfo.md",
+      "sha256": "33957f71ad122d3c056d1a3e83de52941fa2cee0dc709e0b0318ba833c811984"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Function.encodeOpenOpts.md",
+      "sha256": "19f315346601255b5eff19728e44c3ea34a47a49c6046a28fe79a51ca09222b7"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Function.encodeScaling.md",
+      "sha256": "a200d08750f73fa205a17bf529582697b13a48b18c5388259204612f4b48b11c"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Function.isReady.md",
+      "sha256": "c37bbf22fc99c61405bf02f7dd882e71b9f855a7fc009fe6c9a762b981558d3c"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Function.lastErrorMessage.md",
+      "sha256": "2666549fd2bef1bd6f4e35466b4459c6d633dfc3c81a06e00b649844baf74819"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Function.longArray.md",
+      "sha256": "439501144cc00fcef74405194e57749d7affd555a1f2339759b31e7c2db7eef9"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Function.newColInfoBuf.md",
+      "sha256": "ccbbe9c4467650c4d7105399200fffcb4697785adaa4811701310c63fb72fb08"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Function.newLongArray.md",
+      "sha256": "7c3e111db5a0bec48a9af5b24b4c41c0a611a3713700f5e651c85f7d70a23577"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Function.outF64.md",
+      "sha256": "6a6e29196415670832b1cf44639becfcc1ead731683452ae781de89c3e4f3bd3"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Function.outI32.md",
+      "sha256": "48b7b13cdfbe601156c103eec361ea4f6ecf9773a25fe0509ac17bd090ccc870"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Function.outI64.md",
+      "sha256": "8966e1429ca9385443dbd21e832b3486229e0bb53d0f7c75ce6757b508277e8b"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Function.outU64.md",
+      "sha256": "e475c43282b922a8ab21e055932eae2829b00415dbfbb0f30ae917df251ad09a"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Function.readLongAt.md",
+      "sha256": "7388ba0246a07847eda1b07130fe92e9025cb3cfc127c38154f7f98747a151fc"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Function.ready.md",
+      "sha256": "c7bd1549894e94f8062e79d8e5b013db3d6e708fdffb80702c7ddb0d9e24d38a"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Function.version.md",
+      "sha256": "5aaf16db65ff53a45b2c02ef39031cd3fd862e6a6c50c3682bff27fc1ac216fe"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Interface.ColInfo.md",
+      "sha256": "fe7d275ae333765087897be072bf99237fd98e03cf4d4ab669684db71bb83ec3"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Interface.OpenOptions.md",
+      "sha256": "42413b77af5804bfcab93c19848a4704251c40dc5030cc7f92e4a4b305bad5b7"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Interface.ReadyOptions.md",
+      "sha256": "071242c96603acc9883587236603d3d6d1c8cf1eb4e7c7a6937baf60a7ea03f3"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Interface.Scaling.md",
+      "sha256": "c77c382fb0b1de114b043b5063f4ba902b02b7560b732108615abbf39f5d94d6"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.TypeAlias.LongArray.md",
+      "sha256": "294b7bed2312300f5f84cd4626573fce9a2032fedbf52f22ffe06c07dbd93439"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.ASCII_TBL.md",
+      "sha256": "bb677f5b5b76bf7271716d54c6557c2402493319818ba694a27ad21f8ce75201"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.BINARY_TBL.md",
+      "sha256": "6190af14aa93651e052870943a8019539f2d58b1130611a6aaa13480c2acdf00"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.CREATE.md",
+      "sha256": "8536ffecccf866f8eb559df1e7009cf2ce310c5bdcf9086f36c61aa453c93ab2"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.HDU_ASCII_TABLE.md",
+      "sha256": "3dd51db1b0b07455189e4e9d8b01dcf35409ea004363068f192e5735d89788bf"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.HDU_BINARY_TABLE.md",
+      "sha256": "1094c1ad117694b059da14bae9802a1761776164b768e453ab97bd6c3366410f"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.HDU_IMAGE.md",
+      "sha256": "ac15ff15c51fdcc861dfc149293a99b541967eaf3ef056fbf24c1ad3f9b960c5"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.HDU_PRIMARY.md",
+      "sha256": "e0063b9109f67c7ac2c3d039385e7c49ff6c975feb7178fe9000c447521ece1d"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.HDU_RANDOM_GROUPS.md",
+      "sha256": "52d43b454a10612714452fb93ce2cc971a399964a9fff9cbf1d51355aa15569a"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.LONG_BYTES.md",
+      "sha256": "10109adfabb52956e93cc858fc889023fc1df26d3a84ad7a022e7e8461c0f928"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.PROTOS.md",
+      "sha256": "819b7ad1cdfc41fad37011ecf4aaf5376852c5a9a42717e392781f1f0369cdbb"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.READONLY.md",
+      "sha256": "7da0db4ab0f204edec0b884f7f4ae5970797faa0482752ae6a9c6a220e21326a"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.READWRITE.md",
+      "sha256": "3617d93e7b8543e4b23d7a15749db0cb01e160b917085ab7454efc0bab6e22ba"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.VERSION.md",
+      "sha256": "754e194b5d93897c0adef34412013214f5e78c70d384c39fdc7d6eecfc56d4df"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.ZF_BIT.md",
+      "sha256": "8acf447d5f85605b6491c09fc0268baf47dca78197a670f207647eb43d1763de"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.ZF_BOOL.md",
+      "sha256": "9d3f094f273b336a7970f4c5ae2fbbbb58ced84481f3e13b0056e0ad598ace87"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.ZF_COMPLEX128.md",
+      "sha256": "acc6668e68212b86de8062b7b46fdfbad13d2678e183a2567e3196e72a80f962"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.ZF_COMPLEX64.md",
+      "sha256": "c1ad1eab23a7a609f7a733c72146220fd7e2b50896a8c0e64e7faef3d1f9fb3d"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.ZF_FLOAT32.md",
+      "sha256": "cd763b193949ae0da8bb9dfa8f74b0b0a7615867a867ea441cf46ab315d7c336"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.ZF_FLOAT64.md",
+      "sha256": "859e42f7bceabe3822452d84d249a17ca7bd1b5f015986cab3ca2d12f9c76b78"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.ZF_INT16.md",
+      "sha256": "a61fdebbea1a780c5523e1bb93d24907effdbd5c447fec3780c99dac777413d5"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.ZF_INT32.md",
+      "sha256": "02c08181a933519a2f7b9b12a6f21c3c53fc86a91a86674e932c882878c46aa2"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.ZF_INT64.md",
+      "sha256": "67c424fe8d852050a0024edc5e4588aaaedd7322c3c766a454c8afbe0aa87c1b"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.ZF_INT8.md",
+      "sha256": "1662e0826e7e3bf996d759a75c192e9d0b2b2f48b48fe7a7040242a9977b265e"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.ZF_STRING.md",
+      "sha256": "a349651bff08171cbb5138147f4f8b8870a3d7799f9d1042c11c8c591a74df61"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.ZF_UINT16.md",
+      "sha256": "51f2187dc8d5daaed670c3c175c9d762345b4849da64c433b4365a90eb5cd40e"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.ZF_UINT32.md",
+      "sha256": "f6108f1774ed2171982a472da8a9f4f5722b341f1b159d9a3f2d0e4a0ecd27fb"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.ZF_UINT64.md",
+      "sha256": "03b8ccfa151c8e462c3e616fbfa776bc2ed914611f608115789c951635506377"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.ZF_UINT8.md",
+      "sha256": "fd6cced31745c727c273c1e5ee086ab62fa05b37e318323ae65c30eab879d0ce"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.lib.md",
+      "sha256": "1f20ab349659f16b185eceb8813655564a6693e2d99dc79af7fc73184f44b032"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Variable.native.md",
+      "sha256": "367f33fc0cb4fafafe665df267cddcfde66268c7fd97d7700a0292d4ac546118"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.md",
+      "sha256": "df1382f43206f6478aa43d52c2f24dcc6af82b19e55d91d728d708387e4056f6"
+    },
+    {
+      "path": "TypeScript-API.md",
+      "sha256": "b4b9347274220380eb05694f09423eab66fa223bc7b01fbb7fc5f88646819c1c"
+    },
+    {
+      "path": "Zig-API.md",
+      "sha256": "89ba48de96ee0205798887e9f68a5353c306e4fb466e505d382aaf8131a74571"
+    },
+    {
+      "path": "_Footer.md",
+      "sha256": "b9717a55bd06530f989914aa6b63c4d2a1170920eac13335c8527f25b628ef85"
+    },
+    {
+      "path": "_Sidebar.md",
+      "sha256": "56bef29a09ad8f57e7e01c9f64b89378ff5bfc4bcc986cd56428991e3f5b978a"
+    }
+  ],
+  "languageSymbolCounts": {
+    "python": 289,
+    "typescript": 566,
+    "zig": 1212
+  },
+  "repository": "anhydrous99/zigfitsio",
+  "schemaVersion": 1,
+  "sha": "da0244d6bc346a1b777ecb55fd6ecd61b94feae4",
+  "tag": "v0.1.5",
+  "tools": {
+    "pythonRendererSchema": 1,
+    "typedoc": "0.28.20",
+    "zig": "0.16.0"
+  },
+  "version": "0.1.5"
+}
