@@ -1,8 +1,8 @@
-<!-- zigfitsio-api-reference: tag=v0.1.5 sha=da0244d6bc346a1b777ecb55fd6ecd61b94feae4; do not edit -->
+<!-- zigfitsio-api-reference: tag=v0.1.6 sha=b2b9158dc8de16be3d8ff0d10f016ae3b02fae74; do not edit -->
 
-# zigfitsio 0.1.5
+# zigfitsio 0.1.6
 
-> Generated from [`v0.1.5`](https://github.com/anhydrous99/zigfitsio/releases/tag/v0.1.5) at commit [`da0244d6bc346a1b777ecb55fd6ecd61b94feae4`](https://github.com/anhydrous99/zigfitsio/tree/da0244d6bc346a1b777ecb55fd6ecd61b94feae4). Do not edit this page manually.
+> Generated from [`v0.1.6`](https://github.com/anhydrous99/zigfitsio/releases/tag/v0.1.6) at commit [`b2b9158dc8de16be3d8ff0d10f016ae3b02fae74`](https://github.com/anhydrous99/zigfitsio/tree/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74). Do not edit this page manually.
 
 The Wiki contains the public API shipped in this release. Choose a language:
 

@@ -1,11 +1,11 @@
-<!-- zigfitsio-api-reference: tag=v0.1.5 sha=da0244d6bc346a1b777ecb55fd6ecd61b94feae4; do not edit -->
+<!-- zigfitsio-api-reference: tag=v0.1.6 sha=b2b9158dc8de16be3d8ff0d10f016ae3b02fae74; do not edit -->
 
 # Zig API Reference
 
 > Generated from `src/root.zig`; do not edit this page by hand.
 
-- Release: `v0.1.5`
-- Commit: `da0244d6bc346a1b777ecb55fd6ecd61b94feae4`
+- Release: `v0.1.6`
+- Commit: `b2b9158dc8de16be3d8ff0d10f016ae3b02fae74`
 - Public boundary: `src/root.zig`
 
 Only declarations reachable through the consumer import are listed. Source links are pinned to the release commit.
@@ -18,7 +18,7 @@ The library's typed error sets and `Error` union plus mapping helpers (FR-ERR-1/
 pub const errors = @import("errors.zig")
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L11)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L11)
 
 ### `errors.IoError`
 
@@ -28,7 +28,7 @@ Low-level byte source/sink and block-structure failures (§8).
 pub const IoError = error { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L11)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L11)
 
 #### `errors.IoError.EndOfStream`
 
@@ -38,7 +38,7 @@ _Error member._
 error.EndOfStream
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L12)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L12)
 
 #### `errors.IoError.ReadFailed`
 
@@ -48,7 +48,7 @@ _Error member._
 error.ReadFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L13)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L13)
 
 #### `errors.IoError.WriteFailed`
 
@@ -58,7 +58,7 @@ _Error member._
 error.WriteFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L14)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L14)
 
 #### `errors.IoError.SeekFailed`
 
@@ -68,7 +68,7 @@ _Error member._
 error.SeekFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L15)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L15)
 
 #### `errors.IoError.Unseekable`
 
@@ -78,7 +78,7 @@ _Error member._
 error.Unseekable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L16)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L16)
 
 #### `errors.IoError.NotWritable`
 
@@ -88,7 +88,7 @@ _Error member._
 error.NotWritable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L17)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L17)
 
 #### `errors.IoError.DeviceFull`
 
@@ -98,7 +98,7 @@ _Error member._
 error.DeviceFull
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L18)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L18)
 
 #### `errors.IoError.BlockMisaligned`
 
@@ -108,7 +108,7 @@ _Error member._
 error.BlockMisaligned
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L19)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L19)
 
 ### `errors.HeaderError`
 
@@ -118,7 +118,7 @@ Header/card syntax failures (§9).
 pub const HeaderError = error { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L23)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L23)
 
 #### `errors.HeaderError.NonAsciiInHeader`
 
@@ -128,7 +128,7 @@ _Error member._
 error.NonAsciiInHeader
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L24)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L24)
 
 #### `errors.HeaderError.BadKeywordName`
 
@@ -138,7 +138,7 @@ _Error member._
 error.BadKeywordName
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L25)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L25)
 
 #### `errors.HeaderError.BadValueSyntax`
 
@@ -148,7 +148,7 @@ _Error member._
 error.BadValueSyntax
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L26)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L26)
 
 #### `errors.HeaderError.UnterminatedString`
 
@@ -158,7 +158,7 @@ _Error member._
 error.UnterminatedString
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L27)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L27)
 
 #### `errors.HeaderError.MissingEnd`
 
@@ -168,7 +168,7 @@ _Error member._
 error.MissingEnd
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L28)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L28)
 
 #### `errors.HeaderError.BadContinue`
 
@@ -178,7 +178,7 @@ _Error member._
 error.BadContinue
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L29)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L29)
 
 #### `errors.HeaderError.CardOverflow`
 
@@ -188,7 +188,58 @@ _Error member._
 error.CardOverflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L30)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L30)
+
+### `errors.HeaderEditError`
+
+Logical snapshot/edit transaction failures. These are kept separate from physical card
+syntax so callers can distinguish a rejected staged operation from malformed FITS bytes.
+
+```zig
+pub const HeaderEditError = error { ... };
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L35)
+
+#### `errors.HeaderEditError.StructuralKeyword`
+
+_Error member._
+
+```zig
+error.StructuralKeyword
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L36)
+
+#### `errors.HeaderEditError.InvalidHeaderOperation`
+
+_Error member._
+
+```zig
+error.InvalidHeaderOperation
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L37)
+
+#### `errors.HeaderEditError.TransactionConflict`
+
+_Error member._
+
+```zig
+error.TransactionConflict
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L38)
+
+#### `errors.HeaderEditError.BufferTooSmall`
+
+_Error member._
+
+```zig
+error.BufferTooSmall
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L39)
 
 ### `errors.ValueError`
 
@@ -200,7 +251,7 @@ indicator with a blank value field is `ValueUndefined`.
 pub const ValueError = error { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L36)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L45)
 
 #### `errors.ValueError.WrongValueType`
 
@@ -210,7 +261,7 @@ _Error member._
 error.WrongValueType
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L37)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L46)
 
 #### `errors.ValueError.ValueUndefined`
 
@@ -220,7 +271,7 @@ _Error member._
 error.ValueUndefined
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L38)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L47)
 
 #### `errors.ValueError.KeywordNotFound`
 
@@ -230,7 +281,7 @@ _Error member._
 error.KeywordNotFound
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L39)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L48)
 
 ### `errors.StructError`
 
@@ -240,7 +291,7 @@ HDU structural failures: mandatory keyword presence/order/type, bad geometry (§
 pub const StructError = error { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L43)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L52)
 
 #### `errors.StructError.MissingRequiredKeyword`
 
@@ -250,7 +301,7 @@ _Error member._
 error.MissingRequiredKeyword
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L44)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L53)
 
 #### `errors.StructError.KeywordOrder`
 
@@ -260,7 +311,7 @@ _Error member._
 error.KeywordOrder
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L45)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L54)
 
 #### `errors.StructError.BadBitpix`
 
@@ -270,7 +321,7 @@ _Error member._
 error.BadBitpix
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L46)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L55)
 
 #### `errors.StructError.BadNaxis`
 
@@ -280,7 +331,7 @@ _Error member._
 error.BadNaxis
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L47)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L56)
 
 #### `errors.StructError.BadDimensions`
 
@@ -290,7 +341,7 @@ _Error member._
 error.BadDimensions
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L48)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L57)
 
 #### `errors.StructError.WrongHduType`
 
@@ -300,7 +351,7 @@ _Error member._
 error.WrongHduType
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L49)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L58)
 
 #### `errors.StructError.BadExtension`
 
@@ -310,7 +361,7 @@ _Error member._
 error.BadExtension
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L50)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L59)
 
 ### `errors.TableError`
 
@@ -320,7 +371,7 @@ Table and column failures, including the VLA heap (§12–§14).
 pub const TableError = error { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L54)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L63)
 
 #### `errors.TableError.NoSuchColumn`
 
@@ -330,7 +381,7 @@ _Error member._
 error.NoSuchColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L55)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L64)
 
 #### `errors.TableError.AmbiguousColumn`
 
@@ -340,7 +391,7 @@ _Error member._
 error.AmbiguousColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L56)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L65)
 
 #### `errors.TableError.BadTform`
 
@@ -350,7 +401,7 @@ _Error member._
 error.BadTform
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L57)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L66)
 
 #### `errors.TableError.BadTdim`
 
@@ -360,7 +411,7 @@ _Error member._
 error.BadTdim
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L58)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L67)
 
 #### `errors.TableError.BadTbcol`
 
@@ -370,7 +421,7 @@ _Error member._
 error.BadTbcol
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L59)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L68)
 
 #### `errors.TableError.RowOutOfRange`
 
@@ -380,7 +431,7 @@ _Error member._
 error.RowOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L60)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L69)
 
 #### `errors.TableError.CellOutOfRange`
 
@@ -390,7 +441,7 @@ _Error member._
 error.CellOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L61)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L70)
 
 #### `errors.TableError.BadDescriptor`
 
@@ -400,7 +451,7 @@ _Error member._
 error.BadDescriptor
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L62)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L71)
 
 #### `errors.TableError.HeapOverflow`
 
@@ -410,7 +461,7 @@ _Error member._
 error.HeapOverflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L63)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L72)
 
 ### `errors.ConvError`
 
@@ -420,7 +471,7 @@ Numeric-conversion failures, per the single conversion policy (§6, FR-CONV-1/2)
 pub const ConvError = error { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L67)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L76)
 
 #### `errors.ConvError.Overflow`
 
@@ -430,7 +481,7 @@ _Error member._
 error.Overflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L68)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L77)
 
 #### `errors.ConvError.PrecisionLoss`
 
@@ -440,7 +491,7 @@ _Error member._
 error.PrecisionLoss
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L69)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L78)
 
 #### `errors.ConvError.NotRepresentable`
 
@@ -450,7 +501,7 @@ _Error member._
 error.NotRepresentable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L70)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L79)
 
 #### `errors.ConvError.NanToInt`
 
@@ -460,7 +511,7 @@ _Error member._
 error.NanToInt
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L71)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L80)
 
 ### `errors.ChecksumError`
 
@@ -470,7 +521,7 @@ Checksum verification mismatches (§16, FR-SUM-2).
 pub const ChecksumError = error { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L75)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L84)
 
 #### `errors.ChecksumError.ChecksumMismatch`
 
@@ -480,7 +531,7 @@ _Error member._
 error.ChecksumMismatch
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L76)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L85)
 
 #### `errors.ChecksumError.DatasumMismatch`
 
@@ -490,7 +541,7 @@ _Error member._
 error.DatasumMismatch
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L77)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L86)
 
 ### `errors.CompressError`
 
@@ -501,7 +552,7 @@ silent mis-read (NFR-INTEROP-1).
 pub const CompressError = error { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L82)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L91)
 
 #### `errors.CompressError.UnsupportedCodec`
 
@@ -511,7 +562,7 @@ _Error member._
 error.UnsupportedCodec
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L83)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L92)
 
 #### `errors.CompressError.CorruptTile`
 
@@ -521,7 +572,7 @@ _Error member._
 error.CorruptTile
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L84)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L93)
 
 #### `errors.CompressError.BadTiling`
 
@@ -531,7 +582,7 @@ _Error member._
 error.BadTiling
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L85)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L94)
 
 #### `errors.CompressError.DataConstraintViolated`
 
@@ -541,7 +592,7 @@ _Error member._
 error.DataConstraintViolated
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L86)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L95)
 
 ### `errors.WcsError`
 
@@ -551,7 +602,7 @@ World-coordinate-system failures (§18).
 pub const WcsError = error { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L90)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L99)
 
 #### `errors.WcsError.BadWcs`
 
@@ -561,7 +612,7 @@ _Error member._
 error.BadWcs
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L91)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L100)
 
 #### `errors.WcsError.UnsupportedProjection`
 
@@ -571,7 +622,7 @@ _Error member._
 error.UnsupportedProjection
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L92)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L101)
 
 #### `errors.WcsError.NonInvertible`
 
@@ -581,7 +632,7 @@ _Error member._
 error.NonInvertible
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L93)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L102)
 
 ### `errors.LimitError`
 
@@ -592,7 +643,7 @@ configured `Limits` or the actual stream length, or checked arithmetic overflowe
 pub const LimitError = error { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L98)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L107)
 
 #### `errors.LimitError.LimitExceeded`
 
@@ -602,7 +653,7 @@ _Error member._
 error.LimitExceeded
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L98)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L107)
 
 ### `errors.Error`
 
@@ -610,12 +661,12 @@ The umbrella set, for callers who want one catch-all. Library functions still de
 the narrowest set they actually produce (FR-ERR-1).
 
 ```zig
-pub const Error = IoError || HeaderError || ValueError || StructError || TableError ||
+pub const Error = IoError || HeaderError || HeaderEditError || ValueError || StructError || TableError ||
     ConvError || ChecksumError || CompressError || WcsError || LimitError ||
     std.mem.Allocator.Error
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L102)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L111)
 
 #### `errors.Error.EndOfStream`
 
@@ -625,7 +676,7 @@ _Error member._
 error.EndOfStream
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L12)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L12)
 
 #### `errors.Error.ReadFailed`
 
@@ -635,7 +686,7 @@ _Error member._
 error.ReadFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L13)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L13)
 
 #### `errors.Error.WriteFailed`
 
@@ -645,7 +696,7 @@ _Error member._
 error.WriteFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L14)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L14)
 
 #### `errors.Error.SeekFailed`
 
@@ -655,7 +706,7 @@ _Error member._
 error.SeekFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L15)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L15)
 
 #### `errors.Error.Unseekable`
 
@@ -665,7 +716,7 @@ _Error member._
 error.Unseekable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L16)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L16)
 
 #### `errors.Error.NotWritable`
 
@@ -675,7 +726,7 @@ _Error member._
 error.NotWritable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L17)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L17)
 
 #### `errors.Error.DeviceFull`
 
@@ -685,7 +736,7 @@ _Error member._
 error.DeviceFull
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L18)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L18)
 
 #### `errors.Error.BlockMisaligned`
 
@@ -695,7 +746,7 @@ _Error member._
 error.BlockMisaligned
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L19)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L19)
 
 #### `errors.Error.NonAsciiInHeader`
 
@@ -705,7 +756,7 @@ _Error member._
 error.NonAsciiInHeader
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L24)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L24)
 
 #### `errors.Error.BadKeywordName`
 
@@ -715,7 +766,7 @@ _Error member._
 error.BadKeywordName
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L25)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L25)
 
 #### `errors.Error.BadValueSyntax`
 
@@ -725,7 +776,7 @@ _Error member._
 error.BadValueSyntax
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L26)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L26)
 
 #### `errors.Error.UnterminatedString`
 
@@ -735,7 +786,7 @@ _Error member._
 error.UnterminatedString
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L27)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L27)
 
 #### `errors.Error.MissingEnd`
 
@@ -745,7 +796,7 @@ _Error member._
 error.MissingEnd
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L28)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L28)
 
 #### `errors.Error.BadContinue`
 
@@ -755,7 +806,7 @@ _Error member._
 error.BadContinue
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L29)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L29)
 
 #### `errors.Error.CardOverflow`
 
@@ -765,7 +816,47 @@ _Error member._
 error.CardOverflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L30)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L30)
+
+#### `errors.Error.StructuralKeyword`
+
+_Error member._
+
+```zig
+error.StructuralKeyword
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L36)
+
+#### `errors.Error.InvalidHeaderOperation`
+
+_Error member._
+
+```zig
+error.InvalidHeaderOperation
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L37)
+
+#### `errors.Error.TransactionConflict`
+
+_Error member._
+
+```zig
+error.TransactionConflict
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L38)
+
+#### `errors.Error.BufferTooSmall`
+
+_Error member._
+
+```zig
+error.BufferTooSmall
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L39)
 
 #### `errors.Error.WrongValueType`
 
@@ -775,7 +866,7 @@ _Error member._
 error.WrongValueType
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L37)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L46)
 
 #### `errors.Error.ValueUndefined`
 
@@ -785,7 +876,7 @@ _Error member._
 error.ValueUndefined
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L38)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L47)
 
 #### `errors.Error.KeywordNotFound`
 
@@ -795,7 +886,7 @@ _Error member._
 error.KeywordNotFound
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L39)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L48)
 
 #### `errors.Error.MissingRequiredKeyword`
 
@@ -805,7 +896,7 @@ _Error member._
 error.MissingRequiredKeyword
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L44)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L53)
 
 #### `errors.Error.KeywordOrder`
 
@@ -815,7 +906,7 @@ _Error member._
 error.KeywordOrder
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L45)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L54)
 
 #### `errors.Error.BadBitpix`
 
@@ -825,7 +916,7 @@ _Error member._
 error.BadBitpix
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L46)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L55)
 
 #### `errors.Error.BadNaxis`
 
@@ -835,7 +926,7 @@ _Error member._
 error.BadNaxis
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L47)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L56)
 
 #### `errors.Error.BadDimensions`
 
@@ -845,7 +936,7 @@ _Error member._
 error.BadDimensions
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L48)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L57)
 
 #### `errors.Error.WrongHduType`
 
@@ -855,7 +946,7 @@ _Error member._
 error.WrongHduType
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L49)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L58)
 
 #### `errors.Error.BadExtension`
 
@@ -865,7 +956,7 @@ _Error member._
 error.BadExtension
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L50)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L59)
 
 #### `errors.Error.NoSuchColumn`
 
@@ -875,7 +966,7 @@ _Error member._
 error.NoSuchColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L55)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L64)
 
 #### `errors.Error.AmbiguousColumn`
 
@@ -885,7 +976,7 @@ _Error member._
 error.AmbiguousColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L56)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L65)
 
 #### `errors.Error.BadTform`
 
@@ -895,7 +986,7 @@ _Error member._
 error.BadTform
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L57)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L66)
 
 #### `errors.Error.BadTdim`
 
@@ -905,7 +996,7 @@ _Error member._
 error.BadTdim
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L58)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L67)
 
 #### `errors.Error.BadTbcol`
 
@@ -915,7 +1006,7 @@ _Error member._
 error.BadTbcol
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L59)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L68)
 
 #### `errors.Error.RowOutOfRange`
 
@@ -925,7 +1016,7 @@ _Error member._
 error.RowOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L60)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L69)
 
 #### `errors.Error.CellOutOfRange`
 
@@ -935,7 +1026,7 @@ _Error member._
 error.CellOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L61)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L70)
 
 #### `errors.Error.BadDescriptor`
 
@@ -945,7 +1036,7 @@ _Error member._
 error.BadDescriptor
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L62)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L71)
 
 #### `errors.Error.HeapOverflow`
 
@@ -955,7 +1046,7 @@ _Error member._
 error.HeapOverflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L63)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L72)
 
 #### `errors.Error.Overflow`
 
@@ -965,7 +1056,7 @@ _Error member._
 error.Overflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L68)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L77)
 
 #### `errors.Error.PrecisionLoss`
 
@@ -975,7 +1066,7 @@ _Error member._
 error.PrecisionLoss
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L69)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L78)
 
 #### `errors.Error.NotRepresentable`
 
@@ -985,7 +1076,7 @@ _Error member._
 error.NotRepresentable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L70)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L79)
 
 #### `errors.Error.NanToInt`
 
@@ -995,7 +1086,7 @@ _Error member._
 error.NanToInt
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L71)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L80)
 
 #### `errors.Error.ChecksumMismatch`
 
@@ -1005,7 +1096,7 @@ _Error member._
 error.ChecksumMismatch
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L76)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L85)
 
 #### `errors.Error.DatasumMismatch`
 
@@ -1015,7 +1106,7 @@ _Error member._
 error.DatasumMismatch
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L77)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L86)
 
 #### `errors.Error.UnsupportedCodec`
 
@@ -1025,7 +1116,7 @@ _Error member._
 error.UnsupportedCodec
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L83)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L92)
 
 #### `errors.Error.CorruptTile`
 
@@ -1035,7 +1126,7 @@ _Error member._
 error.CorruptTile
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L84)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L93)
 
 #### `errors.Error.BadTiling`
 
@@ -1045,7 +1136,7 @@ _Error member._
 error.BadTiling
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L85)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L94)
 
 #### `errors.Error.DataConstraintViolated`
 
@@ -1055,7 +1146,7 @@ _Error member._
 error.DataConstraintViolated
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L86)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L95)
 
 #### `errors.Error.BadWcs`
 
@@ -1065,7 +1156,7 @@ _Error member._
 error.BadWcs
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L91)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L100)
 
 #### `errors.Error.UnsupportedProjection`
 
@@ -1075,7 +1166,7 @@ _Error member._
 error.UnsupportedProjection
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L92)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L101)
 
 #### `errors.Error.NonInvertible`
 
@@ -1085,7 +1176,7 @@ _Error member._
 error.NonInvertible
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L93)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L102)
 
 #### `errors.Error.LimitExceeded`
 
@@ -1095,7 +1186,7 @@ _Error member._
 error.LimitExceeded
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L98)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L107)
 
 #### `errors.Error.OutOfMemory`
 
@@ -1105,7 +1196,7 @@ _Included through a compiler-reflected composed error set._
 error.OutOfMemory
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L102)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L111)
 
 ### `errors.cfitsioStatus`
 
@@ -1118,7 +1209,7 @@ documented code is used (e.g. `MissingEnd` → 210 `NO_END`).
 pub fn cfitsioStatus(err: Error) c_int
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L110)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L119)
 
 ## `Error`
 
@@ -1128,12 +1219,12 @@ The flat union of every error this library can return (FR-ERR-1).
 pub const Error = errors.Error
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L13)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L13)
 
 Resolved declaration:
 
 ```zig
-pub const Error = IoError || HeaderError || ValueError || StructError || TableError ||
+pub const Error = IoError || HeaderError || HeaderEditError || ValueError || StructError || TableError ||
     ConvError || ChecksumError || CompressError || WcsError || LimitError ||
     std.mem.Allocator.Error
 ```
@@ -1146,7 +1237,7 @@ _Error member._
 error.EndOfStream
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L12)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L12)
 
 ### `Error.ReadFailed`
 
@@ -1156,7 +1247,7 @@ _Error member._
 error.ReadFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L13)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L13)
 
 ### `Error.WriteFailed`
 
@@ -1166,7 +1257,7 @@ _Error member._
 error.WriteFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L14)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L14)
 
 ### `Error.SeekFailed`
 
@@ -1176,7 +1267,7 @@ _Error member._
 error.SeekFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L15)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L15)
 
 ### `Error.Unseekable`
 
@@ -1186,7 +1277,7 @@ _Error member._
 error.Unseekable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L16)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L16)
 
 ### `Error.NotWritable`
 
@@ -1196,7 +1287,7 @@ _Error member._
 error.NotWritable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L17)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L17)
 
 ### `Error.DeviceFull`
 
@@ -1206,7 +1297,7 @@ _Error member._
 error.DeviceFull
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L18)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L18)
 
 ### `Error.BlockMisaligned`
 
@@ -1216,7 +1307,7 @@ _Error member._
 error.BlockMisaligned
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L19)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L19)
 
 ### `Error.NonAsciiInHeader`
 
@@ -1226,7 +1317,7 @@ _Error member._
 error.NonAsciiInHeader
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L24)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L24)
 
 ### `Error.BadKeywordName`
 
@@ -1236,7 +1327,7 @@ _Error member._
 error.BadKeywordName
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L25)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L25)
 
 ### `Error.BadValueSyntax`
 
@@ -1246,7 +1337,7 @@ _Error member._
 error.BadValueSyntax
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L26)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L26)
 
 ### `Error.UnterminatedString`
 
@@ -1256,7 +1347,7 @@ _Error member._
 error.UnterminatedString
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L27)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L27)
 
 ### `Error.MissingEnd`
 
@@ -1266,7 +1357,7 @@ _Error member._
 error.MissingEnd
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L28)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L28)
 
 ### `Error.BadContinue`
 
@@ -1276,7 +1367,7 @@ _Error member._
 error.BadContinue
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L29)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L29)
 
 ### `Error.CardOverflow`
 
@@ -1286,7 +1377,47 @@ _Error member._
 error.CardOverflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L30)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L30)
+
+### `Error.StructuralKeyword`
+
+_Error member._
+
+```zig
+error.StructuralKeyword
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L36)
+
+### `Error.InvalidHeaderOperation`
+
+_Error member._
+
+```zig
+error.InvalidHeaderOperation
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L37)
+
+### `Error.TransactionConflict`
+
+_Error member._
+
+```zig
+error.TransactionConflict
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L38)
+
+### `Error.BufferTooSmall`
+
+_Error member._
+
+```zig
+error.BufferTooSmall
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L39)
 
 ### `Error.WrongValueType`
 
@@ -1296,7 +1427,7 @@ _Error member._
 error.WrongValueType
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L37)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L46)
 
 ### `Error.ValueUndefined`
 
@@ -1306,7 +1437,7 @@ _Error member._
 error.ValueUndefined
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L38)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L47)
 
 ### `Error.KeywordNotFound`
 
@@ -1316,7 +1447,7 @@ _Error member._
 error.KeywordNotFound
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L39)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L48)
 
 ### `Error.MissingRequiredKeyword`
 
@@ -1326,7 +1457,7 @@ _Error member._
 error.MissingRequiredKeyword
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L44)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L53)
 
 ### `Error.KeywordOrder`
 
@@ -1336,7 +1467,7 @@ _Error member._
 error.KeywordOrder
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L45)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L54)
 
 ### `Error.BadBitpix`
 
@@ -1346,7 +1477,7 @@ _Error member._
 error.BadBitpix
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L46)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L55)
 
 ### `Error.BadNaxis`
 
@@ -1356,7 +1487,7 @@ _Error member._
 error.BadNaxis
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L47)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L56)
 
 ### `Error.BadDimensions`
 
@@ -1366,7 +1497,7 @@ _Error member._
 error.BadDimensions
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L48)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L57)
 
 ### `Error.WrongHduType`
 
@@ -1376,7 +1507,7 @@ _Error member._
 error.WrongHduType
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L49)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L58)
 
 ### `Error.BadExtension`
 
@@ -1386,7 +1517,7 @@ _Error member._
 error.BadExtension
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L50)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L59)
 
 ### `Error.NoSuchColumn`
 
@@ -1396,7 +1527,7 @@ _Error member._
 error.NoSuchColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L55)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L64)
 
 ### `Error.AmbiguousColumn`
 
@@ -1406,7 +1537,7 @@ _Error member._
 error.AmbiguousColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L56)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L65)
 
 ### `Error.BadTform`
 
@@ -1416,7 +1547,7 @@ _Error member._
 error.BadTform
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L57)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L66)
 
 ### `Error.BadTdim`
 
@@ -1426,7 +1557,7 @@ _Error member._
 error.BadTdim
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L58)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L67)
 
 ### `Error.BadTbcol`
 
@@ -1436,7 +1567,7 @@ _Error member._
 error.BadTbcol
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L59)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L68)
 
 ### `Error.RowOutOfRange`
 
@@ -1446,7 +1577,7 @@ _Error member._
 error.RowOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L60)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L69)
 
 ### `Error.CellOutOfRange`
 
@@ -1456,7 +1587,7 @@ _Error member._
 error.CellOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L61)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L70)
 
 ### `Error.BadDescriptor`
 
@@ -1466,7 +1597,7 @@ _Error member._
 error.BadDescriptor
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L62)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L71)
 
 ### `Error.HeapOverflow`
 
@@ -1476,7 +1607,7 @@ _Error member._
 error.HeapOverflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L63)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L72)
 
 ### `Error.Overflow`
 
@@ -1486,7 +1617,7 @@ _Error member._
 error.Overflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L68)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L77)
 
 ### `Error.PrecisionLoss`
 
@@ -1496,7 +1627,7 @@ _Error member._
 error.PrecisionLoss
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L69)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L78)
 
 ### `Error.NotRepresentable`
 
@@ -1506,7 +1637,7 @@ _Error member._
 error.NotRepresentable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L70)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L79)
 
 ### `Error.NanToInt`
 
@@ -1516,7 +1647,7 @@ _Error member._
 error.NanToInt
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L71)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L80)
 
 ### `Error.ChecksumMismatch`
 
@@ -1526,7 +1657,7 @@ _Error member._
 error.ChecksumMismatch
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L76)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L85)
 
 ### `Error.DatasumMismatch`
 
@@ -1536,7 +1667,7 @@ _Error member._
 error.DatasumMismatch
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L77)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L86)
 
 ### `Error.UnsupportedCodec`
 
@@ -1546,7 +1677,7 @@ _Error member._
 error.UnsupportedCodec
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L83)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L92)
 
 ### `Error.CorruptTile`
 
@@ -1556,7 +1687,7 @@ _Error member._
 error.CorruptTile
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L84)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L93)
 
 ### `Error.BadTiling`
 
@@ -1566,7 +1697,7 @@ _Error member._
 error.BadTiling
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L85)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L94)
 
 ### `Error.DataConstraintViolated`
 
@@ -1576,7 +1707,7 @@ _Error member._
 error.DataConstraintViolated
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L86)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L95)
 
 ### `Error.BadWcs`
 
@@ -1586,7 +1717,7 @@ _Error member._
 error.BadWcs
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L91)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L100)
 
 ### `Error.UnsupportedProjection`
 
@@ -1596,7 +1727,7 @@ _Error member._
 error.UnsupportedProjection
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L92)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L101)
 
 ### `Error.NonInvertible`
 
@@ -1606,7 +1737,7 @@ _Error member._
 error.NonInvertible
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L93)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L102)
 
 ### `Error.LimitExceeded`
 
@@ -1616,7 +1747,7 @@ _Error member._
 error.LimitExceeded
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L98)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L107)
 
 ### `Error.OutOfMemory`
 
@@ -1626,7 +1757,7 @@ _Included through a compiler-reflected composed error set._
 error.OutOfMemory
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L102)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L111)
 
 ## `Diagnostics`
 
@@ -1636,7 +1767,7 @@ Optional non-fatal warning/finding sink threaded through parse and validate (FR-
 pub const Diagnostics = @import("diag.zig").Diagnostics
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L15)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L15)
 
 Resolved declaration:
 
@@ -1652,7 +1783,7 @@ _No API documentation comment._
 last: ?Record = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/diag.zig#L14)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/diag.zig#L14)
 
 ### `Diagnostics.Record`
 
@@ -1662,7 +1793,7 @@ One captured failure: the error plus optional location context.
 pub const Record = struct { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/diag.zig#L17)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/diag.zig#L17)
 
 #### `Diagnostics.Record.err`
 
@@ -1672,7 +1803,7 @@ _No API documentation comment._
 err: Error
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/diag.zig#L18)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/diag.zig#L18)
 
 #### `Diagnostics.Record.byte_offset`
 
@@ -1682,7 +1813,7 @@ Byte offset in the stream where the failure occurred.
 byte_offset: ?u64 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/diag.zig#L20)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/diag.zig#L20)
 
 #### `Diagnostics.Record.keyword`
 
@@ -1692,7 +1823,7 @@ The keyword/column name involved (space-padded, ≤ 8 chars).
 keyword: ?[8]u8 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/diag.zig#L22)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/diag.zig#L22)
 
 #### `Diagnostics.Record.hdu_index`
 
@@ -1702,7 +1833,7 @@ keyword: ?[8]u8 = null
 hdu_index: ?u32 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/diag.zig#L24)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/diag.zig#L24)
 
 #### `Diagnostics.Record.detail_buf`
 
@@ -1712,7 +1843,7 @@ Inline buffer for the offending card text (or other detail).
 detail_buf: [160]u8 = undefined
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/diag.zig#L26)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/diag.zig#L26)
 
 #### `Diagnostics.Record.detail_len`
 
@@ -1722,7 +1853,7 @@ _No API documentation comment._
 detail_len: usize = 0
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/diag.zig#L27)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/diag.zig#L27)
 
 #### `Diagnostics.Record.detail`
 
@@ -1732,7 +1863,7 @@ Borrow the captured detail text.
 pub fn detail(self: *const Record) []const u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/diag.zig#L30)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/diag.zig#L30)
 
 #### `Diagnostics.Record.init`
 
@@ -1742,7 +1873,7 @@ Build a record, copying `detail_text` (truncated to the inline capacity).
 pub fn init(err: Error, detail_text: []const u8) Record
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/diag.zig#L35)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/diag.zig#L35)
 
 ### `Diagnostics.note`
 
@@ -1752,7 +1883,7 @@ Record the most-recent failure, overwriting any previous one.
 pub fn note(self: *Diagnostics, rec: Record) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/diag.zig#L45)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/diag.zig#L45)
 
 ### `Diagnostics.render`
 
@@ -1762,7 +1893,7 @@ Render the last record (if any) as a human-readable line.
 pub fn render(self: *const Diagnostics, w: *std.Io.Writer) std.Io.Writer.Error!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/diag.zig#L50)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/diag.zig#L50)
 
 ## `Limits`
 
@@ -1772,7 +1903,7 @@ Caller-tunable safety ceilings checked before any allocation or read (NFR-SAFE-1
 pub const Limits = @import("limits.zig").Limits
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L17)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L17)
 
 Resolved declaration:
 
@@ -1788,7 +1919,7 @@ Maximum header size in 2880-byte blocks (≈ 460k cards at the default).
 max_header_blocks: u32 = 1 << 14
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/limits.zig#L16)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/limits.zig#L16)
 
 ### `Limits.max_hdu_count`
 
@@ -1798,7 +1929,7 @@ Maximum number of HDUs scanned in one file.
 max_hdu_count: u32 = 100_000
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/limits.zig#L18)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/limits.zig#L18)
 
 ### `Limits.max_naxis_product`
 
@@ -1808,7 +1939,7 @@ Maximum pixel count (product of `NAXISn`); guards `NAXISn` overflow.
 max_naxis_product: u64 = 1 << 40
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/limits.zig#L20)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/limits.zig#L20)
 
 ### `Limits.max_heap_bytes`
 
@@ -1818,7 +1949,7 @@ Maximum `PCOUNT`/heap size in bytes.
 max_heap_bytes: u64 = 1 << 34
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/limits.zig#L22)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/limits.zig#L22)
 
 ### `Limits.max_vla_elems`
 
@@ -1828,7 +1959,7 @@ Maximum element count of a single VLA descriptor.
 max_vla_elems: u64 = 1 << 30
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/limits.zig#L24)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/limits.zig#L24)
 
 ### `Limits.max_string_value`
 
@@ -1838,7 +1969,7 @@ Maximum assembled `CONTINUE` string length in bytes.
 max_string_value: u32 = 1 << 20
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/limits.zig#L26)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/limits.zig#L26)
 
 ### `Limits.max_tile_bytes`
 
@@ -1848,7 +1979,7 @@ Maximum size of a single decompression tile in bytes.
 max_tile_bytes: u64 = 1 << 30
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/limits.zig#L28)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/limits.zig#L28)
 
 ### `Limits.max_open_alloc`
 
@@ -1858,7 +1989,7 @@ Ceiling on a single allocation request.
 max_open_alloc: u64 = 1 << 32
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/limits.zig#L30)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/limits.zig#L30)
 
 ### `Limits.max_matches`
 
@@ -1872,7 +2003,7 @@ always detect an ambiguous (≥2-match) name, so this ceiling never narrows that
 max_matches: u32 = 4096
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/limits.zig#L36)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/limits.zig#L36)
 
 ## `convert`
 
@@ -1882,7 +2013,7 @@ Checked numeric crossings between FITS stored and caller types (FR-CONV-1).
 pub const convert = @import("convert.zig")
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L19)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L19)
 
 ### `convert.Mode`
 
@@ -1893,7 +2024,7 @@ error); `bulk` is for array/column transfers (precision-losing widening is silen
 pub const Mode = enum { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/convert.zig#L21)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/convert.zig#L21)
 
 #### `convert.Mode.scalar`
 
@@ -1903,7 +2034,7 @@ _No API documentation comment._
 scalar
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/convert.zig#L21)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/convert.zig#L21)
 
 #### `convert.Mode.bulk`
 
@@ -1913,7 +2044,7 @@ _No API documentation comment._
 bulk
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/convert.zig#L21)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/convert.zig#L21)
 
 ### `convert.cast`
 
@@ -1923,7 +2054,7 @@ Convert `src` (any runtime int or float) to `Dst` (int or float) under the polic
 pub fn cast(comptime Dst: type, src: anytype, mode: Mode) ConvError!Dst
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/convert.zig#L24)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/convert.zig#L24)
 
 ## `endian`
 
@@ -1933,7 +2064,7 @@ Big-endian (FITS on-disk) ↔ native scalar read/write primitives (GC-5).
 pub const endian = @import("endian.zig")
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L21)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L21)
 
 ### `endian.read`
 
@@ -1943,7 +2074,7 @@ Read a big-endian value of type `T` (int or float) from exactly `@sizeOf(T)` byt
 pub inline fn read(comptime T: type, bytes: *const [@sizeOf(T)]u8) T
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/endian.zig#L23)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/endian.zig#L23)
 
 ### `endian.write`
 
@@ -1953,7 +2084,7 @@ Write `v` of type `T` (int or float) as big-endian into exactly `@sizeOf(T)` byt
 pub inline fn write(comptime T: type, v: T, out: *[@sizeOf(T)]u8) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/endian.zig#L29)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/endian.zig#L29)
 
 ### `endian.swapSlice`
 
@@ -1966,7 +2097,7 @@ Vectorized over the elements' integer representation with a scalar tail; no allo
 pub fn swapSlice(comptime T: type, items: []T) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/endian.zig#L39)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/endian.zig#L39)
 
 ### `endian.swapToNative`
 
@@ -1977,7 +2108,7 @@ Convert a big-endian buffer to native byte order in place (no-op on big-endian h
 pub fn swapToNative(comptime T: type, items: []T) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/endian.zig#L55)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/endian.zig#L55)
 
 ### `endian.swapToBig`
 
@@ -1988,7 +2119,7 @@ Convert a native-order buffer to big-endian in place before a bulk write. Identi
 pub fn swapToBig(comptime T: type, items: []T) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/endian.zig#L62)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/endian.zig#L62)
 
 ## `version`
 
@@ -1998,12 +2129,12 @@ Library version string (NFR-API-1, FR-UTL-3). Mirrors `build.zig.zon`.
 pub const version = version_mod.version_string
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L25)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L25)
 
 Resolved declaration:
 
 ```zig
-pub const version_string = "0.1.5"
+pub const version_string = "0.1.6"
 ```
 
 ## `errorText`
@@ -2014,7 +2145,7 @@ Return a stable, human-readable message for every `Error` value (FR-UTL-3).
 pub const errorText = version_mod.errorText
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L27)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L27)
 
 Resolved declaration:
 
@@ -2030,7 +2161,7 @@ Map an `Error` to the nearest CFITSIO numeric status code (FR-ERR-4).
 pub const cfitsioStatus = errors.cfitsioStatus
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L29)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L29)
 
 Resolved declaration:
 
@@ -2046,7 +2177,7 @@ The random-access byte-`Device` interface every backend implements (FR-IO-1).
 pub const Device = @import("io/device.zig").Device
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L33)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L33)
 
 Resolved declaration:
 
@@ -2062,7 +2193,7 @@ _No API documentation comment._
 ptr: *anyopaque
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/device.zig#L15)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/device.zig#L15)
 
 ### `Device.vtable`
 
@@ -2072,7 +2203,7 @@ _No API documentation comment._
 vtable: *const VTable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/device.zig#L16)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/device.zig#L16)
 
 ### `Device.VTable`
 
@@ -2082,7 +2213,7 @@ Backend operations used by the type-erased random-access device handle.
 pub const VTable = struct { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/device.zig#L19)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/device.zig#L19)
 
 #### `Device.VTable.pread`
 
@@ -2092,7 +2223,7 @@ Read up to `buf.len` bytes at `offset`; returns the count read (0 ⇒ end).
 pread: *const fn (ctx: *anyopaque, buf: []u8, offset: u64) IoError!usize
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/device.zig#L21)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/device.zig#L21)
 
 #### `Device.VTable.pwrite`
 
@@ -2102,7 +2233,7 @@ Write up to `buf.len` bytes at `offset`; `null` marks the device read-only.
 pwrite: ?*const fn (ctx: *anyopaque, buf: []const u8, offset: u64) IoError!usize
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/device.zig#L23)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/device.zig#L23)
 
 #### `Device.VTable.getSize`
 
@@ -2112,7 +2243,7 @@ Current logical size in bytes.
 getSize: *const fn (ctx: *anyopaque) IoError!u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/device.zig#L25)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/device.zig#L25)
 
 #### `Device.VTable.setSize`
 
@@ -2122,7 +2253,7 @@ Grow/truncate to `size`; `null` if the device cannot be resized.
 setSize: ?*const fn (ctx: *anyopaque, size: u64) IoError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/device.zig#L27)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/device.zig#L27)
 
 #### `Device.VTable.sync`
 
@@ -2132,7 +2263,7 @@ Flush any buffered writes to the underlying medium.
 sync: *const fn (ctx: *anyopaque) IoError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/device.zig#L29)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/device.zig#L29)
 
 #### `Device.VTable.close`
 
@@ -2142,7 +2273,7 @@ Release backend resources. Idempotent is not required; call once.
 close: *const fn (ctx: *anyopaque) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/device.zig#L31)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/device.zig#L31)
 
 ### `Device.pread`
 
@@ -2152,7 +2283,7 @@ One positioned read; may return a short count.
 pub fn pread(self: Device, buf: []u8, offset: u64) IoError!usize
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/device.zig#L35)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/device.zig#L35)
 
 ### `Device.readAll`
 
@@ -2163,7 +2294,7 @@ is `error.EndOfStream`.
 pub fn readAll(self: Device, buf: []u8, offset: u64) IoError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/device.zig#L41)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/device.zig#L41)
 
 ### `Device.isWritable`
 
@@ -2173,7 +2304,7 @@ Whether the device accepts writes.
 pub fn isWritable(self: Device) bool
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/device.zig#L51)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/device.zig#L51)
 
 ### `Device.pwrite`
 
@@ -2184,7 +2315,7 @@ device.
 pub fn pwrite(self: Device, buf: []const u8, offset: u64) IoError!usize
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/device.zig#L57)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/device.zig#L57)
 
 ### `Device.writeAll`
 
@@ -2194,7 +2325,7 @@ Write exactly `buf.len` bytes at `offset`, looping over short writes.
 pub fn writeAll(self: Device, buf: []const u8, offset: u64) IoError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/device.zig#L63)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/device.zig#L63)
 
 ### `Device.getSize`
 
@@ -2204,7 +2335,7 @@ Current logical size in bytes.
 pub fn getSize(self: Device) IoError!u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/device.zig#L74)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/device.zig#L74)
 
 ### `Device.setSize`
 
@@ -2214,7 +2345,7 @@ Grow/truncate the device. `error.NotWritable` if unsupported.
 pub fn setSize(self: Device, size: u64) IoError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/device.zig#L79)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/device.zig#L79)
 
 ### `Device.sync`
 
@@ -2224,7 +2355,7 @@ Flush buffered writes.
 pub fn sync(self: Device) IoError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/device.zig#L85)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/device.zig#L85)
 
 ### `Device.close`
 
@@ -2234,7 +2365,7 @@ Release backend resources.
 pub fn close(self: Device) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/device.zig#L90)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/device.zig#L90)
 
 ## `MemoryDevice`
 
@@ -2244,7 +2375,7 @@ In-memory, growable `Device` — the freestanding/WASM backend (FR-IO-2, NFR-POR
 pub const MemoryDevice = @import("io/memory.zig").MemoryDevice
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L35)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L35)
 
 Resolved declaration:
 
@@ -2260,7 +2391,7 @@ _No API documentation comment._
 alloc: std.mem.Allocator
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/memory.zig#L14)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/memory.zig#L14)
 
 ### `MemoryDevice.buf`
 
@@ -2270,7 +2401,7 @@ _No API documentation comment._
 buf: std.ArrayList(u8)
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/memory.zig#L15)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/memory.zig#L15)
 
 ### `MemoryDevice.init`
 
@@ -2280,7 +2411,7 @@ An empty, growable in-memory device.
 pub fn init(allocator: std.mem.Allocator) MemoryDevice
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/memory.zig#L18)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/memory.zig#L18)
 
 ### `MemoryDevice.initBytes`
 
@@ -2290,7 +2421,18 @@ An in-memory device pre-loaded with a copy of `initial` (e.g. an in-RAM FITS fil
 pub fn initBytes(allocator: std.mem.Allocator, initial: []const u8) std.mem.Allocator.Error!MemoryDevice
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/memory.zig#L23)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/memory.zig#L23)
+
+### `MemoryDevice.initOwnedBytes`
+
+An in-memory device that takes ownership of an allocator-owned byte slice without copying.
+`owned` must have been allocated by `allocator`; the device frees it on `deinit`.
+
+```zig
+pub fn initOwnedBytes(allocator: std.mem.Allocator, owned: []u8) MemoryDevice
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/memory.zig#L32)
 
 ### `MemoryDevice.deinit`
 
@@ -2300,7 +2442,7 @@ Free the backing buffer.
 pub fn deinit(self: *MemoryDevice) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/memory.zig#L31)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/memory.zig#L37)
 
 ### `MemoryDevice.bytes`
 
@@ -2310,7 +2452,7 @@ Borrow the current contents (valid until the next mutating call).
 pub fn bytes(self: *const MemoryDevice) []const u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/memory.zig#L36)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/memory.zig#L42)
 
 ### `MemoryDevice.device`
 
@@ -2320,7 +2462,7 @@ A `Device` view of this buffer. The buffer must outlive the `Device` and stay pi
 pub fn device(self: *MemoryDevice) Device
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/memory.zig#L89)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/memory.zig#L95)
 
 ## `FileDevice`
 
@@ -2330,7 +2472,7 @@ OS file-backed `Device` over `std.fs` (FR-IO-2). Not in the freestanding graph.
 pub const FileDevice = @import("io/file.zig").FileDevice
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L37)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L37)
 
 Resolved declaration:
 
@@ -2346,7 +2488,7 @@ _No API documentation comment._
 alloc: std.mem.Allocator
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/file.zig#L29)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/file.zig#L29)
 
 ### `FileDevice.threaded`
 
@@ -2356,7 +2498,7 @@ _No API documentation comment._
 threaded: std.Io.Threaded
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/file.zig#L30)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/file.zig#L30)
 
 ### `FileDevice.file`
 
@@ -2366,7 +2508,7 @@ _No API documentation comment._
 file: std.Io.File
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/file.zig#L31)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/file.zig#L31)
 
 ### `FileDevice.open`
 
@@ -2376,7 +2518,7 @@ Open `path` relative to `dir` with the given access mode.
 pub fn open(allocator: std.mem.Allocator, dir: std.Io.Dir, path: []const u8, access: Access) OpenError!Device
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/file.zig#L38)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/file.zig#L38)
 
 ### `FileDevice.openPath`
 
@@ -2386,7 +2528,7 @@ Open `path` relative to the current working directory.
 pub fn openPath(allocator: std.mem.Allocator, path: []const u8, access: Access) OpenError!Device
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/file.zig#L51)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/file.zig#L51)
 
 ## `HttpDevice`
 
@@ -2397,7 +2539,7 @@ freestanding graph.
 pub const HttpDevice = @import("io/http.zig").HttpDevice
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L40)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L40)
 
 Resolved declaration:
 
@@ -2413,7 +2555,7 @@ _No API documentation comment._
 alloc: std.mem.Allocator
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/http.zig#L26)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/http.zig#L27)
 
 ### `HttpDevice.threaded`
 
@@ -2423,7 +2565,7 @@ _No API documentation comment._
 threaded: std.Io.Threaded
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/http.zig#L27)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/http.zig#L28)
 
 ### `HttpDevice.client`
 
@@ -2433,7 +2575,7 @@ _No API documentation comment._
 client: std.http.Client
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/http.zig#L28)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/http.zig#L29)
 
 ### `HttpDevice.url`
 
@@ -2443,7 +2585,7 @@ Owned copy of the target URL (re-parsed per request; `std.Uri` borrows this stri
 url: []u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/http.zig#L30)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/http.zig#L31)
 
 ### `HttpDevice.cache`
 
@@ -2454,7 +2596,18 @@ the size can only be learned by downloading the body.
 cache: ?MemoryDevice = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/http.zig#L33)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/http.zig#L34)
+
+### `HttpDevice.known_size`
+
+Object size learned from a successful HEAD, Content-Range, or whole-body response.
+Stable for this device's lifetime; close and reopen to refresh remote metadata.
+
+```zig
+known_size: ?u64 = null
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/http.zig#L37)
 
 ### `HttpDevice.max_cache_bytes`
 
@@ -2466,7 +2619,7 @@ Defaults to the `Limits.max_open_alloc` default (4 GiB); tune on the struct if n
 max_cache_bytes: u64 = 1 << 32
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/http.zig#L37)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/http.zig#L41)
 
 ### `HttpDevice.redirect_buf`
 
@@ -2476,7 +2629,7 @@ Scratch for `receiveHead` redirect following.
 redirect_buf: [16 * 1024]u8 = undefined
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/http.zig#L39)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/http.zig#L43)
 
 ### `HttpDevice.transfer_buf`
 
@@ -2486,7 +2639,7 @@ Scratch for the body reader.
 transfer_buf: [64 * 1024]u8 = undefined
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/http.zig#L41)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/http.zig#L45)
 
 ### `HttpDevice.open`
 
@@ -2498,7 +2651,7 @@ connection is made lazily on the first `pread`/`getSize`. A malformed URL is
 pub fn open(allocator: std.mem.Allocator, url: []const u8) OpenError!Device
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/http.zig#L46)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/http.zig#L50)
 
 ## `block`
 
@@ -2508,7 +2661,7 @@ pub fn open(allocator: std.mem.Allocator, url: []const u8) OpenError!Device
 pub const block = @import("io/block.zig")
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L42)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L42)
 
 ### `block.BLOCK`
 
@@ -2518,7 +2671,7 @@ A FITS logical block.
 pub const BLOCK: usize = 2880
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L13)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L13)
 
 ### `block.CARD`
 
@@ -2528,7 +2681,7 @@ A header card.
 pub const CARD: usize = 80
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L15)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L15)
 
 ### `block.CARDS_PER_BLOCK`
 
@@ -2538,7 +2691,7 @@ Cards per block (2880 / 80).
 pub const CARDS_PER_BLOCK: usize = BLOCK / CARD
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L17)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L17)
 
 ### `block.DEFAULT_WINDOW_BLOCKS`
 
@@ -2548,7 +2701,7 @@ Default read/write window in blocks (~64 KiB rounded to a block multiple).
 pub const DEFAULT_WINDOW_BLOCKS: usize = 23
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L19)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L19)
 
 ### `block.Fill`
 
@@ -2559,7 +2712,7 @@ data units pad with zero.
 pub const Fill = enum { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L23)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L23)
 
 #### `block.Fill.space`
 
@@ -2569,7 +2722,7 @@ _No API documentation comment._
 space
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L23)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L23)
 
 #### `block.Fill.zero`
 
@@ -2579,7 +2732,7 @@ _No API documentation comment._
 zero
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L23)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L23)
 
 ### `block.roundUpBlocks`
 
@@ -2593,7 +2746,7 @@ so it yields a huge-but-finite offset that a later read rejects cleanly (EndOfSt
 pub fn roundUpBlocks(n: u64) u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L37)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L37)
 
 ### `block.BlockReader`
 
@@ -2603,7 +2756,7 @@ A block-aligned read cache over a `Device`.
 pub const BlockReader = struct { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L46)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L46)
 
 #### `block.BlockReader.dev`
 
@@ -2613,7 +2766,7 @@ _No API documentation comment._
 dev: Device
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L47)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L47)
 
 #### `block.BlockReader.alloc`
 
@@ -2623,7 +2776,7 @@ _No API documentation comment._
 alloc: std.mem.Allocator
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L48)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L48)
 
 #### `block.BlockReader.window`
 
@@ -2633,7 +2786,7 @@ _No API documentation comment._
 window: []u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L49)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L49)
 
 #### `block.BlockReader.window_off`
 
@@ -2643,7 +2796,7 @@ _No API documentation comment._
 window_off: u64 = 0
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L50)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L50)
 
 #### `block.BlockReader.valid`
 
@@ -2653,7 +2806,7 @@ _No API documentation comment._
 valid: usize = 0
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L51)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L51)
 
 #### `block.BlockReader.loaded`
 
@@ -2663,7 +2816,7 @@ _No API documentation comment._
 loaded: bool = false
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L52)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L52)
 
 #### `block.BlockReader.init`
 
@@ -2673,7 +2826,7 @@ Create a reader with a window of `window_blocks` blocks (0 ⇒ default).
 pub fn init(allocator: std.mem.Allocator, dev: Device, window_blocks: usize) std.mem.Allocator.Error!BlockReader
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L55)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L55)
 
 #### `block.BlockReader.deinit`
 
@@ -2683,7 +2836,7 @@ Release the block-aligned read window allocated by `init`.
 pub fn deinit(self: *BlockReader) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L62)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L62)
 
 #### `block.BlockReader.cardAt`
 
@@ -2694,7 +2847,7 @@ per block), so a block-aligned window always contains the whole card.
 pub fn cardAt(self: *BlockReader, idx: u64) IoError!*const [CARD]u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L87)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L87)
 
 #### `block.BlockReader.bytes`
 
@@ -2705,7 +2858,7 @@ large bulk ranges read directly from the device to avoid polluting the cache.
 pub fn bytes(self: *BlockReader, off: u64, into: []u8) IoError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L96)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L96)
 
 ### `block.BlockWriter`
 
@@ -2715,7 +2868,7 @@ A block-aligned write accumulator over a `Device`.
 pub const BlockWriter = struct { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L108)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L108)
 
 #### `block.BlockWriter.dev`
 
@@ -2725,7 +2878,7 @@ _No API documentation comment._
 dev: Device
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L109)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L109)
 
 #### `block.BlockWriter.alloc`
 
@@ -2735,7 +2888,7 @@ _No API documentation comment._
 alloc: std.mem.Allocator
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L110)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L110)
 
 #### `block.BlockWriter.buf`
 
@@ -2745,7 +2898,7 @@ _No API documentation comment._
 buf: []u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L111)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L111)
 
 #### `block.BlockWriter.len`
 
@@ -2755,7 +2908,7 @@ _No API documentation comment._
 len: usize = 0
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L112)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L112)
 
 #### `block.BlockWriter.base`
 
@@ -2765,7 +2918,7 @@ _No API documentation comment._
 base: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L113)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L113)
 
 #### `block.BlockWriter.init`
 
@@ -2776,7 +2929,7 @@ device offset `start_off`.
 pub fn init(allocator: std.mem.Allocator, dev: Device, start_off: u64, window_blocks: usize) std.mem.Allocator.Error!BlockWriter
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L117)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L117)
 
 #### `block.BlockWriter.deinit`
 
@@ -2786,7 +2939,7 @@ Release the staging buffer allocated by `init`.
 pub fn deinit(self: *BlockWriter) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L124)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L124)
 
 #### `block.BlockWriter.write`
 
@@ -2796,7 +2949,7 @@ Append `data`, flushing complete blocks as the staging buffer fills.
 pub fn write(self: *BlockWriter, data: []const u8) IoError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L129)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L129)
 
 #### `block.BlockWriter.pad`
 
@@ -2807,7 +2960,7 @@ After this the writer is block-aligned for the next unit.
 pub fn pad(self: *BlockWriter, fill: Fill) IoError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L154)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L154)
 
 #### `block.BlockWriter.tell`
 
@@ -2817,7 +2970,7 @@ Device offset where the next written byte will land.
 pub fn tell(self: *const BlockWriter) u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/block.zig#L169)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/block.zig#L169)
 
 ## `stream`
 
@@ -2827,7 +2980,7 @@ Sequential-stream + whole-file gzip backend helpers (FR-IO-3, FR-RMT-1).
 pub const stream = @import("io/stream.zig")
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L44)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L44)
 
 ### `stream.materialize`
 
@@ -2843,7 +2996,7 @@ pub fn materialize(
 ) (LimitError || std.mem.Allocator.Error)!MemoryDevice
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/stream.zig#L19)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/stream.zig#L19)
 
 ### `stream.drainAll`
 
@@ -2853,7 +3006,7 @@ Write all of `bytes` to a sequential `writer` (e.g. stdout or a gzip sink), flus
 pub fn drainAll(writer: *std.Io.Writer, bytes: []const u8) IoError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/stream.zig#L34)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/stream.zig#L34)
 
 ### `stream.GzipError`
 
@@ -2868,7 +3021,7 @@ panicking on garbage input (NFR-INTEROP-1). Defined locally because `errors.zig`
 pub const GzipError = error { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/stream.zig#L45)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/stream.zig#L45)
 
 #### `stream.GzipError.Corrupt`
 
@@ -2878,7 +3031,7 @@ _Error member._
 error.Corrupt
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/stream.zig#L45)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/stream.zig#L45)
 
 ### `stream.materializeGzip`
 
@@ -2902,7 +3055,7 @@ pub fn materializeGzip(
 ) (LimitError || std.mem.Allocator.Error || GzipError)!MemoryDevice
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/stream.zig#L63)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/stream.zig#L63)
 
 ### `stream.compressToGzip`
 
@@ -2923,7 +3076,7 @@ pub fn compressToGzip(
 ) IoError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/stream.zig#L94)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/stream.zig#L94)
 
 ### `stream.inflateGzipToDevice`
 
@@ -2941,7 +3094,7 @@ pub fn inflateGzipToDevice(
 ) (IoError || LimitError || std.mem.Allocator.Error)!MemoryDevice
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/stream.zig#L122)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/stream.zig#L122)
 
 ### `stream.compressDeviceToGzip`
 
@@ -2959,7 +3112,7 @@ pub fn compressDeviceToGzip(
 ) (IoError || LimitError || std.mem.Allocator.Error)!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/io/stream.zig#L138)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/io/stream.zig#L138)
 
 ## `Matches`
 
@@ -2969,7 +3122,7 @@ Wildcard match accumulator with the explicit multi-match contract (FR-UTL-4).
 pub const Matches = @import("header/name.zig").Matches
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L48)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L48)
 
 Resolved declaration:
 
@@ -2986,7 +3139,7 @@ is meaningful; the tail is `undefined`.
 buf: [MAX_MATCHES]u32 = undefined
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/name.zig#L40)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/name.zig#L40)
 
 ### `Matches.len`
 
@@ -2996,7 +3149,7 @@ Number of valid entries in `buf`.
 len: usize = 0
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/name.zig#L42)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/name.zig#L42)
 
 ### `Matches.overflow`
 
@@ -3006,7 +3159,7 @@ Set `true` when more matches existed than fit (the list was truncated at `cap`).
 overflow: bool = false
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/name.zig#L44)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/name.zig#L44)
 
 ### `Matches.cap`
 
@@ -3018,7 +3171,7 @@ runtime ceiling (FR-UTL-4 / NFR-SAFE-1).
 cap: u32 = MAX_MATCHES
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/name.zig#L48)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/name.zig#L48)
 
 ### `Matches.withLimit`
 
@@ -3029,7 +3182,7 @@ comptime inline capacity, so it is always safe to index `buf`).
 pub fn withLimit(lim: limits.Limits) Matches
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/name.zig#L52)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/name.zig#L52)
 
 ### `Matches.slice`
 
@@ -3039,7 +3192,7 @@ The ordered list of matched indices accumulated so far.
 pub fn slice(self: *const Matches) []const u32
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/name.zig#L57)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/name.zig#L57)
 
 ### `Matches.at`
 
@@ -3049,7 +3202,7 @@ The `i`-th matched index. Caller must ensure `i < len`.
 pub fn at(self: *const Matches, i: usize) u32
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/name.zig#L62)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/name.zig#L62)
 
 ### `Matches.add`
 
@@ -3060,7 +3213,7 @@ is dropped and `overflow` is set `true`; existing entries are never disturbed.
 pub fn add(self: *Matches, idx: u32) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/name.zig#L68)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/name.zig#L68)
 
 ### `Matches.reset`
 
@@ -3071,7 +3224,7 @@ as-is (its stale tail is unreachable through `slice`/`at`).
 pub fn reset(self: *Matches) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/name.zig#L81)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/name.zig#L81)
 
 ## `KeywordValue`
 
@@ -3081,7 +3234,7 @@ A parsed FITS keyword value (FR-HDR-3).
 pub const KeywordValue = @import("header/value.zig").KeywordValue
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L50)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L50)
 
 Resolved declaration:
 
@@ -3097,7 +3250,7 @@ Signed integer value (FITS 4.0 §4.2.3).
 int: i64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/value.zig#L33)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/value.zig#L33)
 
 ### `KeywordValue.float`
 
@@ -3107,7 +3260,7 @@ Real floating value (FITS 4.0 §4.2.4); FORTRAN `D` exponents are mapped to `E` 
 float: f64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/value.zig#L35)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/value.zig#L35)
 
 ### `KeywordValue.complex_int`
 
@@ -3117,7 +3270,7 @@ Complex integer pair `[real, imaginary]` (FITS 4.0 §4.2.5).
 complex_int: [2]i64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/value.zig#L37)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/value.zig#L37)
 
 ### `KeywordValue.complex_float`
 
@@ -3127,7 +3280,7 @@ Complex floating pair `[real, imaginary]` (FITS 4.0 §4.2.6).
 complex_float: [2]f64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/value.zig#L39)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/value.zig#L39)
 
 ### `KeywordValue.logical`
 
@@ -3137,7 +3290,7 @@ Logical value: `T` (true) or `F` (false) (FITS 4.0 §4.2.2).
 logical: bool
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/value.zig#L41)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/value.zig#L41)
 
 ### `KeywordValue.string`
 
@@ -3148,7 +3301,7 @@ blanks trimmed. `''` ⇒ length 0; all-blank ⇒ a single space.
 string: []const u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/value.zig#L44)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/value.zig#L44)
 
 ### `KeywordValue.undefined`
 
@@ -3158,7 +3311,7 @@ Value indicator present but the value field is blank (the *undefined* value).
 undefined
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/value.zig#L46)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/value.zig#L46)
 
 ### `KeywordValue.deinit`
 
@@ -3168,7 +3321,7 @@ Release any owned memory. Frees the `.string` payload; a no-op for every other v
 pub fn deinit(self: KeywordValue, alloc: std.mem.Allocator) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/value.zig#L49)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/value.zig#L49)
 
 ## `Card`
 
@@ -3178,7 +3331,7 @@ An 80-byte header card with byte-exact round-trip (FR-HDR-1).
 pub const Card = @import("header/card.zig").Card
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L52)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L52)
 
 Resolved declaration:
 
@@ -3194,7 +3347,7 @@ The verbatim 80 on-disk bytes (printable ASCII). Unmodified cards round-trip exa
 raw: [80]u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/card.zig#L24)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/card.zig#L24)
 
 ### `Card.name`
 
@@ -3204,7 +3357,7 @@ The normalized 8-byte keyword name (upper-cased, space-padded) from bytes 1–8.
 name: Name
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/card.zig#L26)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/card.zig#L26)
 
 ### `Card.kind`
 
@@ -3214,7 +3367,7 @@ The classification of this card (see `classify`).
 kind: Kind
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/card.zig#L28)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/card.zig#L28)
 
 ### `Card.Kind`
 
@@ -3224,7 +3377,7 @@ What a card *is*, per the `FR-HDR-6` classification rule.
 pub const Kind = enum { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/card.zig#L31)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/card.zig#L31)
 
 #### `Card.Kind.value`
 
@@ -3234,7 +3387,7 @@ A keyword with a value: `= ` indicator in bytes 9–10 and a non-commentary name
 value
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/card.zig#L33)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/card.zig#L33)
 
 #### `Card.Kind.commentary`
 
@@ -3244,7 +3397,7 @@ value
 commentary
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/card.zig#L35)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/card.zig#L35)
 
 #### `Card.Kind.blank`
 
@@ -3254,7 +3407,7 @@ An entirely blank card (all 80 bytes are spaces).
 blank
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/card.zig#L37)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/card.zig#L37)
 
 #### `Card.Kind.end`
 
@@ -3264,7 +3417,7 @@ The `END` card that terminates the header.
 end
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/card.zig#L39)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/card.zig#L39)
 
 #### `Card.Kind.continuation`
 
@@ -3274,7 +3427,7 @@ A `CONTINUE` long-string continuation card (commentary-like; classified by name)
 continuation
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/card.zig#L41)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/card.zig#L41)
 
 ### `Card.parse`
 
@@ -3289,7 +3442,7 @@ copied verbatim, so `bytes()` reproduces the input exactly.
 pub fn parse(raw: *const [80]u8) HeaderError!Card
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/card.zig#L50)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/card.zig#L50)
 
 ### `Card.buildValue`
 
@@ -3298,7 +3451,9 @@ Build a value card `NAME    = <value> / comment` into 80 space-padded bytes.
 The name is normalized (`Name.parseStrict` errors on a bad alphabet or on blanks
 that are not trailing padding); the value indicator `= ` is placed in bytes 9–10;
 `v` is rendered into the value field by `value.zig` (fixed-format for numbers and
-logicals), followed by `/ comment` when `comment` is non-null. A non-finite real
+logicals), followed by `/ comment` when `comment` is non-null. When it fits, a short
+free-format value is padded through column 30 so the comment slash occupies canonical
+column 32, matching standard FITS writers. A non-finite real
 (NaN/Inf) yields `error.BadValueSyntax` — the FITS real grammar cannot express it
 (`value.requireFinite`). A value or comment
 too long for the 70-byte field yields `error.CardOverflow`; the result is re-parsed
@@ -3309,7 +3464,7 @@ even with the indicator present).
 pub fn buildValue(name_field: []const u8, v: value.KeywordValue, comment: ?[]const u8) HeaderError!Card
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/card.zig#L69)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/card.zig#L71)
 
 ### `Card.bytes`
 
@@ -3319,7 +3474,7 @@ The canonical 80 on-disk bytes — the round-trip source of truth (`FR-HDR-5`).
 pub fn bytes(self: *const Card) *const [80]u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/card.zig#L86)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/card.zig#L93)
 
 ### `Card.valueField`
 
@@ -3330,7 +3485,7 @@ cards; pass to `value.parseValue`/`value.parseComment`. Returned untrimmed.
 pub fn valueField(self: *const Card) []const u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/card.zig#L92)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/card.zig#L99)
 
 ### `Card.commentaryText`
 
@@ -3341,7 +3496,7 @@ The commentary free text: card bytes 9–80 (0-based indices 8–80). Meaningful
 pub fn commentaryText(self: *const Card) []const u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/card.zig#L98)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/card.zig#L105)
 
 ## `hierarch`
 
@@ -3351,17 +3506,29 @@ HIERARCH long-keyword convention helpers (FR-HDR-9).
 pub const hierarch = @import("header/hierarch.zig")
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L54)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L54)
 
 ### `hierarch.isHierarch`
 
-Whether `card` is a `HIERARCH` card (its name field is exactly `HIERARCH`).
+Whether `card` uses the HIERARCH convention. A fixed-format value card whose literal keyword
+is `HIERARCH` is not a convention card.
 
 ```zig
 pub fn isHierarch(card: *const Card) bool
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/hierarch.zig#L21)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/hierarch.zig#L22)
+
+### `hierarch.requiresConvention`
+
+Whether a public keyword spelling requires the HIERARCH convention rather than the fixed
+eight-byte keyword field.
+
+```zig
+pub fn requiresConvention(name: []const u8) bool
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/hierarch.zig#L28)
 
 ### `hierarch.keyword`
 
@@ -3374,7 +3541,7 @@ be at least 70 bytes.
 pub fn keyword(card: *const Card, out: []u8) ?[]const u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/hierarch.zig#L29)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/hierarch.zig#L38)
 
 ### `hierarch.valueField`
 
@@ -3388,7 +3555,7 @@ unchanged, so header getters can route HIERARCH cards through it instead of the 
 pub fn valueField(card: *const Card) ?[]const u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/hierarch.zig#L56)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/hierarch.zig#L65)
 
 ### `hierarch.parseValue`
 
@@ -3399,19 +3566,42 @@ payload via `alloc`. `null` if `card` is not a well-formed `HIERARCH` card.
 pub fn parseValue(alloc: Allocator, card: *const Card) (HeaderError || errors.ValueError || Allocator.Error)!?value.KeywordValue
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/hierarch.zig#L65)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/hierarch.zig#L74)
 
 ### `hierarch.build`
 
-Build a `HIERARCH` card for hierarchical name `name` (spaced tokens) with value `v` and an
-optional comment. `error.CardOverflow` if it does not fit in 80 bytes;
-`error.BadValueSyntax` for a non-finite real (`value.requireFinite`).
+Build one `HIERARCH` card for hierarchical name `name` (spaced tokens) with value `v` and an
+optional comment. A leading `HIERARCH ` spelling is accepted and stripped, so it is never
+doubled on output. `error.CardOverflow` if the complete card does not fit in 80 bytes;
+`error.BadValueSyntax` for a non-finite real (`value.requireFinite`). For a string/comment that
+needs the long-string convention, use `split`.
 
 ```zig
 pub fn build(name: []const u8, v: value.KeywordValue, comment: ?[]const u8) HeaderError!Card
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/hierarch.zig#L75)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/hierarch.zig#L86)
+
+### `hierarch.split`
+
+Build the complete physical-card run for a `HIERARCH` value.
+
+A value that fits is returned as one ordinary `HIERARCH` card. Long strings use the registered
+`CONTINUE` convention: the base card has the variable capacity left by the hierarchical name,
+later fragments use the standard `CONTINUE  ` prefix, and a comment is placed on the final data
+fragment when it fits or on a dedicated `CONTINUE  '' / comment` card otherwise. String quotes
+are escaped before chunking and a cut never splits a `''` pair. Non-string values never
+continue: the value must fit in full, while an overflowing comment is truncated at column 80,
+matching the binding behavior.
+
+`name` may be either `ESO DET CHIP` or `HIERARCH ESO DET CHIP` (case-insensitive prefix). The
+returned card slice is allocator-owned; free the slice, not individual cards.
+
+```zig
+pub fn split(alloc: Allocator, name: []const u8, v: value.KeywordValue, comment: ?[]const u8) (HeaderError || Allocator.Error)![]Card
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/hierarch.zig#L116)
 
 ### `hierarch.matchName`
 
@@ -3422,7 +3612,7 @@ spaced token form (`ESO DET CHIP1 NAME`) or the full form (`HIERARCH ESO DET CHI
 pub fn matchName(card: *const Card, query: []const u8) bool
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/hierarch.zig#L121)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/hierarch.zig#L345)
 
 ## `continuation`
 
@@ -3433,7 +3623,7 @@ keyword, so the module is exported as `continuation`.)
 pub const continuation = @import("header/continue.zig")
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L57)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L57)
 
 ### `continuation.CHUNK`
 
@@ -3445,7 +3635,7 @@ the 70-column value field holds `'` + 67 columns + `&` + `'`. Counts *escaped* t
 pub const CHUNK: usize = 67
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/continue.zig#L20)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/continue.zig#L22)
 
 ### `continuation.LAST_CHUNK`
 
@@ -3455,7 +3645,7 @@ Max string columns in a final (non-continued) card: `'` + 68 columns + `'`.
 pub const LAST_CHUNK: usize = 68
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/continue.zig#L22)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/continue.zig#L24)
 
 ### `continuation.Assembled`
 
@@ -3466,7 +3656,7 @@ The result of `assemble`: the owned reassembled string and the number of cards i
 pub const Assembled = struct { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/continue.zig#L26)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/continue.zig#L28)
 
 #### `continuation.Assembled.value`
 
@@ -3476,7 +3666,7 @@ _No API documentation comment._
 value: []u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/continue.zig#L27)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/continue.zig#L29)
 
 #### `continuation.Assembled.consumed`
 
@@ -3486,7 +3676,7 @@ _No API documentation comment._
 consumed: usize
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/continue.zig#L28)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/continue.zig#L30)
 
 ### `continuation.assemble`
 
@@ -3498,7 +3688,7 @@ keeping any literal trailing `&`). The returned `value` is allocator-owned.
 pub fn assemble(alloc: Allocator, cards: []const Card, i: usize, max_len: usize) (HeaderError || errors.LimitError || Allocator.Error)!?Assembled
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/continue.zig#L34)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/continue.zig#L36)
 
 ### `continuation.split`
 
@@ -3510,7 +3700,7 @@ and not the individual cards). `name` is the keyword; `comment` is attached to t
 pub fn split(alloc: Allocator, name: []const u8, str: []const u8, comment: ?[]const u8) (HeaderError || Allocator.Error)![]Card
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/continue.zig#L81)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/continue.zig#L52)
 
 ### `continuation.endsWithSentinel`
 
@@ -3524,7 +3714,388 @@ a long string's CONTINUE run together with its base card.
 pub fn endsWithSentinel(field: []const u8) bool
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/continue.zig#L160)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/continue.zig#L131)
+
+## `logical_header`
+
+Binding-facing, lossless logical projection of physical header cards.
+
+```zig
+pub const logical_header = @import("header/logical.zig")
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L59)
+
+### `logical_header.EntryKind`
+
+Classification of one logical header entry after any CONTINUE run has been folded.
+
+```zig
+pub const EntryKind = enum { ... };
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L17)
+
+#### `logical_header.EntryKind.value`
+
+_No API documentation comment._
+
+```zig
+value
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L17)
+
+#### `logical_header.EntryKind.commentary`
+
+_No API documentation comment._
+
+```zig
+commentary
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L17)
+
+#### `logical_header.EntryKind.blank`
+
+_No API documentation comment._
+
+```zig
+blank
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L17)
+
+#### `logical_header.EntryKind.other`
+
+_No API documentation comment._
+
+```zig
+other
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L17)
+
+### `logical_header.Value`
+
+Decoded value representation used by the logical header projection.
+
+`none` belongs to non-valued entries, while `integer_text` and `raw_token` preserve valid FITS
+content that cannot be represented by the narrower typed variants without losing information.
+
+```zig
+pub const Value = union { ... };
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L23)
+
+#### `logical_header.Value.none`
+
+_No API documentation comment._
+
+```zig
+none
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L24)
+
+#### `logical_header.Value.undefined`
+
+_No API documentation comment._
+
+```zig
+undefined
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L25)
+
+#### `logical_header.Value.logical`
+
+_No API documentation comment._
+
+```zig
+logical: bool
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L26)
+
+#### `logical_header.Value.int64`
+
+_No API documentation comment._
+
+```zig
+int64: i64
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L27)
+
+#### `logical_header.Value.integer_text`
+
+_No API documentation comment._
+
+```zig
+integer_text: []const u8
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L28)
+
+#### `logical_header.Value.float64`
+
+_No API documentation comment._
+
+```zig
+float64: f64
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L29)
+
+#### `logical_header.Value.string`
+
+_No API documentation comment._
+
+```zig
+string: []const u8
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L30)
+
+#### `logical_header.Value.raw_token`
+
+_No API documentation comment._
+
+```zig
+raw_token: []const u8
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L31)
+
+### `logical_header.Entry`
+
+One logical header entry and the physical-card span from which it was decoded.
+
+Every text slice borrows storage from the owning `Snapshot.arena` or `ParsedAt.arena`.
+
+```zig
+pub const Entry = struct { ... };
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L37)
+
+#### `logical_header.Entry.kind`
+
+_No API documentation comment._
+
+```zig
+kind: EntryKind
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L38)
+
+#### `logical_header.Entry.value`
+
+_No API documentation comment._
+
+```zig
+value: Value = .none
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L39)
+
+#### `logical_header.Entry.keyword`
+
+_No API documentation comment._
+
+```zig
+keyword: []const u8
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L40)
+
+#### `logical_header.Entry.commentary_text`
+
+_No API documentation comment._
+
+```zig
+commentary_text: []const u8 = ""
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L41)
+
+#### `logical_header.Entry.comment`
+
+_No API documentation comment._
+
+```zig
+comment: ?[]const u8 = null
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L42)
+
+#### `logical_header.Entry.physical_first`
+
+_No API documentation comment._
+
+```zig
+physical_first: usize
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L43)
+
+#### `logical_header.Entry.physical_count`
+
+_No API documentation comment._
+
+```zig
+physical_count: usize = 1
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L44)
+
+#### `logical_header.Entry.hierarch`
+
+_No API documentation comment._
+
+```zig
+hierarch: bool = false
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L45)
+
+#### `logical_header.Entry.continued`
+
+_No API documentation comment._
+
+```zig
+continued: bool = false
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L46)
+
+#### `logical_header.Entry.malformed`
+
+_No API documentation comment._
+
+```zig
+malformed: bool = false
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L47)
+
+### `logical_header.Snapshot`
+
+Allocator-owned logical projection of a complete physical FITS header.
+
+Entry text slices point into `arena`; release both arrays together with `deinit`.
+
+```zig
+pub const Snapshot = struct { ... };
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L83)
+
+#### `logical_header.Snapshot.entries`
+
+_No API documentation comment._
+
+```zig
+entries: []Entry
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L84)
+
+#### `logical_header.Snapshot.arena`
+
+_No API documentation comment._
+
+```zig
+arena: []u8
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L85)
+
+#### `logical_header.Snapshot.physical_count`
+
+_No API documentation comment._
+
+```zig
+physical_count: usize
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L86)
+
+#### `logical_header.Snapshot.deinit`
+
+Release the entry array and shared text arena, leaving an empty snapshot.
+
+```zig
+pub fn deinit(self: *Snapshot, alloc: Allocator) void
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L89)
+
+#### `logical_header.Snapshot.build`
+
+Decode physical cards through END into an owned logical snapshot under `limits`.
+
+```zig
+pub fn build(alloc: Allocator, cards: []const Card, limits: Limits) (errors.HeaderError || errors.LimitError || Allocator.Error)!Snapshot
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L96)
+
+### `logical_header.ParsedAt`
+
+One valued logical record parsed at a physical-card index. Unlike `Snapshot.build`, this owns
+only the arena for the requested record and visits only that card plus its CONTINUE run. All
+slices in `entry` point into `arena` and remain valid until `deinit`.
+
+```zig
+pub const ParsedAt = struct { ... };
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L157)
+
+#### `logical_header.ParsedAt.entry`
+
+_No API documentation comment._
+
+```zig
+entry: Entry
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L158)
+
+#### `logical_header.ParsedAt.arena`
+
+_No API documentation comment._
+
+```zig
+arena: []u8
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L159)
+
+#### `logical_header.ParsedAt.deinit`
+
+Release the text arena owned by this run-local parse.
+
+```zig
+pub fn deinit(self: *ParsedAt, alloc: Allocator) void
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L162)
+
+### `logical_header.parseAt`
+
+Parse the valued record beginning at `first`. Returns `null` for END, commentary, blank, and
+orphaned CONTINUE cards. This is the run-local counterpart to `Snapshot.build`: it deliberately
+does not inspect unrelated cards before or after the requested logical record.
+
+```zig
+pub fn parseAt(alloc: Allocator, cards: []const Card, first: usize, limits: Limits) (errors.HeaderError || errors.LimitError || Allocator.Error)!?ParsedAt
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/logical.zig#L171)
 
 ## `Header`
 
@@ -3534,7 +4105,7 @@ The ordered cards of one HDU header (FR-HDR-5/7/11).
 pub const Header = @import("header/header.zig").Header
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L59)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L61)
 
 Resolved declaration:
 
@@ -3550,7 +4121,7 @@ _No API documentation comment._
 cards: std.ArrayList(Card) = .empty
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L30)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L30)
 
 ### `Header.inherit`
 
@@ -3561,7 +4132,7 @@ Set via `setInherit`. Never changes the bytes written — it only affects lookup
 inherit: ?*const Header = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L33)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L33)
 
 ### `Header.initEmpty`
 
@@ -3571,7 +4142,7 @@ An empty header (no cards). Add cards with `append`/`appendValue` or fill via `p
 pub fn initEmpty() Header
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L36)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L36)
 
 ### `Header.deinit`
 
@@ -3582,7 +4153,7 @@ needed.
 pub fn deinit(self: *Header, alloc: Allocator) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L42)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L42)
 
 ### `Header.parse`
 
@@ -3595,7 +4166,7 @@ list. Returns the number of cards consumed (including `END`); the header occupie
 pub fn parse(alloc: Allocator, reader: *block.BlockReader, first_card: u64, max_cards: usize) (HeaderError || errors.IoError || Allocator.Error)!struct { header: Header, cards_consumed: u64 }
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L50)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L50)
 
 ### `Header.count`
 
@@ -3605,7 +4176,7 @@ Number of cards (including `END`).
 pub fn count(self: *const Header) usize
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L64)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L64)
 
 ### `Header.at`
 
@@ -3615,7 +4186,7 @@ The `n`-th card (0-based). Caller ensures `n < count()`.
 pub fn at(self: *const Header, n: usize) *const Card
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L69)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L69)
 
 ### `Header.setInherit`
 
@@ -3626,7 +4197,7 @@ disable. Opt-in and read-only in effect (FR-HDR-14); serialization is unaffected
 pub fn setInherit(self: *Header, parent: ?*const Header) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L75)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L75)
 
 ### `Header.get`
 
@@ -3638,7 +4209,7 @@ Borrow the first card whose keyword name matches `name` (case-insensitive). Retu
 pub fn get(self: *const Header, name: []const u8) ValueError!*const Card
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L82)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L82)
 
 ### `Header.has`
 
@@ -3648,7 +4219,7 @@ Whether a keyword named `name` exists (case-insensitive), honoring `INHERIT`.
 pub fn has(self: *const Header, name: []const u8) bool
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L91)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L91)
 
 ### `Header.getValue`
 
@@ -3659,7 +4230,7 @@ String and aggregate values are available through `getString` and `getValueUnion
 pub fn getValue(self: *const Header, comptime T: type, name: []const u8) (ValueError || ConvError || HeaderError)!T
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L147)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L150)
 
 ### `Header.getString`
 
@@ -3671,7 +4242,7 @@ the value is not a string.
 pub fn getString(self: *const Header, alloc: Allocator, name: []const u8) (ValueError || HeaderError || Allocator.Error)![]u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L181)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L184)
 
 ### `Header.getLongString`
 
@@ -3686,7 +4257,7 @@ Honors `INHERIT` like `get`/`getString`.
 pub fn getLongString(self: *const Header, alloc: Allocator, name: []const u8) (ValueError || HeaderError || errors.LimitError || Allocator.Error)![]u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L200)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L203)
 
 ### `Header.getHierarch`
 
@@ -3699,7 +4270,7 @@ other variants own nothing. `error.KeywordNotFound` if no `HIERARCH` card matche
 pub fn getHierarch(self: *const Header, alloc: Allocator, name: []const u8) (ValueError || HeaderError || Allocator.Error)!value.KeywordValue
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L219)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L222)
 
 ### `Header.getValueUnion`
 
@@ -3712,7 +4283,7 @@ including the `complex_int`/`complex_float`/`undefined` variants that the scalar
 pub fn getValueUnion(self: *const Header, alloc: Allocator, name: []const u8) (ValueError || HeaderError || Allocator.Error)!value.KeywordValue
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L233)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L236)
 
 ### `Header.getComplex`
 
@@ -3725,7 +4296,7 @@ A `complex_int` is widened to floats and a real/integer scalar is taken as `{val
 pub fn getComplex(self: *const Header, name: []const u8) (ValueError || HeaderError)![2]f64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L242)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L245)
 
 ### `Header.comment`
 
@@ -3736,7 +4307,7 @@ the keyword is absent or has no comment (FR-HDR-5).
 pub fn comment(self: *const Header, name: []const u8) ?[]const u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L261)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L264)
 
 ### `Header.find`
 
@@ -3748,7 +4319,7 @@ Fill `out` with the indices of all cards whose names match the wildcard `pattern
 pub fn find(self: *const Header, pattern: []const u8, out: *Matches) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L271)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L287)
 
 ### `Header.append`
 
@@ -3758,7 +4329,7 @@ Append a pre-built card.
 pub fn append(self: *Header, alloc: Allocator, card: Card) Allocator.Error!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L289)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L305)
 
 ### `Header.appendValue`
 
@@ -3769,7 +4340,7 @@ in HDR-3b).
 pub fn appendValue(self: *Header, alloc: Allocator, name: []const u8, v: value.KeywordValue, comment_text: ?[]const u8) (HeaderError || Allocator.Error)!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L295)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L311)
 
 ### `Header.appendLongString`
 
@@ -3782,7 +4353,7 @@ plus one or more `CONTINUE` cards, or a single card when the string fits in 68 c
 pub fn appendLongString(self: *Header, alloc: Allocator, name: []const u8, str: []const u8, comment_text: ?[]const u8) (HeaderError || Allocator.Error)!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L304)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L320)
 
 ### `Header.appendRaw`
 
@@ -3792,7 +4363,7 @@ Append a raw 80-byte card, used by builders that format their own card bytes.
 pub fn appendRaw(self: *Header, alloc: Allocator, raw: *const [80]u8) (HeaderError || Allocator.Error)!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L311)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L327)
 
 ### `Header.ensureEnd`
 
@@ -3803,7 +4374,7 @@ before serialization.
 pub fn ensureEnd(self: *Header, alloc: Allocator) (HeaderError || Allocator.Error)!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L317)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L333)
 
 ### `Header.update`
 
@@ -3815,7 +4386,7 @@ is null and the keyword exists, its current comment is preserved.
 pub fn update(self: *Header, alloc: Allocator, name: []const u8, v: value.KeywordValue, comment_text: ?[]const u8) (HeaderError || Allocator.Error)!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L333)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L383)
 
 ### `Header.modify`
 
@@ -3826,7 +4397,7 @@ modify-in-place). `error.KeywordNotFound` if absent.
 pub fn modify(self: *Header, name: []const u8, v: value.KeywordValue, comment_text: ?[]const u8) (HeaderError || ValueError)!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L369)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L414)
 
 ### `Header.insert`
 
@@ -3836,7 +4407,7 @@ Insert a pre-built card at position `index` (0-based).
 pub fn insert(self: *Header, alloc: Allocator, index: usize, card: Card) Allocator.Error!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L376)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L425)
 
 ### `Header.delete`
 
@@ -3850,18 +4421,19 @@ garbage commentary that can splice onto a neighboring long string.
 pub fn delete(self: *Header, name: []const u8) ValueError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L385)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L434)
 
 ### `Header.rename`
 
 Rename keyword `old` to `new`, preserving its value/comment and position. The new name
-is normalized and validated (`error.BadKeywordName` on a bad alphabet).
+is normalized and validated (`error.BadKeywordName` on a bad alphabet). An allocator is
+required because transitions to or from HIERARCH may rechunk a continued string.
 
 ```zig
-pub fn rename(self: *Header, old: []const u8, new: []const u8) (ValueError || HeaderError)!void
+pub fn rename(self: *Header, alloc: Allocator, old: []const u8, new: []const u8) (ValueError || HeaderError || errors.LimitError || Allocator.Error)!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L408)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L442)
 
 ### `Header.reserveSpace`
 
@@ -3872,7 +4444,7 @@ place without rewriting following HDUs (FR-HDR-12, header-space pre-allocation).
 pub fn reserveSpace(self: *Header, alloc: Allocator, n: usize) (HeaderError || Allocator.Error)!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L418)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L470)
 
 ### `Header.writeTo`
 
@@ -3883,7 +4455,569 @@ boundary with spaces (FR-IO-2). The header must already contain an `END` card.
 pub fn writeTo(self: *const Header, writer: *block.BlockWriter) errors.IoError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/header/header.zig#L427)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/header.zig#L481)
+
+## `header_edit`
+
+Transactional non-structural header edits over an allocator-owned staged clone.
+
+```zig
+pub const header_edit = @import("header/edit.zig")
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L63)
+
+### `header_edit.Value`
+
+A borrowed value supplied by an edit. String storage belongs to the caller and only has to
+remain live for the duration of `apply`; all generated cards contain their own bytes.
+
+```zig
+pub const Value = union { ... };
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L24)
+
+#### `header_edit.Value.int`
+
+_No API documentation comment._
+
+```zig
+int: i64
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L25)
+
+#### `header_edit.Value.float`
+
+_No API documentation comment._
+
+```zig
+float: f64
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L26)
+
+#### `header_edit.Value.complex_int`
+
+_No API documentation comment._
+
+```zig
+complex_int: [2]i64
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L27)
+
+#### `header_edit.Value.complex_float`
+
+_No API documentation comment._
+
+```zig
+complex_float: [2]f64
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L28)
+
+#### `header_edit.Value.logical`
+
+_No API documentation comment._
+
+```zig
+logical: bool
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L29)
+
+#### `header_edit.Value.string`
+
+_No API documentation comment._
+
+```zig
+string: []const u8
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L30)
+
+#### `header_edit.Value.undefined`
+
+_No API documentation comment._
+
+```zig
+undefined
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L31)
+
+### `header_edit.Comment`
+
+Comment policy for an upsert. `preserve` retains the first matching logical record's effective
+comment and means no comment for a newly inserted key. `explicit = null` removes a comment;
+`explicit = slice` replaces it (an empty slice is equivalent to no comment on serialization).
+
+```zig
+pub const Comment = union { ... };
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L49)
+
+#### `header_edit.Comment.preserve`
+
+_No API documentation comment._
+
+```zig
+preserve
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L50)
+
+#### `header_edit.Comment.explicit`
+
+_No API documentation comment._
+
+```zig
+explicit: ?[]const u8
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L51)
+
+### `header_edit.Upsert`
+
+Borrowed key, value, and comment policy for one insert-or-update operation.
+
+```zig
+pub const Upsert = struct { ... };
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L55)
+
+#### `header_edit.Upsert.name`
+
+_No API documentation comment._
+
+```zig
+name: []const u8
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L56)
+
+#### `header_edit.Upsert.value`
+
+_No API documentation comment._
+
+```zig
+value: Value
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L57)
+
+#### `header_edit.Upsert.comment`
+
+_No API documentation comment._
+
+```zig
+comment: Comment = .preserve
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L58)
+
+### `header_edit.Rename`
+
+Borrowed source and destination names for one logical-key rename.
+
+```zig
+pub const Rename = struct { ... };
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L62)
+
+#### `header_edit.Rename.old`
+
+_No API documentation comment._
+
+```zig
+old: []const u8
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L63)
+
+#### `header_edit.Rename.new`
+
+_No API documentation comment._
+
+```zig
+new: []const u8
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L64)
+
+### `header_edit.Commentary`
+
+One COMMENT, HISTORY, or blank commentary record to append.
+
+```zig
+pub const Commentary = struct { ... };
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L68)
+
+#### `header_edit.Commentary.keyword`
+
+Must be `COMMENT`, `HISTORY`, or the empty keyword (case-insensitive).
+
+```zig
+keyword: []const u8
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L70)
+
+#### `header_edit.Commentary.text`
+
+_No API documentation comment._
+
+```zig
+text: []const u8
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L71)
+
+### `header_edit.RawInsert`
+
+Borrowed run of pre-parsed physical cards and its staged-header insertion point.
+
+```zig
+pub const RawInsert = struct { ... };
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L75)
+
+#### `header_edit.RawInsert.index`
+
+Physical card index in the staged header. The run is inserted before the card at `index`;
+`index == END` inserts immediately before END. Inserting after END is invalid.
+
+```zig
+index: usize
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L78)
+
+#### `header_edit.RawInsert.cards`
+
+_No API documentation comment._
+
+```zig
+cards: []const [80]u8
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L79)
+
+### `header_edit.Edit`
+
+One borrowed staged operation. Every slice is read only during `apply`.
+
+```zig
+pub const Edit = union { ... };
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L83)
+
+#### `header_edit.Edit.upsert`
+
+_No API documentation comment._
+
+```zig
+upsert: Upsert
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L84)
+
+#### `header_edit.Edit.delete_first`
+
+Delete the first logical record named by the payload; absence is `KeywordNotFound`.
+
+```zig
+delete_first: []const u8
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L86)
+
+#### `header_edit.Edit.delete_all`
+
+Delete every logical record named by the payload; absence is a successful no-op.
+
+```zig
+delete_all: []const u8
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L88)
+
+#### `header_edit.Edit.rename`
+
+_No API documentation comment._
+
+```zig
+rename: Rename
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L89)
+
+#### `header_edit.Edit.append_commentary`
+
+_No API documentation comment._
+
+```zig
+append_commentary: Commentary
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L90)
+
+#### `header_edit.Edit.append_raw`
+
+Append a parsed raw-card run immediately before END.
+
+```zig
+append_raw: []const [80]u8
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L92)
+
+#### `header_edit.Edit.insert_raw`
+
+Insert a parsed raw-card run at a physical staged-header index.
+
+```zig
+insert_raw: RawInsert
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L94)
+
+#### `header_edit.Edit.reserve_blanks`
+
+Insert this many all-space reserved cards immediately before END.
+
+```zig
+reserve_blanks: usize
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L96)
+
+### `header_edit.ApplyError`
+
+Errors that can arise while validating, allocating, or staging a header edit batch.
+
+```zig
+pub const ApplyError = errors.HeaderError || errors.HeaderEditError || errors.ValueError || errors.LimitError || Allocator.Error
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L100)
+
+#### `header_edit.ApplyError.NonAsciiInHeader`
+
+_Error member._
+
+```zig
+error.NonAsciiInHeader
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L24)
+
+#### `header_edit.ApplyError.BadKeywordName`
+
+_Error member._
+
+```zig
+error.BadKeywordName
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L25)
+
+#### `header_edit.ApplyError.BadValueSyntax`
+
+_Error member._
+
+```zig
+error.BadValueSyntax
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L26)
+
+#### `header_edit.ApplyError.UnterminatedString`
+
+_Error member._
+
+```zig
+error.UnterminatedString
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L27)
+
+#### `header_edit.ApplyError.MissingEnd`
+
+_Error member._
+
+```zig
+error.MissingEnd
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L28)
+
+#### `header_edit.ApplyError.BadContinue`
+
+_Error member._
+
+```zig
+error.BadContinue
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L29)
+
+#### `header_edit.ApplyError.CardOverflow`
+
+_Error member._
+
+```zig
+error.CardOverflow
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L30)
+
+#### `header_edit.ApplyError.StructuralKeyword`
+
+_Error member._
+
+```zig
+error.StructuralKeyword
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L36)
+
+#### `header_edit.ApplyError.InvalidHeaderOperation`
+
+_Error member._
+
+```zig
+error.InvalidHeaderOperation
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L37)
+
+#### `header_edit.ApplyError.TransactionConflict`
+
+_Error member._
+
+```zig
+error.TransactionConflict
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L38)
+
+#### `header_edit.ApplyError.BufferTooSmall`
+
+_Error member._
+
+```zig
+error.BufferTooSmall
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L39)
+
+#### `header_edit.ApplyError.WrongValueType`
+
+_Error member._
+
+```zig
+error.WrongValueType
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L46)
+
+#### `header_edit.ApplyError.ValueUndefined`
+
+_Error member._
+
+```zig
+error.ValueUndefined
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L47)
+
+#### `header_edit.ApplyError.KeywordNotFound`
+
+_Error member._
+
+```zig
+error.KeywordNotFound
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L48)
+
+#### `header_edit.ApplyError.LimitExceeded`
+
+_Error member._
+
+```zig
+error.LimitExceeded
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L107)
+
+### `header_edit.apply`
+
+Apply `edits` sequentially to an allocator-owned clone of `source`, using `kind` to distinguish
+real layout keywords from context-inapplicable user metadata.
+
+On success the caller owns the returned `Header` and must call `deinit(alloc)`. On any failure,
+all staged storage is discarded and `source` remains byte-for-byte unchanged. The output always
+has exactly one final END card, even when the input was missing END or contained duplicates.
+
+```zig
+pub fn apply(alloc: Allocator, source: *const Header, kind: HduKind, edits: []const Edit) ApplyError!Header
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L108)
+
+### `header_edit.applyWithFailure`
+
+Variant used by descriptor-based ABIs that need to report which sequential operation failed.
+`failed_index` is set to `edits.len` until an operation returns an error.
+
+```zig
+pub fn applyWithFailure(alloc: Allocator, source: *const Header, kind: HduKind, edits: []const Edit, failed_index: *usize) ApplyError!Header
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L114)
+
+### `header_edit.applyWithFailureAndLimits`
+
+Limits-aware descriptor-ABI entry point. Resource ceilings are checked before cloning or
+growing a card array, and the same limits are used by the one logical parse needed for a
+layout-changing rename. The wrappers above use default resource limits.
+
+```zig
+pub fn applyWithFailureAndLimits(
+    alloc: Allocator,
+    source: *const Header,
+    kind: HduKind,
+    edits: []const Edit,
+    limits: Limits,
+    failed_index: *usize,
+) ApplyError!Header
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L122)
+
+### `header_edit.isStructural`
+
+Whether `name` controls the layout or interpretation of an HDU of `kind`. Image-like HDUs may
+carry table/compression-looking names as inert user metadata; those names remain protected on
+table HDUs so an edit cannot invalidate column geometry or seed a partial compression
+convention.
+
+```zig
+pub fn isStructural(name: []const u8, kind: HduKind) bool
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/header/edit.zig#L251)
 
 ## `Fits`
 
@@ -3893,7 +5027,7 @@ The FITS file handle (open/create/navigate/build).
 pub const Fits = fits_mod.Fits
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L64)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L68)
 
 Resolved declaration:
 
@@ -3909,7 +5043,7 @@ _No API documentation comment._
 alloc: Allocator
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L76)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L76)
 
 ### `Fits.dev`
 
@@ -3919,7 +5053,7 @@ _No API documentation comment._
 dev: Device
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L77)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L77)
 
 ### `Fits.mode`
 
@@ -3929,7 +5063,7 @@ _No API documentation comment._
 mode: Mode
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L78)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L78)
 
 ### `Fits.limits`
 
@@ -3939,7 +5073,7 @@ _No API documentation comment._
 limits: Limits
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L79)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L79)
 
 ### `Fits.diag`
 
@@ -3949,7 +5083,7 @@ _No API documentation comment._
 diag: ?*Diagnostics
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L80)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L80)
 
 ### `Fits.checksum_on_close`
 
@@ -3959,7 +5093,7 @@ _No API documentation comment._
 checksum_on_close: bool
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L81)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L81)
 
 ### `Fits.hdus`
 
@@ -3969,7 +5103,7 @@ Lazily-scanned HDUs; each is individually allocated for pointer stability (§10.
 hdus: std.ArrayList(*Hdu) = .empty
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L83)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L83)
 
 ### `Fits.chdu`
 
@@ -3979,7 +5113,7 @@ Current-HDU index (0-based; renamed from `current` to avoid a field/method colli
 chdu: usize = 0
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L85)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L85)
 
 ### `Fits.reader`
 
@@ -3989,7 +5123,7 @@ _No API documentation comment._
 reader: block.BlockReader
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L86)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L86)
 
 ### `Fits.scan_off`
 
@@ -3999,7 +5133,7 @@ Byte offset where the next unscanned HDU begins.
 scan_off: u64 = 0
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L88)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L88)
 
 ### `Fits.fully_scanned`
 
@@ -4009,7 +5143,7 @@ _No API documentation comment._
 fully_scanned: bool = false
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L89)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L89)
 
 ### `Fits.owns_device`
 
@@ -4019,7 +5153,7 @@ Whether `deinit` closes the device (true when the handle created it, e.g. `openF
 owns_device: bool = false
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L91)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L91)
 
 ### `Fits.backing_mem`
 
@@ -4031,7 +5165,7 @@ stored in `dev` points into it.
 backing_mem: ?*MemoryDevice = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L95)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L95)
 
 ### `Fits.checksum_hook`
 
@@ -4041,7 +5175,7 @@ Hook registered by the checksum module; invoked by `flush` when `checksum_on_clo
 checksum_hook: ?*const fn (*Fits) FitsError!void = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L97)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L97)
 
 ### `Fits.open`
 
@@ -4052,7 +5186,7 @@ on demand (§10.3). A read-only device makes write operations `error.NotWritable
 pub fn open(alloc: Allocator, dev: Device, mode: Mode, opts: OpenOpts) FitsError!Fits
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L101)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L101)
 
 ### `Fits.create`
 
@@ -4062,7 +5196,7 @@ Create a new (empty) FITS file over `dev`. Build HDUs with `appendImageHdu` etc.
 pub fn create(alloc: Allocator, dev: Device, opts: OpenOpts) FitsError!Fits
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L113)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L113)
 
 ### `Fits.openFile`
 
@@ -4075,7 +5209,7 @@ build the file uncompressed, then `saveGzipFile`.
 pub fn openFile(alloc: Allocator, path: []const u8, mode: Mode, opts: OpenOpts) FitsError!Fits
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L129)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L129)
 
 ### `Fits.createFile`
 
@@ -4085,7 +5219,7 @@ Create a new on-disk file by path (the handle owns and closes the device).
 pub fn createFile(alloc: Allocator, path: []const u8, opts: OpenOpts) FitsError!Fits
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L150)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L150)
 
 ### `Fits.openGzip`
 
@@ -4099,7 +5233,7 @@ payload that inflates past `opts.limits.max_open_alloc` as `error.LimitExceeded`
 pub fn openGzip(alloc: Allocator, compressed: []const u8, opts: OpenOpts) FitsError!Fits
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L159)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L159)
 
 ### `Fits.saveGzipFile`
 
@@ -4112,7 +5246,7 @@ written to a freshly created file; the handle itself is unchanged. Sizes above
 pub fn saveGzipFile(self: *Fits, path: []const u8) FitsError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L190)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L190)
 
 ### `Fits.deinit`
 
@@ -4122,7 +5256,7 @@ Release all resources. Closes the device if the handle created it.
 pub fn deinit(self: *Fits) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L219)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L219)
 
 ### `Fits.hduCount`
 
@@ -4132,7 +5266,7 @@ Total number of HDUs (forces a full scan) (FR-HDU-1).
 pub fn hduCount(self: *Fits) FitsError!usize
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L309)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L309)
 
 ### `Fits.select`
 
@@ -4142,7 +5276,7 @@ Select HDU `n` (1-based) as the current HDU and return it (FR-HDU-3).
 pub fn select(self: *Fits, n: usize) FitsError!*Hdu
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L315)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L315)
 
 ### `Fits.move`
 
@@ -4152,7 +5286,7 @@ Move the current HDU by `delta` (relative navigation) and return it.
 pub fn move(self: *Fits, delta: isize) FitsError!*Hdu
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L324)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L324)
 
 ### `Fits.selectByName`
 
@@ -4163,7 +5297,7 @@ if `extver` is given, whose `EXTVER` matches (FR-HDU-3).
 pub fn selectByName(self: *Fits, extname: []const u8, extver: ?i64) FitsError!*Hdu
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L333)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L333)
 
 ### `Fits.current`
 
@@ -4173,7 +5307,7 @@ The current HDU (CHDU). Valid after `open` (HDU 1) or any navigation/append.
 pub fn current(self: *Fits) *Hdu
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L351)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L351)
 
 ### `Fits.appendHdu`
 
@@ -4188,7 +5322,7 @@ is the general programmatic-builder primitive (FR-HDU-4, FR-TPL-2) that the type
 pub fn appendHdu(self: *Fits, header_in: Header) FitsError!*Hdu
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L363)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L363)
 
 ### `Fits.appendImageHdu`
 
@@ -4200,7 +5334,7 @@ complete image-construction path — no template required (FR-TPL-2).
 pub fn appendImageHdu(self: *Fits, spec: ImageSpec) FitsError!*Hdu
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L427)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L427)
 
 ### `Fits.resizeHduData`
 
@@ -4214,7 +5348,7 @@ re-inits the block reader (FR-HDU-4).
 pub fn resizeHduData(self: *Fits, hdu: *Hdu, new_data_bytes: u64) FitsError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L566)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L575)
 
 ### `Fits.refreshGeometry`
 
@@ -4226,7 +5360,7 @@ count (§4.4.1.1). Pair with `resizeHduData`/`rewriteHeaderInPlace` to commit th
 pub fn refreshGeometry(self: *Fits, hdu: *Hdu) FitsError!u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L595)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L604)
 
 ### `Fits.rewriteHeaderInPlace`
 
@@ -4239,7 +5373,25 @@ structural keywords (`NAXISn`/`TFORM`/`TFIELDS`/`BITPIX`). Re-inits the block re
 pub fn rewriteHeaderInPlace(self: *Fits, hdu: *Hdu) FitsError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L656)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L665)
+
+### `Fits.replaceHeaderInPlace`
+
+Commit a fully staged, non-structural replacement header with one serialization and at
+most one following-tail move. On success `staged` receives the former live header (the
+caller must deinit it) and the HDU owns the staged cards. On any failure detected before
+device mutation, both values are untouched. Same-block write failures restore the saved
+header bytes; a completed block-count shift is best-effort reversed before returning.
+
+This deliberately does not recompute image/table geometry. Callers must reject edits to
+geometry-defining keywords before entering this method; structural builders continue to
+use `rewriteHeaderInPlace`.
+
+```zig
+pub fn replaceHeaderInPlace(self: *Fits, hdu: *Hdu, staged: *Header) FitsError!void
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L730)
 
 ### `Fits.deleteHdu`
 
@@ -4251,7 +5403,7 @@ with `error.WrongHduType` (FR-HDU-4).
 pub fn deleteHdu(self: *Fits, n: usize) FitsError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L714)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L796)
 
 ### `Fits.copyHdu`
 
@@ -4264,7 +5416,7 @@ when the copy is parsed.
 pub fn copyHdu(self: *Fits, src_n: usize) FitsError!*Hdu
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L742)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L824)
 
 ### `Fits.flush`
 
@@ -4274,7 +5426,7 @@ Flush buffered writes to the device, optionally updating checksums first (FR-SUM
 pub fn flush(self: *Fits) FitsError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L802)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L884)
 
 ### `Fits.device`
 
@@ -4284,7 +5436,7 @@ The device underlying this handle (for low-level access, e.g. checksum computati
 pub fn device(self: *Fits) Device
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L810)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L892)
 
 ## `Mode`
 
@@ -4294,7 +5446,7 @@ Open mode for a file handle.
 pub const Mode = fits_mod.Mode
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L66)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L70)
 
 Resolved declaration:
 
@@ -4310,7 +5462,7 @@ _No API documentation comment._
 read_only
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L54)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L54)
 
 ### `Mode.read_write`
 
@@ -4320,7 +5472,7 @@ _No API documentation comment._
 read_write
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L54)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L54)
 
 ### `Mode.create`
 
@@ -4330,7 +5482,7 @@ _No API documentation comment._
 create
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L54)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L54)
 
 ## `OpenOpts`
 
@@ -4340,7 +5492,7 @@ Options for `open`/`create`.
 pub const OpenOpts = fits_mod.OpenOpts
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L68)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L72)
 
 Resolved declaration:
 
@@ -4356,7 +5508,7 @@ Optional diagnostics sink for the most-recent failure (FR-ERR-3).
 diag: ?*Diagnostics = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L59)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L59)
 
 ### `OpenOpts.limits`
 
@@ -4366,7 +5518,7 @@ Resource limits (NFR-SAFE-1).
 limits: Limits = .{}
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L61)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L61)
 
 ### `OpenOpts.checksum_on_close`
 
@@ -4376,7 +5528,7 @@ Update `CHECKSUM`/`DATASUM` automatically on `flush`/`deinit` (FR-SUM-3).
 checksum_on_close: bool = false
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L63)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L63)
 
 ## `ImageSpec`
 
@@ -4386,7 +5538,7 @@ Specification for a programmatically-built image HDU (FR-TPL-2).
 pub const ImageSpec = fits_mod.ImageSpec
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L70)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L74)
 
 Resolved declaration:
 
@@ -4402,7 +5554,7 @@ pub const ImageSpec = struct { ... };
 bitpix: i64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L69)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L69)
 
 ### `ImageSpec.axes`
 
@@ -4412,7 +5564,7 @@ Per-axis lengths (most-rapidly-varying first); `len` is `NAXIS` (0–999).
 axes: []const u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/fits.zig#L71)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fits.zig#L71)
 
 ## `Hdu`
 
@@ -4422,7 +5574,7 @@ One Header/Data Unit (FR-HDU-1/2).
 pub const Hdu = @import("hdu.zig").Hdu
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L72)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L76)
 
 Resolved declaration:
 
@@ -4438,7 +5590,7 @@ _No API documentation comment._
 kind: HduKind
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/hdu.zig#L37)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/hdu.zig#L37)
 
 ### `Hdu.header`
 
@@ -4448,7 +5600,19 @@ _No API documentation comment._
 header: Header
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/hdu.zig#L38)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/hdu.zig#L38)
+
+### `Hdu.header_revision`
+
+Monotonic in-process generation of the logical header. Snapshot callers use this to
+detect a mutation between their capacity query and fill calls. It is deliberately not
+serialized into the FITS file and starts at one for every newly scanned/built HDU.
+
+```zig
+header_revision: u64 = 1
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/hdu.zig#L42)
 
 ### `Hdu.header_off`
 
@@ -4458,7 +5622,7 @@ Byte offset of this HDU's first header card.
 header_off: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/hdu.zig#L40)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/hdu.zig#L44)
 
 ### `Hdu.data_off`
 
@@ -4468,7 +5632,7 @@ Byte offset of the data unit (first byte after the padded header).
 data_off: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/hdu.zig#L42)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/hdu.zig#L46)
 
 ### `Hdu.data_bytes`
 
@@ -4478,7 +5642,7 @@ Logical data length in bytes (pre-padding; checksums use the padded length, §16
 data_bytes: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/hdu.zig#L44)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/hdu.zig#L48)
 
 ### `Hdu.bitpix`
 
@@ -4488,7 +5652,7 @@ data_bytes: u64
 bitpix: i64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/hdu.zig#L46)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/hdu.zig#L50)
 
 ### `Hdu.naxis`
 
@@ -4498,7 +5662,7 @@ bitpix: i64
 naxis: u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/hdu.zig#L48)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/hdu.zig#L52)
 
 ### `Hdu.axes`
 
@@ -4508,7 +5672,7 @@ Per-axis lengths `NAXISn` (owned; length == `naxis`).
 axes: []u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/hdu.zig#L50)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/hdu.zig#L54)
 
 ### `Hdu.pcount`
 
@@ -4518,7 +5682,7 @@ axes: []u64
 pcount: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/hdu.zig#L52)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/hdu.zig#L56)
 
 ### `Hdu.gcount`
 
@@ -4528,7 +5692,19 @@ pcount: u64
 gcount: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/hdu.zig#L54)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/hdu.zig#L58)
+
+### `Hdu.bumpHeaderRevision`
+
+Advance the in-process logical-header generation, reserving zero as an invalid/sentinel
+value for foreign callers. Call this as soon as an in-memory header mutation becomes
+externally observable, including an error path that leaves changed cards behind.
+
+```zig
+pub fn bumpHeaderRevision(self: *Hdu) void
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/hdu.zig#L63)
 
 ### `Hdu.init`
 
@@ -4548,7 +5724,7 @@ pub fn init(
     ) (StructError || errors.ConvError || errors.ValueError || errors.HeaderError || errors.LimitError || Allocator.Error)!Hdu
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/hdu.zig#L60)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/hdu.zig#L72)
 
 ### `Hdu.deinit`
 
@@ -4558,7 +5734,7 @@ Release the parsed axis list and header owned by this HDU.
 pub fn deinit(self: *Hdu, alloc: Allocator) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/hdu.zig#L92)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/hdu.zig#L105)
 
 ### `Hdu.totalBytes`
 
@@ -4568,7 +5744,7 @@ Total bytes occupied by this HDU on disk (padded header + padded data).
 pub fn totalBytes(self: *const Hdu) u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/hdu.zig#L98)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/hdu.zig#L111)
 
 ### `Hdu.nextOff`
 
@@ -4578,7 +5754,7 @@ Byte offset of the HDU following this one.
 pub fn nextOff(self: *const Hdu) u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/hdu.zig#L106)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/hdu.zig#L119)
 
 ### `Hdu.elemBytes`
 
@@ -4588,7 +5764,7 @@ Bytes per pixel/element, `|BITPIX|/8`.
 pub fn elemBytes(self: *const Hdu) u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/hdu.zig#L114)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/hdu.zig#L127)
 
 ### `Hdu.recomputeGeometry`
 
@@ -4606,7 +5782,7 @@ relies on — a torn `naxis>0, axes.len==0` state (the old behavior) OOB-indexed
 pub fn recomputeGeometry(self: *Hdu, alloc: Allocator, lim: Limits) (StructError || errors.ConvError || errors.ValueError || errors.HeaderError || errors.LimitError || Allocator.Error)!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/hdu.zig#L128)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/hdu.zig#L141)
 
 ## `HduKind`
 
@@ -4616,7 +5792,7 @@ The kind of an HDU.
 pub const HduKind = @import("hdu.zig").HduKind
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L74)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L78)
 
 Resolved declaration:
 
@@ -4632,7 +5808,7 @@ _No API documentation comment._
 primary
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/hdu.zig#L21)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/hdu.zig#L21)
 
 ### `HduKind.image`
 
@@ -4642,7 +5818,7 @@ _No API documentation comment._
 image
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/hdu.zig#L22)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/hdu.zig#L22)
 
 ### `HduKind.ascii_table`
 
@@ -4652,7 +5828,7 @@ _No API documentation comment._
 ascii_table
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/hdu.zig#L23)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/hdu.zig#L23)
 
 ### `HduKind.binary_table`
 
@@ -4662,7 +5838,7 @@ _No API documentation comment._
 binary_table
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/hdu.zig#L24)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/hdu.zig#L24)
 
 ### `HduKind.random_groups`
 
@@ -4672,7 +5848,7 @@ _No API documentation comment._
 random_groups
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/hdu.zig#L25)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/hdu.zig#L25)
 
 ### `HduKind.isImageLike`
 
@@ -4682,7 +5858,7 @@ Whether this kind carries an image-like data array (primary, IMAGE, random group
 pub fn isImageLike(self: HduKind) bool
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/hdu.zig#L28)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/hdu.zig#L28)
 
 ## `open`
 
@@ -4692,7 +5868,7 @@ Open an existing FITS file over a device (FR-HDU-1).
 pub const open = Fits.open
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L77)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L81)
 
 Resolved declaration:
 
@@ -4708,7 +5884,7 @@ Create a new FITS file over a device.
 pub const create = Fits.create
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L79)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L83)
 
 Resolved declaration:
 
@@ -4725,7 +5901,7 @@ transparently decompressed (FR-RMT-2).
 pub const openFile = Fits.openFile
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L82)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L86)
 
 Resolved declaration:
 
@@ -4741,7 +5917,7 @@ Open a whole-file gzip-compressed FITS image already in memory (FR-RMT-2).
 pub const openGzip = Fits.openGzip
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L84)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L88)
 
 Resolved declaration:
 
@@ -4757,7 +5933,7 @@ Create a new on-disk FITS file by path.
 pub const createFile = Fits.createFile
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L86)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L90)
 
 Resolved declaration:
 
@@ -4773,7 +5949,7 @@ A typed view over an HDU's image data array (FR-IMG-*).
 pub const ImageView = image_mod.ImageView
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L91)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L95)
 
 Resolved declaration:
 
@@ -4789,7 +5965,7 @@ _No API documentation comment._
 fits: *Fits
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/image.zig#L71)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/image.zig#L71)
 
 ### `ImageView.hdu`
 
@@ -4799,7 +5975,7 @@ _No API documentation comment._
 hdu: *Hdu
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/image.zig#L72)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/image.zig#L72)
 
 ### `ImageView.of`
 
@@ -4812,7 +5988,7 @@ regardless of compression. A compressed view decodes transparently through `Tile
 pub fn of(fits: *Fits, hdu: *Hdu) errors.StructError!ImageView
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/image.zig#L78)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/image.zig#L78)
 
 ### `ImageView.isCompressed`
 
@@ -4823,7 +5999,7 @@ reports its *uncompressed* geometry from the `Z*` keywords and decodes through `
 pub fn isCompressed(self: *const ImageView) bool
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/image.zig#L88)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/image.zig#L88)
 
 ### `ImageView.append`
 
@@ -4833,7 +6009,7 @@ Append a new image HDU to `fits` and return a view over it (FR-TPL-2 convenience
 pub fn append(fits: *Fits, spec: @import("fits.zig").ImageSpec) (@import("fits.zig").FitsError)!ImageView
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/image.zig#L94)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/image.zig#L94)
 
 ### `ImageView.reshape`
 
@@ -4855,7 +6031,7 @@ must be ≤ 999 (`error.BadNaxis`). After a successful call the view is fully us
 pub fn reshape(self: *ImageView, new_bitpix: i64, new_axes: []const u64) ImageError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/image.zig#L112)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/image.zig#L112)
 
 ### `ImageView.bitpix`
 
@@ -4866,7 +6042,7 @@ pub fn reshape(self: *ImageView, new_bitpix: i64, new_axes: []const u64) ImageEr
 pub fn bitpix(self: *const ImageView) i64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/image.zig#L150)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/image.zig#L150)
 
 ### `ImageView.dims`
 
@@ -4879,7 +6055,7 @@ storage), so prefer `elementCount`/`TiledImage` when the HDU may be compressed.
 pub fn dims(self: *const ImageView) []const u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/image.zig#L159)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/image.zig#L159)
 
 ### `ImageView.elementCount`
 
@@ -4890,7 +6066,7 @@ the product of `ZNAXISn` (the uncompressed pixel count).
 pub fn elementCount(self: *const ImageView) u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/image.zig#L165)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/image.zig#L165)
 
 ### `ImageView.readAll`
 
@@ -4903,7 +6079,7 @@ apply only to the uncompressed path.
 pub fn readAll(self: *ImageView, comptime T: type, out: []T, opts: ReadOpts(T)) ImageError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/image.zig#L206)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/image.zig#L206)
 
 ### `ImageView.readPixels`
 
@@ -4913,7 +6089,7 @@ Read `out.len` contiguous pixels starting at the N-D coordinate `first` (FR-IMG-
 pub fn readPixels(self: *ImageView, comptime T: type, first: []const u64, out: []T, opts: ReadOpts(T)) ImageError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/image.zig#L222)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/image.zig#L222)
 
 ### `ImageView.writeAll`
 
@@ -4923,7 +6099,7 @@ Write the entire array from `in` (exactly `elementCount()` elements).
 pub fn writeAll(self: *ImageView, comptime T: type, in: []const T, opts: WriteOpts(T)) ImageError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/image.zig#L234)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/image.zig#L234)
 
 ### `ImageView.writePixels`
 
@@ -4933,7 +6109,7 @@ Write `in.len` contiguous pixels starting at the N-D coordinate `first`.
 pub fn writePixels(self: *ImageView, comptime T: type, first: []const u64, in: []const T, opts: WriteOpts(T)) ImageError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/image.zig#L241)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/image.zig#L241)
 
 ### `ImageView.readSection`
 
@@ -4945,7 +6121,7 @@ equal the product of per-axis selected counts `(upper-lower)/stride + 1`.
 pub fn readSection(self: *ImageView, comptime T: type, lower: []const u64, upper: []const u64, stride: ?[]const u64, out: []T, opts: ReadOpts(T)) ImageError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/image.zig#L252)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/image.zig#L252)
 
 ### `ImageView.writeSection`
 
@@ -4955,7 +6131,7 @@ Write a rectangular section (symmetric with `readSection`).
 pub fn writeSection(self: *ImageView, comptime T: type, lower: []const u64, upper: []const u64, stride: ?[]const u64, in: []const T, opts: WriteOpts(T)) ImageError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/image.zig#L258)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/image.zig#L258)
 
 ## `Scaling`
 
@@ -4965,7 +6141,7 @@ Linear scaling state (BSCALE/BZERO/BLANK).
 pub const Scaling = image_mod.Scaling
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L93)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L97)
 
 Resolved declaration:
 
@@ -4981,7 +6157,7 @@ _No API documentation comment._
 bscale: f64 = 1
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/image.zig#L29)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/image.zig#L29)
 
 ### `Scaling.bzero`
 
@@ -4991,7 +6167,7 @@ _No API documentation comment._
 bzero: f64 = 0
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/image.zig#L30)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/image.zig#L30)
 
 ### `Scaling.blank`
 
@@ -5001,7 +6177,7 @@ Integer null sentinel (raw, pre-scale), from `BLANK`.
 blank: ?i64 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/image.zig#L32)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/image.zig#L32)
 
 ### `Scaling.mode`
 
@@ -5011,7 +6187,7 @@ Whether scaling is applied (`apply`) or stored values are exposed unscaled (`raw
 mode: enum { apply, raw } = .apply
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/image.zig#L34)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/image.zig#L34)
 
 ## `BinTable`
 
@@ -5021,7 +6197,7 @@ Binary-table column view (FR-BTB-*).
 pub const BinTable = @import("table/binary.zig").BinTable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L97)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L101)
 
 Resolved declaration:
 
@@ -5037,7 +6213,7 @@ The owning file handle (provides the device and allocator).
 fits: *Fits
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/binary.zig#L106)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L107)
 
 ### `BinTable.hdu`
 
@@ -5047,7 +6223,7 @@ The underlying binary-table HDU.
 hdu: *Hdu
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/binary.zig#L108)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L109)
 
 ### `BinTable.columns`
 
@@ -5057,7 +6233,7 @@ Owned, ordered column descriptors (length == `TFIELDS`).
 columns: []Column
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/binary.zig#L110)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L111)
 
 ### `BinTable.naxis1`
 
@@ -5067,7 +6243,7 @@ columns: []Column
 naxis1: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/binary.zig#L112)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L113)
 
 ### `BinTable.naxis2`
 
@@ -5077,7 +6253,7 @@ naxis1: u64
 naxis2: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/binary.zig#L114)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L115)
 
 ### `BinTable.of`
 
@@ -5090,7 +6266,7 @@ HDU; `error.BadDimensions` when the field widths do not sum to `NAXIS1`.
 pub fn of(fits: *Fits, hdu: *Hdu) OpenError!BinTable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/binary.zig#L120)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L121)
 
 ### `BinTable.deinit`
 
@@ -5100,7 +6276,7 @@ Release the owned column descriptors.
 pub fn deinit(self: *BinTable, alloc: Allocator) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/binary.zig#L134)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L135)
 
 ### `BinTable.rowCount`
 
@@ -5110,7 +6286,7 @@ Number of rows (`NAXIS2`).
 pub fn rowCount(self: *const BinTable) u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/binary.zig#L140)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L141)
 
 ### `BinTable.columnCount`
 
@@ -5120,7 +6296,7 @@ Number of columns (`TFIELDS`).
 pub fn columnCount(self: *const BinTable) u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/binary.zig#L145)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L146)
 
 ### `BinTable.columnByName`
 
@@ -5132,7 +6308,7 @@ columns never match. `out` is reset first; `out.overflow` flags truncation.
 pub fn columnByName(self: *const BinTable, pat: []const u8, out: *Matches) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/binary.zig#L152)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L153)
 
 ### `BinTable.resolve`
 
@@ -5144,7 +6320,7 @@ column, many ⇒ `error.AmbiguousColumn`.
 pub fn resolve(self: *const BinTable, col: ColumnRef) errors.TableError!u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/binary.zig#L164)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L165)
 
 ### `BinTable.readColumn`
 
@@ -5157,7 +6333,32 @@ or `2×repeat` for complex; bytes for `A`; bits for `X`).
 pub fn readColumn(self: *BinTable, comptime T: type, col: ColumnRef, first_row: u64, out: []T, opts: ReadOpts(T)) AccessError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/binary.zig#L186)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L187)
+
+### `BinTable.readColumnStrided`
+
+Read `nrows` consecutive cells directly into a caller-owned byte buffer. Each decoded
+cell starts at `out[row * row_stride]`; elements inside a cell remain contiguous. The
+destination may be byte-aligned (for example, a packed NumPy structured-array field).
+`out` must cover `(nrows - 1) * row_stride + cellSlots * @sizeOf(T)` bytes.
+
+```zig
+pub fn readColumnStrided(self: *BinTable, comptime T: type, col: ColumnRef, first_row: u64, nrows: u64, out: []u8, row_stride: usize, opts: ReadOpts(T)) AccessError!void
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L207)
+
+### `BinTable.readColumnStrStrided`
+
+Read fixed-width text cells into a row-strided byte destination. When
+`normalize_nulpad` is set, trailing FITS spaces/NULs become NUL padding suitable for a
+fixed-width byte-string array. `width` must equal the column's caller-visible slot count.
+
+```zig
+pub fn readColumnStrStrided(self: *BinTable, col: ColumnRef, first_row: u64, nrows: u64, out: []u8, width: usize, row_stride: usize, normalize_nulpad: bool) AccessError!void
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L249)
 
 ### `BinTable.readCell`
 
@@ -5168,7 +6369,7 @@ loss is `error.PrecisionLoss`, FR-CONV-1). `out.len` must equal the cell element
 pub fn readCell(self: *BinTable, comptime T: type, col: ColumnRef, row: u64, out: []T, opts: ReadOpts(T)) AccessError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/binary.zig#L209)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L265)
 
 ### `BinTable.writeColumn`
 
@@ -5180,7 +6381,7 @@ read-only handle.
 pub fn writeColumn(self: *BinTable, comptime T: type, col: ColumnRef, first_row: u64, in: []const T, opts: WriteOpts(T)) AccessError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/binary.zig#L220)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L276)
 
 ### `BinTable.writeCell`
 
@@ -5191,7 +6392,48 @@ Write the single cell at (`row`, `col`) from `in` under the **scalar** policy.
 pub fn writeCell(self: *BinTable, comptime T: type, col: ColumnRef, row: u64, in: []const T, opts: WriteOpts(T)) AccessError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/binary.zig#L244)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L334)
+
+### `BinTable.readRowWindow`
+
+Read complete consecutive rows into a caller-owned window.  This is primarily used by
+the multi-column iterator so every bound column can be decoded from one physical read.
+
+```zig
+pub fn readRowWindow(self: *BinTable, first_row: u64, rows: usize, raw: []u8) AccessError!void
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L345)
+
+### `BinTable.writeRowWindow`
+
+Write complete consecutive rows previously obtained with `readRowWindow`.
+
+```zig
+pub fn writeRowWindow(self: *BinTable, first_row: u64, rows: usize, raw: []const u8) AccessError!void
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L355)
+
+### `BinTable.decodeColumnWindow`
+
+Decode one column from a complete-row window without touching the physical device.
+
+```zig
+pub fn decodeColumnWindow(self: *BinTable, comptime T: type, column_index: u16, rows: usize, raw: []u8, out: []T, opts: ReadOpts(T)) AccessError!void
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L366)
+
+### `BinTable.encodeColumnWindow`
+
+Encode one column into a complete-row window without touching the physical device.
+
+```zig
+pub fn encodeColumnWindow(self: *BinTable, comptime T: type, column_index: u16, rows: usize, raw: []u8, in: []const T, opts: WriteOpts(T)) AccessError!void
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L388)
 
 ### `BinTable.appendRows`
 
@@ -5202,7 +6444,7 @@ Append `n` empty (zero-filled) rows at the end of the table, growing the data un
 pub fn appendRows(self: *BinTable, n: u64) OpenError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/binary.zig#L268)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L424)
 
 ### `BinTable.insertRows`
 
@@ -5214,7 +6456,7 @@ the current row count (append). `error.RowOutOfRange` otherwise.
 pub fn insertRows(self: *BinTable, before_row: u64, n: u64) OpenError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/binary.zig#L275)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L431)
 
 ### `BinTable.deleteRows`
 
@@ -5225,7 +6467,7 @@ unit shrinks by `n×NAXIS1`. `error.RowOutOfRange` if the range is out of bounds
 pub fn deleteRows(self: *BinTable, first_row: u64, n: u64) OpenError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/binary.zig#L306)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L462)
 
 ### `BinTable.copyRows`
 
@@ -5237,7 +6479,7 @@ Copy `n` rows starting at `src_first` over the `n` rows starting at `dest_first`
 pub fn copyRows(self: *BinTable, src_first: u64, n: u64, dest_first: u64) OpenError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/binary.zig#L338)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L494)
 
 ### `BinTable.appendColumn`
 
@@ -5250,7 +6492,7 @@ column. Every row is re-strided to the wider `NAXIS1` (the new cells are zero-fi
 pub fn appendColumn(self: *BinTable, alloc: Allocator, tform: []const u8, ttype: ?[]const u8) OpenError!u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/binary.zig#L357)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L513)
 
 ### `BinTable.insertColumn`
 
@@ -5264,7 +6506,7 @@ re-strided to the wider layout with the new cell zero-filled. `error.NoSuchColum
 pub fn insertColumn(self: *BinTable, alloc: Allocator, at: u16, tform: []const u8, ttype: ?[]const u8) OpenError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/binary.zig#L368)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L524)
 
 ### `BinTable.deleteColumn`
 
@@ -5276,19 +6518,20 @@ relocated. `error.NoSuchColumn` if `col` is out of range.
 pub fn deleteColumn(self: *BinTable, col: u16) OpenError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/binary.zig#L402)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L559)
 
 ### `BinTable.copyColumn`
 
-Copy the stored bytes of column `src` over column `dest` (both 0-based) for every row, as
-a raw per-cell byte copy (no scaling). The two columns must have equal field byte widths
-(`error.BadTform` otherwise). `error.NoSuchColumn` if either index is out of range.
+Copy the stored bytes of fixed-width column `src` over column `dest` (both 0-based) for
+every row, as a raw per-cell byte copy (no scaling). The two columns must have equal field
+byte widths; P/Q descriptors require a heap-aware deep copy (`error.BadTform` otherwise).
+`error.NoSuchColumn` if either index is out of range.
 
 ```zig
 pub fn copyColumn(self: *BinTable, src: u16, dest: u16) OpenError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/binary.zig#L430)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L588)
 
 ## `AsciiTable`
 
@@ -5298,7 +6541,7 @@ ASCII-table column view (FR-ATB-*).
 pub const AsciiTable = @import("table/ascii.zig").AsciiTable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L99)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L103)
 
 Resolved declaration:
 
@@ -5314,7 +6557,7 @@ _No API documentation comment._
 fits: *Fits
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/ascii.zig#L93)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/ascii.zig#L94)
 
 ### `AsciiTable.hdu`
 
@@ -5324,7 +6567,7 @@ _No API documentation comment._
 hdu: *Hdu
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/ascii.zig#L94)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/ascii.zig#L95)
 
 ### `AsciiTable.columns`
 
@@ -5334,7 +6577,7 @@ Parsed columns (length == `TFIELDS`), owned; freed by `deinit`.
 columns: []AsciiColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/ascii.zig#L96)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/ascii.zig#L97)
 
 ### `AsciiTable.naxis1`
 
@@ -5344,7 +6587,7 @@ columns: []AsciiColumn
 naxis1: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/ascii.zig#L98)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/ascii.zig#L99)
 
 ### `AsciiTable.naxis2`
 
@@ -5354,7 +6597,7 @@ naxis1: u64
 naxis2: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/ascii.zig#L100)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/ascii.zig#L101)
 
 ### `AsciiTable.of`
 
@@ -5369,7 +6612,7 @@ if a mandatory `TBCOLn`/`TFORMn` is absent; `error.BadTform` for a malformed `TF
 pub fn of(fits: *Fits, hdu: *Hdu) Error!AsciiTable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/ascii.zig#L108)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/ascii.zig#L109)
 
 ### `AsciiTable.deinit`
 
@@ -5379,7 +6622,7 @@ Release the parsed columns (their names/units/null strings and the column slice)
 pub fn deinit(self: *AsciiTable, alloc: Allocator) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/ascii.zig#L185)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/ascii.zig#L186)
 
 ### `AsciiTable.rowCount`
 
@@ -5389,7 +6632,7 @@ Number of rows (`NAXIS2`).
 pub fn rowCount(self: *const AsciiTable) u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/ascii.zig#L192)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/ascii.zig#L193)
 
 ### `AsciiTable.columnCount`
 
@@ -5399,7 +6642,7 @@ Number of columns (`TFIELDS`).
 pub fn columnCount(self: *const AsciiTable) u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/ascii.zig#L197)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/ascii.zig#L198)
 
 ### `AsciiTable.columnByName`
 
@@ -5412,7 +6655,7 @@ name are skipped. The result contract of `FR-UTL-4` is read off `out` (`len == 0
 pub fn columnByName(self: *const AsciiTable, pat: []const u8, out: *Matches) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/ascii.zig#L205)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/ascii.zig#L206)
 
 ### `AsciiTable.readCell`
 
@@ -5425,7 +6668,7 @@ character (`Aw`) column — use `readCellStr` for those.
 pub fn readCell(self: *AsciiTable, comptime T: type, col: ColumnRef, row: u64) Error!?T
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/ascii.zig#L217)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/ascii.zig#L218)
 
 ### `AsciiTable.writeCell`
 
@@ -5439,7 +6682,7 @@ Write one numeric cell at `row` (0-based) into column `col` from a value of type
 pub fn writeCell(self: *AsciiTable, comptime T: type, col: ColumnRef, row: u64, value: ?T) Error!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/ascii.zig#L227)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/ascii.zig#L228)
 
 ### `AsciiTable.readColumn`
 
@@ -5451,7 +6694,31 @@ widening is silent, FR-CONV-1). `error.RowOutOfRange` if the run extends past `N
 pub fn readColumn(self: *AsciiTable, comptime T: type, col: ColumnRef, first_row: u64, out: []?T) Error!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/ascii.zig#L236)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/ascii.zig#L237)
+
+### `AsciiTable.readColumnStrided`
+
+Read `nrows` numeric cells directly into a caller-owned row-strided byte buffer. Stores
+use alignment 1 so packed structured-array fields are valid destinations. Blank and
+`TNULLn` fields become `null_sentinel`, or NaN for floats and zero for integers.
+
+```zig
+pub fn readColumnStrided(self: *AsciiTable, comptime T: type, col: ColumnRef, first_row: u64, nrows: u64, out: []u8, row_stride: usize, null_sentinel: ?T) Error!void
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/ascii.zig#L268)
+
+### `AsciiTable.readColumnStrStrided`
+
+Read fixed-width formatted text into a row-strided byte destination. When
+`normalize_nulpad` is set, trailing FITS spaces/NULs become NUL padding suitable for a
+fixed-width byte-string array. `width` must equal the column's declared field width.
+
+```zig
+pub fn readColumnStrStrided(self: *AsciiTable, col: ColumnRef, first_row: u64, nrows: u64, out: []u8, width: usize, row_stride: usize, normalize_nulpad: bool) Error!void
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/ascii.zig#L308)
 
 ### `AsciiTable.writeColumn`
 
@@ -5464,7 +6731,7 @@ run extends past `NAXIS2`; `error.Overflow` if any value overflows the field wid
 pub fn writeColumn(self: *AsciiTable, comptime T: type, col: ColumnRef, first_row: u64, values: []const ?T) Error!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/ascii.zig#L247)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/ascii.zig#L346)
 
 ### `AsciiTable.readCellStr`
 
@@ -5477,7 +6744,7 @@ blank/`TNULLn` field. Works for any column type (the raw formatted text is retur
 pub fn readCellStr(self: *AsciiTable, col: ColumnRef, row: u64, out: []u8) Error!?[]const u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/ascii.zig#L259)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/ascii.zig#L387)
 
 ### `AsciiTable.writeCellStr`
 
@@ -5490,7 +6757,7 @@ the field width. `error.NotWritable` on a read-only handle or device.
 pub fn writeCellStr(self: *AsciiTable, col: ColumnRef, row: u64, value: ?[]const u8) Error!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/ascii.zig#L274)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/ascii.zig#L402)
 
 ## `ColumnRef`
 
@@ -5500,7 +6767,7 @@ Column reference (by index or name) shared by the table views.
 pub const ColumnRef = @import("table/binary.zig").ColumnRef
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L101)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L105)
 
 Resolved declaration:
 
@@ -5516,7 +6783,7 @@ pub const ColumnRef = union { ... };
 index: u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/binary.zig#L47)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L48)
 
 ### `ColumnRef.name`
 
@@ -5526,7 +6793,7 @@ Column name (matched against `TTYPEn`, case-insensitive, `*`/`?`/`#` wildcards).
 name: []const u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/binary.zig#L49)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/binary.zig#L50)
 
 ## `heap`
 
@@ -5536,7 +6803,7 @@ Variable-length-array heap access (FR-VLA-*).
 pub const heap = @import("table/heap.zig")
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L103)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L107)
 
 ### `heap.Descriptor`
 
@@ -5548,7 +6815,7 @@ disk; a negative value in either is rejected as `error.BadDescriptor` when follo
 pub const Descriptor = struct { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L51)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L51)
 
 #### `heap.Descriptor.len`
 
@@ -5559,7 +6826,7 @@ number of complex values).
 len: i64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L54)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L54)
 
 #### `heap.Descriptor.off`
 
@@ -5569,7 +6836,7 @@ Byte offset of the payload from the start of the heap.
 off: i64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L56)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L56)
 
 ### `heap.Width`
 
@@ -5579,7 +6846,7 @@ The descriptor width of a `P`/`Q` column.
 pub const Width = enum { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L60)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L60)
 
 #### `heap.Width.p32`
 
@@ -5589,7 +6856,7 @@ pub const Width = enum { ... };
 p32
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L62)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L62)
 
 #### `heap.Width.q64`
 
@@ -5599,7 +6866,7 @@ p32
 q64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L64)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L64)
 
 #### `heap.Width.descBytes`
 
@@ -5609,7 +6876,7 @@ On-disk size of one descriptor in bytes.
 pub fn descBytes(self: Width) u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L67)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L67)
 
 ### `heap.VlaSpec`
 
@@ -5620,7 +6887,7 @@ maximum element count `(emax)`.
 pub const VlaSpec = struct { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L77)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L77)
 
 #### `heap.VlaSpec.elem`
 
@@ -5630,7 +6897,7 @@ Element type of the array payload (`t` in `rPt`).
 elem: BinaryType
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L79)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L79)
 
 #### `heap.VlaSpec.width`
 
@@ -5640,7 +6907,7 @@ Descriptor width (`P` ⇒ `.p32`, `Q` ⇒ `.q64`).
 width: Width
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L81)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L81)
 
 #### `heap.VlaSpec.emax`
 
@@ -5650,7 +6917,7 @@ Declared maximum element count `(emax)`, or `null` if unspecified.
 emax: ?u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L83)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L83)
 
 #### `heap.VlaSpec.of`
 
@@ -5661,7 +6928,7 @@ column; `error.BadTform` if it is a descriptor column with no element type (e.g.
 pub fn of(column: *const Column) errors.TableError!VlaSpec
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L87)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L87)
 
 ### `heap.Extent`
 
@@ -5671,7 +6938,7 @@ A contiguous free region within the heap (offsets relative to the heap start).
 pub const Extent = struct { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L99)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L99)
 
 #### `heap.Extent.off`
 
@@ -5681,7 +6948,7 @@ Byte offset from the heap start.
 off: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L101)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L101)
 
 #### `heap.Extent.len`
 
@@ -5691,7 +6958,7 @@ Length in bytes.
 len: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L103)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L103)
 
 ### `heap.HeapGeometry`
 
@@ -5702,7 +6969,7 @@ Resolved heap geometry for a table (§14.2). All offsets are absolute file offse
 pub const HeapGeometry = struct { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L113)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L113)
 
 #### `heap.HeapGeometry.main`
 
@@ -5712,7 +6979,7 @@ pub const HeapGeometry = struct { ... };
 main: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L115)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L115)
 
 #### `heap.HeapGeometry.theap`
 
@@ -5722,7 +6989,7 @@ main: u64
 theap: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L117)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L117)
 
 #### `heap.HeapGeometry.gap`
 
@@ -5732,7 +6999,7 @@ theap: u64
 gap: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L119)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L119)
 
 #### `heap.HeapGeometry.heap_size`
 
@@ -5742,7 +7009,7 @@ gap: u64
 heap_size: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L121)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L121)
 
 #### `heap.HeapGeometry.heap_abs_off`
 
@@ -5752,7 +7019,7 @@ Absolute file offset of the heap start (`data_off + THEAP`).
 heap_abs_off: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L123)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L123)
 
 #### `heap.HeapGeometry.data_abs_end`
 
@@ -5762,7 +7029,7 @@ Absolute file offset one past the end of the data unit (`data_off + data_bytes`)
 data_abs_end: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L125)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L125)
 
 ### `heap.GeomError`
 
@@ -5772,7 +7039,7 @@ Errors from resolving heap geometry.
 pub const GeomError = errors.TableError || errors.LimitError
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L129)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L129)
 
 #### `heap.GeomError.NoSuchColumn`
 
@@ -5782,7 +7049,7 @@ _Error member._
 error.NoSuchColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L55)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L64)
 
 #### `heap.GeomError.AmbiguousColumn`
 
@@ -5792,7 +7059,7 @@ _Error member._
 error.AmbiguousColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L56)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L65)
 
 #### `heap.GeomError.BadTform`
 
@@ -5802,7 +7069,7 @@ _Error member._
 error.BadTform
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L57)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L66)
 
 #### `heap.GeomError.BadTdim`
 
@@ -5812,7 +7079,7 @@ _Error member._
 error.BadTdim
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L58)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L67)
 
 #### `heap.GeomError.BadTbcol`
 
@@ -5822,7 +7089,7 @@ _Error member._
 error.BadTbcol
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L59)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L68)
 
 #### `heap.GeomError.RowOutOfRange`
 
@@ -5832,7 +7099,7 @@ _Error member._
 error.RowOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L60)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L69)
 
 #### `heap.GeomError.CellOutOfRange`
 
@@ -5842,7 +7109,7 @@ _Error member._
 error.CellOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L61)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L70)
 
 #### `heap.GeomError.BadDescriptor`
 
@@ -5852,7 +7119,7 @@ _Error member._
 error.BadDescriptor
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L62)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L71)
 
 #### `heap.GeomError.HeapOverflow`
 
@@ -5862,7 +7129,7 @@ _Error member._
 error.HeapOverflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L63)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L72)
 
 #### `heap.GeomError.LimitExceeded`
 
@@ -5872,7 +7139,7 @@ _Error member._
 error.LimitExceeded
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L98)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L107)
 
 ### `heap.DescriptorError`
 
@@ -5882,7 +7149,7 @@ Errors from reading or writing a row descriptor.
 pub const DescriptorError = errors.TableError || errors.IoError || errors.LimitError
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L132)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L132)
 
 #### `heap.DescriptorError.NoSuchColumn`
 
@@ -5892,7 +7159,7 @@ _Error member._
 error.NoSuchColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L55)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L64)
 
 #### `heap.DescriptorError.AmbiguousColumn`
 
@@ -5902,7 +7169,7 @@ _Error member._
 error.AmbiguousColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L56)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L65)
 
 #### `heap.DescriptorError.BadTform`
 
@@ -5912,7 +7179,7 @@ _Error member._
 error.BadTform
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L57)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L66)
 
 #### `heap.DescriptorError.BadTdim`
 
@@ -5922,7 +7189,7 @@ _Error member._
 error.BadTdim
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L58)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L67)
 
 #### `heap.DescriptorError.BadTbcol`
 
@@ -5932,7 +7199,7 @@ _Error member._
 error.BadTbcol
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L59)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L68)
 
 #### `heap.DescriptorError.RowOutOfRange`
 
@@ -5942,7 +7209,7 @@ _Error member._
 error.RowOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L60)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L69)
 
 #### `heap.DescriptorError.CellOutOfRange`
 
@@ -5952,7 +7219,7 @@ _Error member._
 error.CellOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L61)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L70)
 
 #### `heap.DescriptorError.BadDescriptor`
 
@@ -5962,7 +7229,7 @@ _Error member._
 error.BadDescriptor
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L62)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L71)
 
 #### `heap.DescriptorError.HeapOverflow`
 
@@ -5972,7 +7239,7 @@ _Error member._
 error.HeapOverflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L63)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L72)
 
 #### `heap.DescriptorError.EndOfStream`
 
@@ -5982,7 +7249,7 @@ _Error member._
 error.EndOfStream
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L12)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L12)
 
 #### `heap.DescriptorError.ReadFailed`
 
@@ -5992,7 +7259,7 @@ _Error member._
 error.ReadFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L13)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L13)
 
 #### `heap.DescriptorError.WriteFailed`
 
@@ -6002,7 +7269,7 @@ _Error member._
 error.WriteFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L14)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L14)
 
 #### `heap.DescriptorError.SeekFailed`
 
@@ -6012,7 +7279,7 @@ _Error member._
 error.SeekFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L15)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L15)
 
 #### `heap.DescriptorError.Unseekable`
 
@@ -6022,7 +7289,7 @@ _Error member._
 error.Unseekable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L16)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L16)
 
 #### `heap.DescriptorError.NotWritable`
 
@@ -6032,7 +7299,7 @@ _Error member._
 error.NotWritable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L17)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L17)
 
 #### `heap.DescriptorError.DeviceFull`
 
@@ -6042,7 +7309,7 @@ _Error member._
 error.DeviceFull
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L18)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L18)
 
 #### `heap.DescriptorError.BlockMisaligned`
 
@@ -6052,7 +7319,7 @@ _Error member._
 error.BlockMisaligned
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L19)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L19)
 
 #### `heap.DescriptorError.LimitExceeded`
 
@@ -6062,7 +7329,7 @@ _Error member._
 error.LimitExceeded
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L98)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L107)
 
 ### `heap.ReadError`
 
@@ -6073,7 +7340,7 @@ pub const ReadError = errors.TableError || errors.IoError || errors.ConvError ||
     errors.LimitError || Allocator.Error
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L135)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L135)
 
 #### `heap.ReadError.NoSuchColumn`
 
@@ -6083,7 +7350,7 @@ _Error member._
 error.NoSuchColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L55)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L64)
 
 #### `heap.ReadError.AmbiguousColumn`
 
@@ -6093,7 +7360,7 @@ _Error member._
 error.AmbiguousColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L56)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L65)
 
 #### `heap.ReadError.BadTform`
 
@@ -6103,7 +7370,7 @@ _Error member._
 error.BadTform
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L57)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L66)
 
 #### `heap.ReadError.BadTdim`
 
@@ -6113,7 +7380,7 @@ _Error member._
 error.BadTdim
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L58)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L67)
 
 #### `heap.ReadError.BadTbcol`
 
@@ -6123,7 +7390,7 @@ _Error member._
 error.BadTbcol
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L59)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L68)
 
 #### `heap.ReadError.RowOutOfRange`
 
@@ -6133,7 +7400,7 @@ _Error member._
 error.RowOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L60)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L69)
 
 #### `heap.ReadError.CellOutOfRange`
 
@@ -6143,7 +7410,7 @@ _Error member._
 error.CellOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L61)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L70)
 
 #### `heap.ReadError.BadDescriptor`
 
@@ -6153,7 +7420,7 @@ _Error member._
 error.BadDescriptor
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L62)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L71)
 
 #### `heap.ReadError.HeapOverflow`
 
@@ -6163,7 +7430,7 @@ _Error member._
 error.HeapOverflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L63)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L72)
 
 #### `heap.ReadError.EndOfStream`
 
@@ -6173,7 +7440,7 @@ _Error member._
 error.EndOfStream
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L12)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L12)
 
 #### `heap.ReadError.ReadFailed`
 
@@ -6183,7 +7450,7 @@ _Error member._
 error.ReadFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L13)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L13)
 
 #### `heap.ReadError.WriteFailed`
 
@@ -6193,7 +7460,7 @@ _Error member._
 error.WriteFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L14)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L14)
 
 #### `heap.ReadError.SeekFailed`
 
@@ -6203,7 +7470,7 @@ _Error member._
 error.SeekFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L15)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L15)
 
 #### `heap.ReadError.Unseekable`
 
@@ -6213,7 +7480,7 @@ _Error member._
 error.Unseekable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L16)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L16)
 
 #### `heap.ReadError.NotWritable`
 
@@ -6223,7 +7490,7 @@ _Error member._
 error.NotWritable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L17)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L17)
 
 #### `heap.ReadError.DeviceFull`
 
@@ -6233,7 +7500,7 @@ _Error member._
 error.DeviceFull
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L18)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L18)
 
 #### `heap.ReadError.BlockMisaligned`
 
@@ -6243,7 +7510,7 @@ _Error member._
 error.BlockMisaligned
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L19)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L19)
 
 #### `heap.ReadError.Overflow`
 
@@ -6253,7 +7520,7 @@ _Error member._
 error.Overflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L68)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L77)
 
 #### `heap.ReadError.PrecisionLoss`
 
@@ -6263,7 +7530,7 @@ _Error member._
 error.PrecisionLoss
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L69)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L78)
 
 #### `heap.ReadError.NotRepresentable`
 
@@ -6273,7 +7540,7 @@ _Error member._
 error.NotRepresentable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L70)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L79)
 
 #### `heap.ReadError.NanToInt`
 
@@ -6283,7 +7550,7 @@ _Error member._
 error.NanToInt
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L71)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L80)
 
 #### `heap.ReadError.LimitExceeded`
 
@@ -6293,7 +7560,7 @@ _Error member._
 error.LimitExceeded
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L98)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L107)
 
 ### `heap.LayoutError`
 
@@ -6304,7 +7571,7 @@ conversion and no allocation: it validates descriptors and reports scalar-slot o
 pub const LayoutError = errors.TableError || errors.IoError || errors.LimitError
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L140)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L140)
 
 #### `heap.LayoutError.NoSuchColumn`
 
@@ -6314,7 +7581,7 @@ _Error member._
 error.NoSuchColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L55)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L64)
 
 #### `heap.LayoutError.AmbiguousColumn`
 
@@ -6324,7 +7591,7 @@ _Error member._
 error.AmbiguousColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L56)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L65)
 
 #### `heap.LayoutError.BadTform`
 
@@ -6334,7 +7601,7 @@ _Error member._
 error.BadTform
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L57)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L66)
 
 #### `heap.LayoutError.BadTdim`
 
@@ -6344,7 +7611,7 @@ _Error member._
 error.BadTdim
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L58)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L67)
 
 #### `heap.LayoutError.BadTbcol`
 
@@ -6354,7 +7621,7 @@ _Error member._
 error.BadTbcol
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L59)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L68)
 
 #### `heap.LayoutError.RowOutOfRange`
 
@@ -6364,7 +7631,7 @@ _Error member._
 error.RowOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L60)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L69)
 
 #### `heap.LayoutError.CellOutOfRange`
 
@@ -6374,7 +7641,7 @@ _Error member._
 error.CellOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L61)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L70)
 
 #### `heap.LayoutError.BadDescriptor`
 
@@ -6384,7 +7651,7 @@ _Error member._
 error.BadDescriptor
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L62)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L71)
 
 #### `heap.LayoutError.HeapOverflow`
 
@@ -6394,7 +7661,7 @@ _Error member._
 error.HeapOverflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L63)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L72)
 
 #### `heap.LayoutError.EndOfStream`
 
@@ -6404,7 +7671,7 @@ _Error member._
 error.EndOfStream
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L12)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L12)
 
 #### `heap.LayoutError.ReadFailed`
 
@@ -6414,7 +7681,7 @@ _Error member._
 error.ReadFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L13)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L13)
 
 #### `heap.LayoutError.WriteFailed`
 
@@ -6424,7 +7691,7 @@ _Error member._
 error.WriteFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L14)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L14)
 
 #### `heap.LayoutError.SeekFailed`
 
@@ -6434,7 +7701,7 @@ _Error member._
 error.SeekFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L15)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L15)
 
 #### `heap.LayoutError.Unseekable`
 
@@ -6444,7 +7711,7 @@ _Error member._
 error.Unseekable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L16)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L16)
 
 #### `heap.LayoutError.NotWritable`
 
@@ -6454,7 +7721,7 @@ _Error member._
 error.NotWritable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L17)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L17)
 
 #### `heap.LayoutError.DeviceFull`
 
@@ -6464,7 +7731,7 @@ _Error member._
 error.DeviceFull
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L18)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L18)
 
 #### `heap.LayoutError.BlockMisaligned`
 
@@ -6474,7 +7741,7 @@ _Error member._
 error.BlockMisaligned
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L19)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L19)
 
 #### `heap.LayoutError.LimitExceeded`
 
@@ -6484,7 +7751,7 @@ _Error member._
 error.LimitExceeded
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L98)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L107)
 
 ### `heap.ReadIntoError`
 
@@ -6496,7 +7763,7 @@ pub const ReadIntoError = errors.TableError || errors.IoError || errors.ConvErro
     errors.LimitError
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L144)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L144)
 
 #### `heap.ReadIntoError.NoSuchColumn`
 
@@ -6506,7 +7773,7 @@ _Error member._
 error.NoSuchColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L55)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L64)
 
 #### `heap.ReadIntoError.AmbiguousColumn`
 
@@ -6516,7 +7783,7 @@ _Error member._
 error.AmbiguousColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L56)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L65)
 
 #### `heap.ReadIntoError.BadTform`
 
@@ -6526,7 +7793,7 @@ _Error member._
 error.BadTform
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L57)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L66)
 
 #### `heap.ReadIntoError.BadTdim`
 
@@ -6536,7 +7803,7 @@ _Error member._
 error.BadTdim
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L58)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L67)
 
 #### `heap.ReadIntoError.BadTbcol`
 
@@ -6546,7 +7813,7 @@ _Error member._
 error.BadTbcol
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L59)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L68)
 
 #### `heap.ReadIntoError.RowOutOfRange`
 
@@ -6556,7 +7823,7 @@ _Error member._
 error.RowOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L60)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L69)
 
 #### `heap.ReadIntoError.CellOutOfRange`
 
@@ -6566,7 +7833,7 @@ _Error member._
 error.CellOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L61)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L70)
 
 #### `heap.ReadIntoError.BadDescriptor`
 
@@ -6576,7 +7843,7 @@ _Error member._
 error.BadDescriptor
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L62)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L71)
 
 #### `heap.ReadIntoError.HeapOverflow`
 
@@ -6586,7 +7853,7 @@ _Error member._
 error.HeapOverflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L63)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L72)
 
 #### `heap.ReadIntoError.EndOfStream`
 
@@ -6596,7 +7863,7 @@ _Error member._
 error.EndOfStream
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L12)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L12)
 
 #### `heap.ReadIntoError.ReadFailed`
 
@@ -6606,7 +7873,7 @@ _Error member._
 error.ReadFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L13)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L13)
 
 #### `heap.ReadIntoError.WriteFailed`
 
@@ -6616,7 +7883,7 @@ _Error member._
 error.WriteFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L14)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L14)
 
 #### `heap.ReadIntoError.SeekFailed`
 
@@ -6626,7 +7893,7 @@ _Error member._
 error.SeekFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L15)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L15)
 
 #### `heap.ReadIntoError.Unseekable`
 
@@ -6636,7 +7903,7 @@ _Error member._
 error.Unseekable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L16)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L16)
 
 #### `heap.ReadIntoError.NotWritable`
 
@@ -6646,7 +7913,7 @@ _Error member._
 error.NotWritable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L17)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L17)
 
 #### `heap.ReadIntoError.DeviceFull`
 
@@ -6656,7 +7923,7 @@ _Error member._
 error.DeviceFull
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L18)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L18)
 
 #### `heap.ReadIntoError.BlockMisaligned`
 
@@ -6666,7 +7933,7 @@ _Error member._
 error.BlockMisaligned
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L19)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L19)
 
 #### `heap.ReadIntoError.Overflow`
 
@@ -6676,7 +7943,7 @@ _Error member._
 error.Overflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L68)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L77)
 
 #### `heap.ReadIntoError.PrecisionLoss`
 
@@ -6686,7 +7953,7 @@ _Error member._
 error.PrecisionLoss
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L69)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L78)
 
 #### `heap.ReadIntoError.NotRepresentable`
 
@@ -6696,7 +7963,7 @@ _Error member._
 error.NotRepresentable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L70)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L79)
 
 #### `heap.ReadIntoError.NanToInt`
 
@@ -6706,7 +7973,7 @@ _Error member._
 error.NanToInt
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L71)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L80)
 
 #### `heap.ReadIntoError.LimitExceeded`
 
@@ -6716,7 +7983,7 @@ _Error member._
 error.LimitExceeded
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L98)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L107)
 
 ### `heap.WriteError`
 
@@ -6727,7 +7994,7 @@ pub const WriteError = errors.TableError || errors.IoError || errors.ConvError |
     errors.LimitError || Allocator.Error
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L148)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L148)
 
 #### `heap.WriteError.NoSuchColumn`
 
@@ -6737,7 +8004,7 @@ _Error member._
 error.NoSuchColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L55)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L64)
 
 #### `heap.WriteError.AmbiguousColumn`
 
@@ -6747,7 +8014,7 @@ _Error member._
 error.AmbiguousColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L56)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L65)
 
 #### `heap.WriteError.BadTform`
 
@@ -6757,7 +8024,7 @@ _Error member._
 error.BadTform
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L57)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L66)
 
 #### `heap.WriteError.BadTdim`
 
@@ -6767,7 +8034,7 @@ _Error member._
 error.BadTdim
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L58)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L67)
 
 #### `heap.WriteError.BadTbcol`
 
@@ -6777,7 +8044,7 @@ _Error member._
 error.BadTbcol
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L59)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L68)
 
 #### `heap.WriteError.RowOutOfRange`
 
@@ -6787,7 +8054,7 @@ _Error member._
 error.RowOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L60)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L69)
 
 #### `heap.WriteError.CellOutOfRange`
 
@@ -6797,7 +8064,7 @@ _Error member._
 error.CellOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L61)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L70)
 
 #### `heap.WriteError.BadDescriptor`
 
@@ -6807,7 +8074,7 @@ _Error member._
 error.BadDescriptor
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L62)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L71)
 
 #### `heap.WriteError.HeapOverflow`
 
@@ -6817,7 +8084,7 @@ _Error member._
 error.HeapOverflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L63)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L72)
 
 #### `heap.WriteError.EndOfStream`
 
@@ -6827,7 +8094,7 @@ _Error member._
 error.EndOfStream
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L12)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L12)
 
 #### `heap.WriteError.ReadFailed`
 
@@ -6837,7 +8104,7 @@ _Error member._
 error.ReadFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L13)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L13)
 
 #### `heap.WriteError.WriteFailed`
 
@@ -6847,7 +8114,7 @@ _Error member._
 error.WriteFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L14)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L14)
 
 #### `heap.WriteError.SeekFailed`
 
@@ -6857,7 +8124,7 @@ _Error member._
 error.SeekFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L15)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L15)
 
 #### `heap.WriteError.Unseekable`
 
@@ -6867,7 +8134,7 @@ _Error member._
 error.Unseekable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L16)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L16)
 
 #### `heap.WriteError.NotWritable`
 
@@ -6877,7 +8144,7 @@ _Error member._
 error.NotWritable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L17)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L17)
 
 #### `heap.WriteError.DeviceFull`
 
@@ -6887,7 +8154,7 @@ _Error member._
 error.DeviceFull
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L18)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L18)
 
 #### `heap.WriteError.BlockMisaligned`
 
@@ -6897,7 +8164,7 @@ _Error member._
 error.BlockMisaligned
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L19)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L19)
 
 #### `heap.WriteError.Overflow`
 
@@ -6907,7 +8174,7 @@ _Error member._
 error.Overflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L68)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L77)
 
 #### `heap.WriteError.PrecisionLoss`
 
@@ -6917,7 +8184,7 @@ _Error member._
 error.PrecisionLoss
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L69)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L78)
 
 #### `heap.WriteError.NotRepresentable`
 
@@ -6927,7 +8194,7 @@ _Error member._
 error.NotRepresentable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L70)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L79)
 
 #### `heap.WriteError.NanToInt`
 
@@ -6937,7 +8204,7 @@ _Error member._
 error.NanToInt
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L71)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L80)
 
 #### `heap.WriteError.LimitExceeded`
 
@@ -6947,7 +8214,7 @@ _Error member._
 error.LimitExceeded
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L98)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L107)
 
 ### `heap.CompactError`
 
@@ -6958,7 +8225,7 @@ pub const CompactError = errors.TableError || errors.IoError || errors.LimitErro
     Allocator.Error
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L152)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L152)
 
 #### `heap.CompactError.NoSuchColumn`
 
@@ -6968,7 +8235,7 @@ _Error member._
 error.NoSuchColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L55)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L64)
 
 #### `heap.CompactError.AmbiguousColumn`
 
@@ -6978,7 +8245,7 @@ _Error member._
 error.AmbiguousColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L56)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L65)
 
 #### `heap.CompactError.BadTform`
 
@@ -6988,7 +8255,7 @@ _Error member._
 error.BadTform
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L57)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L66)
 
 #### `heap.CompactError.BadTdim`
 
@@ -6998,7 +8265,7 @@ _Error member._
 error.BadTdim
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L58)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L67)
 
 #### `heap.CompactError.BadTbcol`
 
@@ -7008,7 +8275,7 @@ _Error member._
 error.BadTbcol
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L59)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L68)
 
 #### `heap.CompactError.RowOutOfRange`
 
@@ -7018,7 +8285,7 @@ _Error member._
 error.RowOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L60)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L69)
 
 #### `heap.CompactError.CellOutOfRange`
 
@@ -7028,7 +8295,7 @@ _Error member._
 error.CellOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L61)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L70)
 
 #### `heap.CompactError.BadDescriptor`
 
@@ -7038,7 +8305,7 @@ _Error member._
 error.BadDescriptor
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L62)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L71)
 
 #### `heap.CompactError.HeapOverflow`
 
@@ -7048,7 +8315,7 @@ _Error member._
 error.HeapOverflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L63)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L72)
 
 #### `heap.CompactError.EndOfStream`
 
@@ -7058,7 +8325,7 @@ _Error member._
 error.EndOfStream
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L12)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L12)
 
 #### `heap.CompactError.ReadFailed`
 
@@ -7068,7 +8335,7 @@ _Error member._
 error.ReadFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L13)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L13)
 
 #### `heap.CompactError.WriteFailed`
 
@@ -7078,7 +8345,7 @@ _Error member._
 error.WriteFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L14)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L14)
 
 #### `heap.CompactError.SeekFailed`
 
@@ -7088,7 +8355,7 @@ _Error member._
 error.SeekFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L15)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L15)
 
 #### `heap.CompactError.Unseekable`
 
@@ -7098,7 +8365,7 @@ _Error member._
 error.Unseekable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L16)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L16)
 
 #### `heap.CompactError.NotWritable`
 
@@ -7108,7 +8375,7 @@ _Error member._
 error.NotWritable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L17)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L17)
 
 #### `heap.CompactError.DeviceFull`
 
@@ -7118,7 +8385,7 @@ _Error member._
 error.DeviceFull
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L18)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L18)
 
 #### `heap.CompactError.BlockMisaligned`
 
@@ -7128,7 +8395,7 @@ _Error member._
 error.BlockMisaligned
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L19)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L19)
 
 #### `heap.CompactError.LimitExceeded`
 
@@ -7138,7 +8405,7 @@ _Error member._
 error.LimitExceeded
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L98)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L107)
 
 ### `heap.ManagerInitError`
 
@@ -7151,7 +8418,7 @@ pub const ManagerInitError = errors.TableError || errors.IoError || errors.Limit
     Allocator.Error
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L158)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L158)
 
 #### `heap.ManagerInitError.NoSuchColumn`
 
@@ -7161,7 +8428,7 @@ _Error member._
 error.NoSuchColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L55)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L64)
 
 #### `heap.ManagerInitError.AmbiguousColumn`
 
@@ -7171,7 +8438,7 @@ _Error member._
 error.AmbiguousColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L56)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L65)
 
 #### `heap.ManagerInitError.BadTform`
 
@@ -7181,7 +8448,7 @@ _Error member._
 error.BadTform
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L57)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L66)
 
 #### `heap.ManagerInitError.BadTdim`
 
@@ -7191,7 +8458,7 @@ _Error member._
 error.BadTdim
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L58)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L67)
 
 #### `heap.ManagerInitError.BadTbcol`
 
@@ -7201,7 +8468,7 @@ _Error member._
 error.BadTbcol
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L59)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L68)
 
 #### `heap.ManagerInitError.RowOutOfRange`
 
@@ -7211,7 +8478,7 @@ _Error member._
 error.RowOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L60)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L69)
 
 #### `heap.ManagerInitError.CellOutOfRange`
 
@@ -7221,7 +8488,7 @@ _Error member._
 error.CellOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L61)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L70)
 
 #### `heap.ManagerInitError.BadDescriptor`
 
@@ -7231,7 +8498,7 @@ _Error member._
 error.BadDescriptor
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L62)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L71)
 
 #### `heap.ManagerInitError.HeapOverflow`
 
@@ -7241,7 +8508,7 @@ _Error member._
 error.HeapOverflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L63)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L72)
 
 #### `heap.ManagerInitError.EndOfStream`
 
@@ -7251,7 +8518,7 @@ _Error member._
 error.EndOfStream
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L12)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L12)
 
 #### `heap.ManagerInitError.ReadFailed`
 
@@ -7261,7 +8528,7 @@ _Error member._
 error.ReadFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L13)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L13)
 
 #### `heap.ManagerInitError.WriteFailed`
 
@@ -7271,7 +8538,7 @@ _Error member._
 error.WriteFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L14)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L14)
 
 #### `heap.ManagerInitError.SeekFailed`
 
@@ -7281,7 +8548,7 @@ _Error member._
 error.SeekFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L15)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L15)
 
 #### `heap.ManagerInitError.Unseekable`
 
@@ -7291,7 +8558,7 @@ _Error member._
 error.Unseekable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L16)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L16)
 
 #### `heap.ManagerInitError.NotWritable`
 
@@ -7301,7 +8568,7 @@ _Error member._
 error.NotWritable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L17)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L17)
 
 #### `heap.ManagerInitError.DeviceFull`
 
@@ -7311,7 +8578,7 @@ _Error member._
 error.DeviceFull
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L18)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L18)
 
 #### `heap.ManagerInitError.BlockMisaligned`
 
@@ -7321,7 +8588,7 @@ _Error member._
 error.BlockMisaligned
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L19)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L19)
 
 #### `heap.ManagerInitError.LimitExceeded`
 
@@ -7331,7 +8598,7 @@ _Error member._
 error.LimitExceeded
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L98)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L107)
 
 ### `heap.heapGeometry`
 
@@ -7344,7 +8611,18 @@ the `THEAP` keyword. `THEAP` defaults to `NAXIS1×NAXIS2` and may not be smaller
 pub fn heapGeometry(table: *const BinTable) GeomError!HeapGeometry
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L228)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L228)
+
+### `heap.decodeDescriptor`
+
+Decode one already-read P/Q descriptor from its big-endian table-row bytes. This is the
+I/O-free counterpart of `readDescriptor`, used by callers that fetch complete row windows.
+
+```zig
+pub fn decodeDescriptor(column: *const Column, raw: []const u8) errors.TableError!Descriptor
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L306)
 
 ### `heap.readDescriptor`
 
@@ -7355,7 +8633,7 @@ column is not a `P`/`Q` column; `error.RowOutOfRange` if `row` is past `NAXIS2`.
 pub fn readDescriptor(table: *BinTable, col: ColumnRef, row: u64) DescriptorError!Descriptor
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L327)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L343)
 
 ### `heap.setDescriptor`
 
@@ -7367,7 +8645,131 @@ handle. This is a low-level primitive; prefer `writeVlaCell` for payload + descr
 pub fn setDescriptor(table: *BinTable, col: ColumnRef, row: u64, desc: Descriptor) DescriptorError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L335)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L351)
+
+### `heap.CellPlan`
+
+Validated shape and absolute location of one VLA heap payload.
+
+```zig
+pub const CellPlan = struct { ... };
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L359)
+
+#### `heap.CellPlan.len`
+
+Logical FITS elements (complex values count once here).
+
+```zig
+len: u64
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L361)
+
+#### `heap.CellPlan.slots`
+
+Caller-visible scalar slots (complex values count twice here).
+
+```zig
+slots: u64
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L363)
+
+#### `heap.CellPlan.bytes`
+
+Stored payload bytes.
+
+```zig
+bytes: u64
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L365)
+
+#### `heap.CellPlan.abs`
+
+Absolute payload offset. Null for an empty cell, whose descriptor offset is undefined.
+
+```zig
+abs: ?u64
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L367)
+
+### `heap.ReadContext`
+
+Operation-scoped VLA read state. Heap geometry is resolved once and device size is queried
+lazily, at most once, when the first non-empty descriptor is followed.
+
+```zig
+pub const ReadContext = struct { ... };
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L372)
+
+#### `heap.ReadContext.table`
+
+Table whose heap geometry and device size this context snapshots.
+
+```zig
+table: *const BinTable
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L374)
+
+#### `heap.ReadContext.geom`
+
+_No API documentation comment._
+
+```zig
+geom: HeapGeometry
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L375)
+
+#### `heap.ReadContext.dev_size`
+
+_No API documentation comment._
+
+```zig
+dev_size: ?u64 = null
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L376)
+
+#### `heap.ReadContext.init`
+
+Resolve immutable heap geometry for a sequence of descriptor plans.
+
+```zig
+pub fn init(table: *const BinTable) GeomError!ReadContext
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L379)
+
+#### `heap.ReadContext.plan`
+
+Validate an already-read descriptor and resolve its absolute payload span without reading
+the heap. The returned plan can be carried directly into a later payload read.
+
+```zig
+pub fn plan(self: *ReadContext, spec: VlaSpec, desc: Descriptor) LayoutError!CellPlan
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L385)
+
+#### `heap.ReadContext.planRaw`
+
+Resolve an opaque raw payload such as a compressed tile stream. Raw streams retain heap,
+byte, data-unit, and device bounds but are not caller-visible VLA element transfers, so
+`max_vla_elems` does not apply to their encoded byte/word count.
+
+```zig
+pub fn planRaw(self: *ReadContext, spec: VlaSpec, desc: Descriptor) LayoutError!CellPlan
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L392)
 
 ### `heap.readVlaCell`
 
@@ -7386,7 +8788,7 @@ configured limits (checked before allocating).
 pub fn readVlaCell(alloc: Allocator, table: *BinTable, col: ColumnRef, row: u64, comptime T: type) ReadError![]T
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L402)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L447)
 
 ### `heap.vlaColumnLayout`
 
@@ -7397,7 +8799,7 @@ Complex values occupy two slots; empty rows repeat the prior offset. Rows are 0-
 pub fn vlaColumnLayout(table: *BinTable, col: ColumnRef, first_row: u64, offsets: []u64) LayoutError!u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L418)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L463)
 
 ### `heap.readVlaColumnInto`
 
@@ -7416,7 +8818,7 @@ pub fn readVlaColumnInto(
 ) ReadIntoError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L441)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L486)
 
 ### `heap.writeVlaCell`
 
@@ -7434,7 +8836,7 @@ is freed first so a rewrite reuses freed space and does not grow the heap unboun
 pub fn writeVlaCell(alloc: Allocator, table: *BinTable, mgr: *HeapManager, col: ColumnRef, row: u64, comptime T: type, in: []const T) WriteError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L497)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L542)
 
 ### `heap.writeVlaColumn`
 
@@ -7460,7 +8862,7 @@ pub fn writeVlaColumn(
 ) WriteError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L602)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L647)
 
 ### `heap.freeVlaCell`
 
@@ -7472,7 +8874,7 @@ then skip the cell. `error.NotWritable` on a read-only handle.
 pub fn freeVlaCell(alloc: Allocator, table: *BinTable, mgr: *HeapManager, col: ColumnRef, row: u64) WriteError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L758)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L803)
 
 ### `heap.HeapManager`
 
@@ -7489,7 +8891,7 @@ descriptors.
 pub const HeapManager = struct { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L810)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L855)
 
 #### `heap.HeapManager.free_list`
 
@@ -7499,7 +8901,7 @@ Released extents available for reuse (offsets relative to the heap start).
 free_list: std.ArrayList(Extent) = .empty
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L812)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L857)
 
 #### `heap.HeapManager.top`
 
@@ -7509,7 +8911,7 @@ Bump pointer: the first never-yet-allocated heap offset (the live high-water mar
 top: u64 = 0
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L814)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L859)
 
 #### `heap.HeapManager.capacity`
 
@@ -7519,7 +8921,7 @@ Heap capacity in bytes (`PCOUNT − gap`); allocations beyond it are `error.Heap
 capacity: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L816)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L861)
 
 #### `heap.HeapManager.init`
 
@@ -7529,7 +8931,7 @@ A manager for a heap of `capacity` bytes (a freshly reserved, empty heap).
 pub fn init(capacity: u64) HeapManager
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L819)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L864)
 
 #### `heap.HeapManager.initForTable`
 
@@ -7543,7 +8945,7 @@ freshly reserved table therefore still starts at zero.
 pub fn initForTable(table: *const BinTable) ManagerInitError!HeapManager
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L828)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L873)
 
 #### `heap.HeapManager.deinit`
 
@@ -7553,7 +8955,7 @@ Release the free list.
 pub fn deinit(self: *HeapManager, gpa: Allocator) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L869)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L914)
 
 #### `heap.HeapManager.reset`
 
@@ -7563,7 +8965,7 @@ Reset to an empty heap (clears the free list and the bump pointer).
 pub fn reset(self: *HeapManager) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L874)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L919)
 
 #### `heap.HeapManager.alloc`
 
@@ -7575,7 +8977,7 @@ fits (best-fit), else bumps `top`. `error.HeapOverflow` if there is no room with
 pub fn alloc(self: *HeapManager, bytes: u64) errors.TableError!u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L882)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L927)
 
 #### `heap.HeapManager.free`
 
@@ -7588,7 +8990,7 @@ cannot be leak-safe without one).
 pub fn free(self: *HeapManager, gpa: Allocator, off: u64, bytes: u64) Allocator.Error!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L912)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L957)
 
 #### `heap.HeapManager.compact`
 
@@ -7609,7 +9011,7 @@ repacked payload past the data unit.
 pub fn compact(self: *HeapManager, gpa: Allocator, table: *BinTable) CompactError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/heap.zig#L981)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/heap.zig#L1026)
 
 ## `RandomGroups`
 
@@ -7619,7 +9021,7 @@ Random-groups structure access (FR-RG-*).
 pub const RandomGroups = @import("groups.zig").RandomGroups
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L107)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L111)
 
 Resolved declaration:
 
@@ -7635,7 +9037,7 @@ The owning file handle (provides the device and allocator).
 fits: *Fits
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/groups.zig#L41)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/groups.zig#L41)
 
 ### `RandomGroups.hdu`
 
@@ -7645,7 +9047,7 @@ The underlying random-groups HDU.
 hdu: *Hdu
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/groups.zig#L43)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/groups.zig#L43)
 
 ### `RandomGroups.gcount`
 
@@ -7655,7 +9057,7 @@ hdu: *Hdu
 gcount: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/groups.zig#L45)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/groups.zig#L45)
 
 ### `RandomGroups.pcount`
 
@@ -7665,7 +9067,7 @@ gcount: u64
 pcount: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/groups.zig#L47)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/groups.zig#L47)
 
 ### `RandomGroups.group_axes`
 
@@ -7675,7 +9077,7 @@ Per-axis lengths of the group data array, `NAXIS2…NAXISn` (owned; empty when `
 group_axes: []u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/groups.zig#L49)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/groups.zig#L49)
 
 ### `RandomGroups.ptype`
 
@@ -7686,7 +9088,7 @@ empty slice). Index `i` holds `PTYPE{i+1}`.
 ptype: [][]u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/groups.zig#L52)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/groups.zig#L52)
 
 ### `RandomGroups.pscal`
 
@@ -7696,7 +9098,7 @@ ptype: [][]u8
 pscal: []f64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/groups.zig#L54)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/groups.zig#L54)
 
 ### `RandomGroups.pzero`
 
@@ -7706,7 +9108,7 @@ pscal: []f64
 pzero: []f64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/groups.zig#L56)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/groups.zig#L56)
 
 ### `RandomGroups.bscale`
 
@@ -7716,7 +9118,7 @@ pzero: []f64
 bscale: f64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/groups.zig#L58)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/groups.zig#L58)
 
 ### `RandomGroups.bzero`
 
@@ -7726,7 +9128,7 @@ bscale: f64
 bzero: f64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/groups.zig#L60)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/groups.zig#L60)
 
 ### `RandomGroups.elem_bytes`
 
@@ -7736,7 +9138,7 @@ bzero: f64
 elem_bytes: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/groups.zig#L62)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/groups.zig#L62)
 
 ### `RandomGroups.data_elems`
 
@@ -7746,7 +9148,7 @@ Number of elements in one group's data array (product of `group_axes`; 1 when em
 data_elems: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/groups.zig#L64)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/groups.zig#L64)
 
 ### `RandomGroups.stride_bytes`
 
@@ -7756,7 +9158,7 @@ Byte stride from one group to the next: `elem_bytes × (pcount + data_elems)`.
 stride_bytes: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/groups.zig#L66)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/groups.zig#L66)
 
 ### `RandomGroups.of`
 
@@ -7770,7 +9172,7 @@ non-random-groups HDU (or a missing `GROUPS=T`); `error.BadDimensions` when `NAX
 pub fn of(fits: *Fits, hdu: *Hdu) OpenError!RandomGroups
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/groups.zig#L73)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/groups.zig#L73)
 
 ### `RandomGroups.deinit`
 
@@ -7780,7 +9182,7 @@ Release the owned geometry and per-parameter metadata.
 pub fn deinit(self: *RandomGroups, alloc: Allocator) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/groups.zig#L146)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/groups.zig#L146)
 
 ### `RandomGroups.groupCount`
 
@@ -7790,7 +9192,7 @@ Number of groups (`GCOUNT`).
 pub fn groupCount(self: *const RandomGroups) u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/groups.zig#L155)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/groups.zig#L155)
 
 ### `RandomGroups.paramCount`
 
@@ -7800,7 +9202,7 @@ Number of parameters per group (`PCOUNT`).
 pub fn paramCount(self: *const RandomGroups) u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/groups.zig#L160)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/groups.zig#L160)
 
 ### `RandomGroups.readParams`
 
@@ -7817,7 +9219,7 @@ returned **un-summed**; the caller adds the like-named entries (identified via
 pub fn readParams(self: *RandomGroups, comptime T: type, group: u64, out: []T) AccessError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/groups.zig#L172)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/groups.zig#L172)
 
 ### `RandomGroups.readGroup`
 
@@ -7829,7 +9231,7 @@ out-of-range group or a wrong-length `out`.
 pub fn readGroup(self: *RandomGroups, comptime T: type, group: u64, out: []T) AccessError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/groups.zig#L190)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/groups.zig#L190)
 
 ### `RandomGroups.writeParams`
 
@@ -7841,7 +9243,7 @@ inverting each parameter's `PSCALn`/`PZEROn` scaling (FR-RG-2 write `MAY`).
 pub fn writeParams(self: *RandomGroups, comptime T: type, group: u64, in: []const T) AccessError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/groups.zig#L208)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/groups.zig#L208)
 
 ### `RandomGroups.writeGroup`
 
@@ -7853,7 +9255,7 @@ read-only handle; `error.BadDimensions` as for `readGroup`.
 pub fn writeGroup(self: *RandomGroups, comptime T: type, group: u64, in: []const T) AccessError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/groups.zig#L227)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/groups.zig#L227)
 
 ## `checksum`
 
@@ -7863,7 +9265,7 @@ DATASUM/CHECKSUM computation and verification (FR-SUM-*).
 pub const checksum = @import("checksum.zig")
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L111)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L115)
 
 ### `checksum.Verify`
 
@@ -7874,7 +9276,7 @@ agreed (`match`), disagreed (`mismatch`), or the keyword was absent (`not_presen
 pub const Verify = enum { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/checksum.zig#L45)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/checksum.zig#L46)
 
 #### `checksum.Verify.match`
 
@@ -7884,7 +9286,7 @@ _No API documentation comment._
 match
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/checksum.zig#L45)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/checksum.zig#L46)
 
 #### `checksum.Verify.mismatch`
 
@@ -7894,7 +9296,7 @@ _No API documentation comment._
 mismatch
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/checksum.zig#L45)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/checksum.zig#L46)
 
 #### `checksum.Verify.not_present`
 
@@ -7904,7 +9306,7 @@ _No API documentation comment._
 not_present
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/checksum.zig#L45)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/checksum.zig#L46)
 
 ### `checksum.Report`
 
@@ -7914,7 +9316,7 @@ The result of `verify`: the `CHECKSUM` (`sum`) and `DATASUM` (`data`) outcomes.
 pub const Report = struct { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/checksum.zig#L48)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/checksum.zig#L49)
 
 #### `checksum.Report.sum`
 
@@ -7924,7 +9326,7 @@ Outcome of the whole-HDU `CHECKSUM` test.
 sum: Verify
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/checksum.zig#L50)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/checksum.zig#L51)
 
 #### `checksum.Report.data`
 
@@ -7934,7 +9336,7 @@ Outcome of the data-unit `DATASUM` test.
 data: Verify
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/checksum.zig#L52)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/checksum.zig#L53)
 
 ### `checksum.VerifyError`
 
@@ -7947,7 +9349,7 @@ pub const VerifyError = errors.ChecksumError || errors.IoError || errors.ValueEr
     errors.HeaderError || Allocator.Error
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/checksum.zig#L58)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/checksum.zig#L59)
 
 #### `checksum.VerifyError.ChecksumMismatch`
 
@@ -7957,7 +9359,7 @@ _Error member._
 error.ChecksumMismatch
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L76)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L85)
 
 #### `checksum.VerifyError.DatasumMismatch`
 
@@ -7967,7 +9369,7 @@ _Error member._
 error.DatasumMismatch
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L77)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L86)
 
 #### `checksum.VerifyError.EndOfStream`
 
@@ -7977,7 +9379,7 @@ _Error member._
 error.EndOfStream
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L12)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L12)
 
 #### `checksum.VerifyError.ReadFailed`
 
@@ -7987,7 +9389,7 @@ _Error member._
 error.ReadFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L13)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L13)
 
 #### `checksum.VerifyError.WriteFailed`
 
@@ -7997,7 +9399,7 @@ _Error member._
 error.WriteFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L14)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L14)
 
 #### `checksum.VerifyError.SeekFailed`
 
@@ -8007,7 +9409,7 @@ _Error member._
 error.SeekFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L15)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L15)
 
 #### `checksum.VerifyError.Unseekable`
 
@@ -8017,7 +9419,7 @@ _Error member._
 error.Unseekable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L16)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L16)
 
 #### `checksum.VerifyError.NotWritable`
 
@@ -8027,7 +9429,7 @@ _Error member._
 error.NotWritable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L17)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L17)
 
 #### `checksum.VerifyError.DeviceFull`
 
@@ -8037,7 +9439,7 @@ _Error member._
 error.DeviceFull
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L18)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L18)
 
 #### `checksum.VerifyError.BlockMisaligned`
 
@@ -8047,7 +9449,7 @@ _Error member._
 error.BlockMisaligned
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L19)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L19)
 
 #### `checksum.VerifyError.WrongValueType`
 
@@ -8057,7 +9459,7 @@ _Error member._
 error.WrongValueType
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L37)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L46)
 
 #### `checksum.VerifyError.ValueUndefined`
 
@@ -8067,7 +9469,7 @@ _Error member._
 error.ValueUndefined
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L38)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L47)
 
 #### `checksum.VerifyError.KeywordNotFound`
 
@@ -8077,7 +9479,7 @@ _Error member._
 error.KeywordNotFound
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L39)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L48)
 
 #### `checksum.VerifyError.NonAsciiInHeader`
 
@@ -8087,7 +9489,7 @@ _Error member._
 error.NonAsciiInHeader
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L24)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L24)
 
 #### `checksum.VerifyError.BadKeywordName`
 
@@ -8097,7 +9499,7 @@ _Error member._
 error.BadKeywordName
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L25)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L25)
 
 #### `checksum.VerifyError.BadValueSyntax`
 
@@ -8107,7 +9509,7 @@ _Error member._
 error.BadValueSyntax
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L26)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L26)
 
 #### `checksum.VerifyError.UnterminatedString`
 
@@ -8117,7 +9519,7 @@ _Error member._
 error.UnterminatedString
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L27)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L27)
 
 #### `checksum.VerifyError.MissingEnd`
 
@@ -8127,7 +9529,7 @@ _Error member._
 error.MissingEnd
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L28)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L28)
 
 #### `checksum.VerifyError.BadContinue`
 
@@ -8137,7 +9539,7 @@ _Error member._
 error.BadContinue
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L29)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L29)
 
 #### `checksum.VerifyError.CardOverflow`
 
@@ -8147,7 +9549,7 @@ _Error member._
 error.CardOverflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L30)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L30)
 
 ### `checksum.UpdateError`
 
@@ -8159,7 +9561,7 @@ pub const UpdateError = errors.IoError || errors.HeaderError || errors.StructErr
     Allocator.Error
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/checksum.zig#L63)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/checksum.zig#L64)
 
 #### `checksum.UpdateError.EndOfStream`
 
@@ -8169,7 +9571,7 @@ _Error member._
 error.EndOfStream
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L12)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L12)
 
 #### `checksum.UpdateError.ReadFailed`
 
@@ -8179,7 +9581,7 @@ _Error member._
 error.ReadFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L13)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L13)
 
 #### `checksum.UpdateError.WriteFailed`
 
@@ -8189,7 +9591,7 @@ _Error member._
 error.WriteFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L14)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L14)
 
 #### `checksum.UpdateError.SeekFailed`
 
@@ -8199,7 +9601,7 @@ _Error member._
 error.SeekFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L15)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L15)
 
 #### `checksum.UpdateError.Unseekable`
 
@@ -8209,7 +9611,7 @@ _Error member._
 error.Unseekable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L16)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L16)
 
 #### `checksum.UpdateError.NotWritable`
 
@@ -8219,7 +9621,7 @@ _Error member._
 error.NotWritable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L17)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L17)
 
 #### `checksum.UpdateError.DeviceFull`
 
@@ -8229,7 +9631,7 @@ _Error member._
 error.DeviceFull
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L18)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L18)
 
 #### `checksum.UpdateError.BlockMisaligned`
 
@@ -8239,7 +9641,7 @@ _Error member._
 error.BlockMisaligned
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L19)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L19)
 
 #### `checksum.UpdateError.NonAsciiInHeader`
 
@@ -8249,7 +9651,7 @@ _Error member._
 error.NonAsciiInHeader
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L24)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L24)
 
 #### `checksum.UpdateError.BadKeywordName`
 
@@ -8259,7 +9661,7 @@ _Error member._
 error.BadKeywordName
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L25)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L25)
 
 #### `checksum.UpdateError.BadValueSyntax`
 
@@ -8269,7 +9671,7 @@ _Error member._
 error.BadValueSyntax
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L26)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L26)
 
 #### `checksum.UpdateError.UnterminatedString`
 
@@ -8279,7 +9681,7 @@ _Error member._
 error.UnterminatedString
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L27)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L27)
 
 #### `checksum.UpdateError.MissingEnd`
 
@@ -8289,7 +9691,7 @@ _Error member._
 error.MissingEnd
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L28)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L28)
 
 #### `checksum.UpdateError.BadContinue`
 
@@ -8299,7 +9701,7 @@ _Error member._
 error.BadContinue
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L29)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L29)
 
 #### `checksum.UpdateError.CardOverflow`
 
@@ -8309,7 +9711,7 @@ _Error member._
 error.CardOverflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L30)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L30)
 
 #### `checksum.UpdateError.MissingRequiredKeyword`
 
@@ -8319,7 +9721,7 @@ _Error member._
 error.MissingRequiredKeyword
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L44)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L53)
 
 #### `checksum.UpdateError.KeywordOrder`
 
@@ -8329,7 +9731,7 @@ _Error member._
 error.KeywordOrder
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L45)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L54)
 
 #### `checksum.UpdateError.BadBitpix`
 
@@ -8339,7 +9741,7 @@ _Error member._
 error.BadBitpix
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L46)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L55)
 
 #### `checksum.UpdateError.BadNaxis`
 
@@ -8349,7 +9751,7 @@ _Error member._
 error.BadNaxis
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L47)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L56)
 
 #### `checksum.UpdateError.BadDimensions`
 
@@ -8359,7 +9761,7 @@ _Error member._
 error.BadDimensions
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L48)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L57)
 
 #### `checksum.UpdateError.WrongHduType`
 
@@ -8369,7 +9771,7 @@ _Error member._
 error.WrongHduType
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L49)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L58)
 
 #### `checksum.UpdateError.BadExtension`
 
@@ -8379,7 +9781,7 @@ _Error member._
 error.BadExtension
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L50)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L59)
 
 ### `checksum.sumBytes`
 
@@ -8397,7 +9799,7 @@ concatenation equals continuing the accumulation, since FITS units are 4-byte al
 pub fn sumBytes(prev: u32, bytes: []const u8) u32
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/checksum.zig#L75)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/checksum.zig#L76)
 
 ### `checksum.encodeChecksum`
 
@@ -8414,7 +9816,7 @@ to the right. `decodeChecksum` is the exact inverse. Callers that need the compl
 pub fn encodeChecksum(value: u32, out: *[16]u8) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/checksum.zig#L114)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/checksum.zig#L115)
 
 ### `checksum.decodeChecksum`
 
@@ -8429,7 +9831,7 @@ constant removed, reconstructing the big-endian value.
 pub fn decodeChecksum(card16: *const [16]u8) u32
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/checksum.zig#L164)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/checksum.zig#L165)
 
 ### `checksum.datasum`
 
@@ -8442,7 +9844,7 @@ The unit is read in block-aligned chunks via `fits.dev`, so memory stays bounded
 pub fn datasum(fits: *Fits, hdu: *Hdu) errors.IoError!u32
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/checksum.zig#L186)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/checksum.zig#L187)
 
 ### `checksum.update`
 
@@ -8453,14 +9855,15 @@ The header **must already contain placeholder `DATASUM` and `CHECKSUM` cards** (
 `DATASUM = '0'`, `CHECKSUM = '0000000000000000'`); their values are replaced **in place** so
 the card count — and therefore the data-unit offset — never changes. `DATASUM` is set first
 (the `CHECKSUM` covers its card text); the `CHECKSUM` value is the Seaman–Pence encoding of
-the complement of the whole-HDU sum, so the complete HDU then sums to all-ones. Returns
+the complement of the whole-HDU sum, so the complete HDU then sums to all-ones. The padded data
+unit is read exactly once; its folded sum is reused when the whole-HDU sum is formed. Returns
 `error.MissingRequiredKeyword` if either placeholder card is absent.
 
 ```zig
 pub fn update(fits: *Fits, hdu: *Hdu) UpdateError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/checksum.zig#L245)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/checksum.zig#L253)
 
 ### `checksum.ensureCards`
 
@@ -8473,7 +9876,7 @@ and never has to grow the header or shift the HDUs that follow.
 pub fn ensureCards(header: *Header, alloc: Allocator) (errors.HeaderError || Allocator.Error)!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/checksum.zig#L274)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/checksum.zig#L285)
 
 ### `checksum.updateAll`
 
@@ -8488,7 +9891,7 @@ appended) is skipped rather than forcing a header reflow on flush. The return ty
 pub fn updateAll(fits: *Fits) FitsError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/checksum.zig#L287)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/checksum.zig#L298)
 
 ### `checksum.verify`
 
@@ -8496,15 +9899,95 @@ Verify `hdu`'s integrity keywords (FR-SUM-2), reporting `match`/`mismatch`/`not_
 each.
 
 `DATASUM` (if present) is read as a decimal string and compared with a fresh data-unit sum.
-`CHECKSUM` (if present) is verified by recomputing the whole-HDU sum: a correctly-written
-`CHECKSUM` makes the complete HDU sum to all-ones, so any other value is a mismatch. A
-`DATASUM` value that does not parse as a number is reported as `mismatch`.
+`CHECKSUM` (if present) is verified by combining that same data sum with the in-memory header:
+a correctly-written `CHECKSUM` makes the complete HDU sum to all-ones, so any other value is a
+mismatch. A `DATASUM` value that does not parse as a number is reported as `mismatch`.
 
 ```zig
 pub fn verify(fits: *Fits, hdu: *Hdu) VerifyError!Report
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/checksum.zig#L305)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/checksum.zig#L316)
+
+## `fingerprint`
+
+Binding-facing, ephemeral BLAKE3-128 data fingerprints.
+
+```zig
+pub const fingerprint = @import("fingerprint.zig")
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L117)
+
+### `fingerprint.Digest`
+
+Canonical BLAKE3-128 digest bytes.
+
+```zig
+pub const Digest = [16]u8
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fingerprint.zig#L5)
+
+### `fingerprint.Hasher`
+
+Incremental BLAKE3-128 hasher.
+
+```zig
+pub const Hasher = struct { ... };
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fingerprint.zig#L8)
+
+#### `fingerprint.Hasher.inner`
+
+_No API documentation comment._
+
+```zig
+inner: std.crypto.hash.Blake3
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fingerprint.zig#L9)
+
+#### `fingerprint.Hasher.init`
+
+Initialize an empty fingerprint state.
+
+```zig
+pub fn init() Hasher
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fingerprint.zig#L12)
+
+#### `fingerprint.Hasher.update`
+
+Add bytes to the fingerprint state.
+
+```zig
+pub fn update(self: *Hasher, bytes: []const u8) void
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fingerprint.zig#L17)
+
+#### `fingerprint.Hasher.final`
+
+Return the digest without consuming the state.
+
+```zig
+pub fn final(self: *const Hasher) Digest
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fingerprint.zig#L22)
+
+### `fingerprint.hash`
+
+Hash one byte slice in a single call.
+
+```zig
+pub fn hash(bytes: []const u8) Digest
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/fingerprint.zig#L30)
 
 ## `TiledImage`
 
@@ -8514,7 +9997,7 @@ Tiled-compressed-image read view (FR-CMP-1/2).
 pub const TiledImage = tiled_mod.TiledImage
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L116)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L122)
 
 Resolved declaration:
 
@@ -8530,7 +10013,7 @@ The underlying binary-table view (owns the column descriptors).
 base: BinTable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L212)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L405)
 
 ### `TiledImage.fits`
 
@@ -8540,7 +10023,7 @@ The owning file handle.
 fits: *Fits
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L214)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L407)
 
 ### `TiledImage.hdu`
 
@@ -8550,7 +10033,7 @@ The compressed-image HDU.
 hdu: *Hdu
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L216)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L409)
 
 ### `TiledImage.ztype`
 
@@ -8560,7 +10043,7 @@ hdu: *Hdu
 ztype: Codec
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L218)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L411)
 
 ### `TiledImage.zbitpix`
 
@@ -8570,7 +10053,7 @@ ztype: Codec
 zbitpix: i64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L220)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L413)
 
 ### `TiledImage.znaxis`
 
@@ -8580,7 +10063,7 @@ zbitpix: i64
 znaxis: u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L222)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L415)
 
 ### `TiledImage.znaxisn`
 
@@ -8590,7 +10073,7 @@ znaxis: u16
 znaxisn: []u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L224)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L417)
 
 ### `TiledImage.ztilen`
 
@@ -8600,7 +10083,7 @@ znaxisn: []u64
 ztilen: []u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L226)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L419)
 
 ### `TiledImage.npix`
 
@@ -8610,7 +10093,7 @@ Total pixel count (product of `ZNAXISn`).
 npix: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L228)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L421)
 
 ### `TiledImage.ntiles_total`
 
@@ -8620,7 +10103,7 @@ Total tile count (product of `ceil(ZNAXISn/ZTILEn)`).
 ntiles_total: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L230)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L423)
 
 ### `TiledImage.quantize`
 
@@ -8630,7 +10113,7 @@ ntiles_total: u64
 quantize: Quantize
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L232)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L425)
 
 ### `TiledImage.zdither0`
 
@@ -8640,7 +10123,7 @@ quantize: Quantize
 zdither0: ?i64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L234)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L427)
 
 ### `TiledImage.params`
 
@@ -8650,7 +10133,7 @@ zdither0: ?i64
 params: []Param
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L236)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L429)
 
 ### `TiledImage.comp_col`
 
@@ -8660,7 +10143,7 @@ Column index of `COMPRESSED_DATA`, or `null`.
 comp_col: ?u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L238)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L431)
 
 ### `TiledImage.gzip_col`
 
@@ -8670,7 +10153,7 @@ Column index of `GZIP_COMPRESSED_DATA`, or `null`.
 gzip_col: ?u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L240)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L433)
 
 ### `TiledImage.uncomp_col`
 
@@ -8680,7 +10163,7 @@ Column index of `UNCOMPRESSED_DATA`, or `null`.
 uncomp_col: ?u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L242)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L435)
 
 ### `TiledImage.zscale_col`
 
@@ -8690,7 +10173,7 @@ Column index of a per-tile `ZSCALE`, or `null`.
 zscale_col: ?u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L244)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L437)
 
 ### `TiledImage.zzero_col`
 
@@ -8700,7 +10183,7 @@ Column index of a per-tile `ZZERO`, or `null`.
 zzero_col: ?u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L246)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L439)
 
 ### `TiledImage.zblank_col`
 
@@ -8710,7 +10193,7 @@ Column index of a per-tile `ZBLANK`, or `null`.
 zblank_col: ?u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L248)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L441)
 
 ### `TiledImage.zscale_kw`
 
@@ -8720,7 +10203,7 @@ zblank_col: ?u16
 zscale_kw: ?f64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L250)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L443)
 
 ### `TiledImage.zzero_kw`
 
@@ -8730,7 +10213,7 @@ zscale_kw: ?f64
 zzero_kw: ?f64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L252)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L445)
 
 ### `TiledImage.zblank_kw`
 
@@ -8740,7 +10223,7 @@ zzero_kw: ?f64
 zblank_kw: ?i64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L254)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L447)
 
 ### `TiledImage.of`
 
@@ -8756,7 +10239,7 @@ allocation. Takes a borrow of `fits`/`hdu`; releases its own owned state in `dei
 pub fn of(fits: *Fits, hdu: *Hdu) OfError!TiledImage
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L263)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L456)
 
 ### `TiledImage.deinit`
 
@@ -8766,7 +10249,7 @@ Release all owned state (columns, dimension arrays, codec parameters).
 pub fn deinit(self: *TiledImage, alloc: Allocator) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L387)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L580)
 
 ### `TiledImage.dims`
 
@@ -8776,7 +10259,7 @@ The uncompressed image dimensions (`ZNAXISn`, most-rapidly-varying first).
 pub fn dims(self: *const TiledImage) []const u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L395)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L588)
 
 ### `TiledImage.elementCount`
 
@@ -8786,7 +10269,7 @@ The number of elements in the uncompressed image (product of `ZNAXISn`).
 pub fn elementCount(self: *const TiledImage) u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L400)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L593)
 
 ### `TiledImage.tileCount`
 
@@ -8797,7 +10280,7 @@ number of table rows.
 pub fn tileCount(self: *const TiledImage) u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L406)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L599)
 
 ### `TiledImage.readAll`
 
@@ -8815,7 +10298,7 @@ empty; a tile with no payload at all reads as zeros.
 pub fn readAll(self: *TiledImage, comptime T: type, out: []T) ReadError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L419)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L612)
 
 ## `writeCompressed`
 
@@ -8825,7 +10308,7 @@ Build a tiled-compressed image HDU (FR-CMP-4): GZIP write incl. float dithering.
 pub const writeCompressed = tiled_mod.writeCompressed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L118)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L124)
 
 Resolved declaration:
 
@@ -8841,7 +10324,7 @@ Specification for `writeCompressed` (codec/tiling/quantization).
 pub const CompressSpec = tiled_mod.CompressSpec
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L120)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L126)
 
 Resolved declaration:
 
@@ -8857,7 +10340,7 @@ BITPIX of the uncompressed image (`8/16/32/64/-32/-64`); stored as `ZBITPIX`.
 bitpix: i64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L1047)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L1163)
 
 ### `CompressSpec.axes`
 
@@ -8867,7 +10350,7 @@ bitpix: i64
 axes: []const u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L1049)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L1165)
 
 ### `CompressSpec.tile`
 
@@ -8883,7 +10366,7 @@ Astropy refuses HCOMPRESS tiles that squeeze to one dimension (e.g. `{N, 1}`).
 tile: ?[]const u64 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L1057)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L1173)
 
 ### `CompressSpec.codec`
 
@@ -8901,7 +10384,7 @@ other invalid codec/BITPIX pairings (`DataConstraintViolated`), and `.unknown`
 codec: Codec = .gzip_1
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L1067)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L1183)
 
 ### `CompressSpec.quantize`
 
@@ -8915,7 +10398,7 @@ losslessly (GZIP only). Ignored for integer images.
 quantize: Quantize = .none
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L1073)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L1189)
 
 ### `CompressSpec.zdither0`
 
@@ -8925,7 +10408,7 @@ quantize: Quantize = .none
 zdither0: i64 = 1
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L1075)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L1191)
 
 ### `CompressSpec.quantize_level`
 
@@ -8943,7 +10426,7 @@ method, are `error.DataConstraintViolated` (never silently ignored).
 quantize_level: ?f32 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L1085)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L1201)
 
 ### `CompressSpec.hcomp_scale`
 
@@ -8960,7 +10443,7 @@ values — or setting this on a non-HCOMPRESS codec — are `error.DataConstrain
 hcomp_scale: f32 = 0
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L1094)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L1210)
 
 ### `CompressSpec.hcomp_smooth`
 
@@ -8974,7 +10457,7 @@ Setting it on a non-HCOMPRESS codec is `error.DataConstraintViolated`.
 hcomp_smooth: bool = false
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L1100)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L1216)
 
 ## `TileTable`
 
@@ -8984,7 +10467,7 @@ Tile-compressed-table (`ZTABLE=T`) read view (FR-CMP-5).
 pub const TileTable = tiled_mod.TileTable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L122)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L128)
 
 Resolved declaration:
 
@@ -9000,7 +10483,7 @@ _No API documentation comment._
 base: BinTable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L1721)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L1837)
 
 ### `TileTable.fits`
 
@@ -9010,7 +10493,7 @@ _No API documentation comment._
 fits: *Fits
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L1722)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L1838)
 
 ### `TileTable.hdu`
 
@@ -9020,7 +10503,7 @@ _No API documentation comment._
 hdu: *Hdu
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L1723)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L1839)
 
 ### `TileTable.orig_rows`
 
@@ -9030,7 +10513,7 @@ hdu: *Hdu
 orig_rows: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L1725)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L1841)
 
 ### `TileTable.tilelen`
 
@@ -9040,7 +10523,7 @@ orig_rows: u64
 tilelen: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L1727)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L1843)
 
 ### `TileTable.ntiles`
 
@@ -9050,7 +10533,7 @@ Number of tiles (`= NAXIS2`).
 ntiles: u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L1729)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L1845)
 
 ### `TileTable.cols`
 
@@ -9060,7 +10543,7 @@ Per original-column metadata (owned).
 cols: []TableColInfo
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L1731)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L1847)
 
 ### `TileTable.ofTable`
 
@@ -9072,7 +10555,7 @@ defaults to `GZIP_1`.
 pub fn ofTable(fits: *Fits, hdu: *Hdu) OfError!TileTable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L1736)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L1852)
 
 ### `TileTable.deinit`
 
@@ -9082,7 +10565,7 @@ Release owned state.
 pub fn deinit(self: *TileTable, alloc: Allocator) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L1790)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L1906)
 
 ### `TileTable.readColumn`
 
@@ -9094,7 +10577,7 @@ row-major). Only `GZIP_1`/`GZIP_2` columns are decoded (CMP-9); another `ZCTYPn`
 pub fn readColumn(self: *TileTable, comptime T: type, col_index: u16, out: []T) ReadError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/tiled.zig#L1798)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/tiled.zig#L1914)
 
 ## `rice`
 
@@ -9104,7 +10587,7 @@ RICE_1 integer tile codec (FR-CMP-3, §10.4.1).
 pub const rice = @import("compress/rice.zig")
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L124)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L130)
 
 ### `rice.RiceError`
 
@@ -9116,7 +10599,7 @@ from the allocator.
 pub const RiceError = error { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/rice.zig#L48)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/rice.zig#L48)
 
 #### `rice.RiceError.DataConstraintViolated`
 
@@ -9126,7 +10609,7 @@ _Error member._
 error.DataConstraintViolated
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/rice.zig#L48)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/rice.zig#L48)
 
 #### `rice.RiceError.CorruptTile`
 
@@ -9136,7 +10619,7 @@ _Error member._
 error.CorruptTile
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/rice.zig#L48)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/rice.zig#L48)
 
 #### `rice.RiceError.OutOfMemory`
 
@@ -9146,7 +10629,7 @@ _Error member._
 error.OutOfMemory
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/rice.zig#L48)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/rice.zig#L48)
 
 ### `rice.decompress`
 
@@ -9159,7 +10642,7 @@ malformed stream is `error.CorruptTile`.
 pub fn decompress(alloc: Allocator, src: []const u8, nelem: usize, bytepix: u8, blocksize: u32) RiceError![]u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/rice.zig#L54)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/rice.zig#L54)
 
 ### `rice.compress`
 
@@ -9171,7 +10654,7 @@ given `blocksize`. Returns the compressed bytes (caller owns). `bytepix` not in 
 pub fn compress(alloc: Allocator, data: []const u8, bytepix: u8, blocksize: u32) RiceError![]u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/rice.zig#L67)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/rice.zig#L67)
 
 ## `plio`
 
@@ -9181,7 +10664,7 @@ PLIO_1 run-length mask codec (FR-CMP-3, §10.4.3).
 pub const plio = @import("compress/plio.zig")
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L126)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L132)
 
 ### `plio.PlioError`
 
@@ -9192,7 +10675,7 @@ behind the `PLIO_1` `ZCMPTYPE`). Kept identical to the rice/hcompress sibling co
 pub const PlioError = error { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/plio.zig#L61)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/plio.zig#L61)
 
 #### `plio.PlioError.DataConstraintViolated`
 
@@ -9202,7 +10685,7 @@ _Error member._
 error.DataConstraintViolated
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/plio.zig#L61)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/plio.zig#L61)
 
 #### `plio.PlioError.CorruptTile`
 
@@ -9212,7 +10695,7 @@ _Error member._
 error.CorruptTile
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/plio.zig#L61)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/plio.zig#L61)
 
 #### `plio.PlioError.OutOfMemory`
 
@@ -9222,7 +10705,7 @@ _Error member._
 error.OutOfMemory
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/plio.zig#L61)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/plio.zig#L61)
 
 ### `plio.mask_max`
 
@@ -9232,7 +10715,7 @@ Largest mask value PLIO can carry: 24 bits.
 pub const mask_max: i64 = (1 << 24) - 1
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/plio.zig#L64)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/plio.zig#L64)
 
 ### `plio.decompress`
 
@@ -9244,7 +10727,7 @@ an empty (still owned) slice.
 pub fn decompress(alloc: Allocator, src: []const u8, nelem: usize) PlioError![]i32
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/plio.zig#L88)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/plio.zig#L88)
 
 ### `plio.compress`
 
@@ -9257,7 +10740,7 @@ move the high value, reusing the high register across runs so repeated labels st
 pub fn compress(alloc: Allocator, data: []const i32) PlioError![]u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/plio.zig#L179)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/plio.zig#L179)
 
 ## `hcompress`
 
@@ -9267,7 +10750,7 @@ HCOMPRESS_1 codec (FR-CMP-3, §10.4.4).
 pub const hcompress = @import("compress/hcompress.zig")
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L128)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L134)
 
 ### `hcompress.HcompressError`
 
@@ -9278,7 +10761,7 @@ a non-2-D request); `CorruptTile` is a malformed/truncated/out-of-range compress
 pub const HcompressError = error { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/hcompress.zig#L58)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/hcompress.zig#L58)
 
 #### `hcompress.HcompressError.DataConstraintViolated`
 
@@ -9288,7 +10771,7 @@ _Error member._
 error.DataConstraintViolated
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/hcompress.zig#L58)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/hcompress.zig#L58)
 
 #### `hcompress.HcompressError.CorruptTile`
 
@@ -9298,7 +10781,7 @@ _Error member._
 error.CorruptTile
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/hcompress.zig#L58)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/hcompress.zig#L58)
 
 #### `hcompress.HcompressError.OutOfMemory`
 
@@ -9308,7 +10791,7 @@ _Error member._
 error.OutOfMemory
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/hcompress.zig#L58)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/hcompress.zig#L58)
 
 ### `hcompress.Decoded`
 
@@ -9319,7 +10802,7 @@ back from the stream header.
 pub const Decoded = struct { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/hcompress.zig#L80)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/hcompress.zig#L80)
 
 #### `hcompress.Decoded.data`
 
@@ -9329,7 +10812,7 @@ Recovered pixels, row-major with the first axis (`nx` rows) varying slowest.
 data: []i32
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/hcompress.zig#L82)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/hcompress.zig#L82)
 
 #### `hcompress.Decoded.nx`
 
@@ -9339,7 +10822,7 @@ Number of rows (first/slow axis).
 nx: usize
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/hcompress.zig#L84)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/hcompress.zig#L84)
 
 #### `hcompress.Decoded.ny`
 
@@ -9349,7 +10832,7 @@ Number of columns (second/fast axis).
 ny: usize
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/hcompress.zig#L86)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/hcompress.zig#L86)
 
 ### `hcompress.compress`
 
@@ -9363,7 +10846,7 @@ Compress an `nx × ny` 2-D `i32` tile (row-major, `data[r*ny + c]`) with HCOMPRE
 pub fn compress(alloc: Allocator, data: []const i32, nx: usize, ny: usize, scale: i32) HcompressError![]u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/hcompress.zig#L96)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/hcompress.zig#L96)
 
 ### `hcompress.DecodeOpts`
 
@@ -9373,7 +10856,7 @@ Decode-side options for `decompress`.
 pub const DecodeOpts = struct { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/hcompress.zig#L207)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/hcompress.zig#L207)
 
 #### `hcompress.DecodeOpts.smooth`
 
@@ -9386,7 +10869,7 @@ exactly as in CFITSIO.
 smooth: bool = false
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/hcompress.zig#L212)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/hcompress.zig#L212)
 
 ### `hcompress.decompress`
 
@@ -9400,7 +10883,7 @@ pixels. A bad magic, truncated body, or out-of-range value is `error.CorruptTile
 pub fn decompress(alloc: Allocator, src: []const u8, nelem: usize, opts: DecodeOpts) HcompressError!Decoded
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/hcompress.zig#L220)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/hcompress.zig#L220)
 
 ## `gzip`
 
@@ -9410,7 +10893,7 @@ GZIP_1/GZIP_2 tile codecs (FR-CMP-2, §10.4.2).
 pub const gzip = @import("compress/gzip.zig")
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L130)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L136)
 
 ### `gzip.gzipEncode`
 
@@ -9420,7 +10903,7 @@ GZIP_1: compress raw `in` bytes into a gzip stream. Caller owns the returned sli
 pub fn gzipEncode(alloc: Allocator, in: []const u8) (CompressError || Alloc)![]u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/gzip.zig#L17)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/gzip.zig#L17)
 
 ### `gzip.gzipDecode`
 
@@ -9431,7 +10914,7 @@ Caller owns the returned slice.
 pub fn gzipDecode(alloc: Allocator, in: []const u8, max_out: u64) (CompressError || Alloc)![]u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/gzip.zig#L38)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/gzip.zig#L38)
 
 ### `gzip.gzip2Decode`
 
@@ -9443,7 +10926,7 @@ the returned slice.
 pub fn gzip2Decode(alloc: Allocator, in: []const u8, elem_width: usize, max_out: u64) (CompressError || Alloc)![]u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/gzip.zig#L52)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/gzip.zig#L52)
 
 ### `gzip.gzip2Encode`
 
@@ -9454,7 +10937,7 @@ no shuffle. Caller owns the returned slice.
 pub fn gzip2Encode(alloc: Allocator, in: []const u8, elem_width: usize) (CompressError || Alloc)![]u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/gzip.zig#L68)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/gzip.zig#L68)
 
 ## `dither`
 
@@ -9464,7 +10947,7 @@ Subtractive dithering + the FITS random generator (FR-CMP-4, §10.2).
 pub const dither = @import("compress/dither.zig")
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L132)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L138)
 
 ### `dither.random_count`
 
@@ -9474,7 +10957,7 @@ Number of entries in the global random-number table (FITS 4.0 Appendix I).
 pub const random_count: usize = 10_000
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/dither.zig#L31)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/dither.zig#L31)
 
 ### `dither.null_value`
 
@@ -9485,7 +10968,7 @@ FITS 4.0 §10.2.1). Excluded from the dither math; reads back as NaN.
 pub const null_value: i32 = -2147483647
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/dither.zig#L35)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/dither.zig#L35)
 
 ### `dither.zero_value`
 
@@ -9496,7 +10979,7 @@ Reserved integer that `SUBTRACTIVE_DITHER_2` uses to represent an exact `0.0` pi
 pub const zero_value: i32 = -2147483646
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/dither.zig#L39)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/dither.zig#L39)
 
 ### `dither.reserved_count`
 
@@ -9508,7 +10991,7 @@ and therefore never produced for an ordinary pixel (FITS 4.0 §10.2.1). Includes
 pub const reserved_count: i32 = 10
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/dither.zig#L44)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/dither.zig#L44)
 
 ### `dither.DitherKind`
 
@@ -9518,7 +11001,7 @@ The floating-point dither method named by `ZQUANTIZ` (FITS 4.0 §10.2).
 pub const DitherKind = enum { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/dither.zig#L53)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/dither.zig#L53)
 
 #### `dither.DitherKind.none`
 
@@ -9528,7 +11011,7 @@ pub const DitherKind = enum { ... };
 none
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/dither.zig#L55)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/dither.zig#L55)
 
 #### `dither.DitherKind.subtractive_1`
 
@@ -9538,7 +11021,7 @@ none
 subtractive_1
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/dither.zig#L57)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/dither.zig#L57)
 
 #### `dither.DitherKind.subtractive_2`
 
@@ -9549,7 +11032,7 @@ losslessly via `zero_value` (§10.2.1).
 subtractive_2
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/dither.zig#L60)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/dither.zig#L60)
 
 #### `dither.DitherKind.fromName`
 
@@ -9561,7 +11044,7 @@ silently treating it as `none`.
 pub fn fromName(s_in: []const u8) ?DitherKind
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/dither.zig#L65)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/dither.zig#L65)
 
 ### `dither.fitsRandom`
 
@@ -9573,7 +11056,7 @@ match the canonical sequence whose 10000th value is `1043618065`. Caller owns th
 pub fn fitsRandom(alloc: Allocator) Allocator.Error![]f32
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/dither.zig#L88)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/dither.zig#L88)
 
 ### `dither.quantize`
 
@@ -9591,7 +11074,7 @@ This is the *plain* helper; exact-zero preservation (`SUBTRACTIVE_DITHER_2`) is 
 pub fn quantize(value: f32, zscale: f64, zzero: f64, dither_value: f32) i32
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/dither.zig#L115)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/dither.zig#L115)
 
 ### `dither.unquantize`
 
@@ -9622,7 +11105,7 @@ software fma) — accepted so every binding decodes the same file to the same by
 pub fn unquantize(stored: i32, zscale: f64, zzero: f64, dither_value: f32) f64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/dither.zig#L145)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/dither.zig#L145)
 
 ### `dither.tileOffset`
 
@@ -9640,7 +11123,7 @@ SUBTRACTIVE_DITHER file exchanged with the ecosystem by one table entry.
 pub fn tileOffset(zdither0: i64, tile_index: u64) usize
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/dither.zig#L159)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/dither.zig#L159)
 
 ### `dither.Dither`
 
@@ -9658,7 +11141,7 @@ advances for *every* pixel — including NaN/zero specials — so both sides sta
 pub const Dither = struct { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/dither.zig#L173)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/dither.zig#L173)
 
 #### `dither.Dither.table`
 
@@ -9668,7 +11151,7 @@ The global random table (borrowed; produced by `fitsRandom`).
 table: []const f32
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/dither.zig#L175)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/dither.zig#L175)
 
 #### `dither.Dither.kind`
 
@@ -9678,7 +11161,7 @@ The dither method in effect for this tile.
 kind: DitherKind
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/dither.zig#L177)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/dither.zig#L177)
 
 #### `dither.Dither.iseed`
 
@@ -9688,7 +11171,7 @@ Outer index into `table`, used to re-seed `draw` when it wraps.
 iseed: usize
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/dither.zig#L179)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/dither.zig#L179)
 
 #### `dither.Dither.draw`
 
@@ -9698,7 +11181,7 @@ Current draw position into `table` (the index of the next random value to use).
 draw: usize
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/dither.zig#L181)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/dither.zig#L181)
 
 #### `dither.Dither.init`
 
@@ -9709,7 +11192,7 @@ Initialize the cursor for tile `tile_index` (0-based) given the header's `ZDITHE
 pub fn init(table: []const f32, kind: DitherKind, zdither0: i64, tile_index: u64) Dither
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/dither.zig#L185)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/dither.zig#L185)
 
 #### `dither.Dither.quantizeNext`
 
@@ -9721,7 +11204,7 @@ Quantize the next pixel, consuming one dither draw. Applies the §10.2.1 special
 pub fn quantizeNext(self: *Dither, value: f32, zscale: f64, zzero: f64) i32
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/dither.zig#L219)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/dither.zig#L219)
 
 #### `dither.Dither.unquantizeNext`
 
@@ -9733,7 +11216,7 @@ of `unquantize`: `null_value` → `null_out` (pass NaN, or a `BLANK` substitute)
 pub fn unquantizeNext(self: *Dither, stored: i32, zscale: f64, zzero: f64, null_out: f64) f64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/compress/dither.zig#L231)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/compress/dither.zig#L231)
 
 ## `Iterator`
 
@@ -9743,7 +11226,7 @@ High-level work-function iterator over columns/pixels (FR-ITR-*).
 pub const Iterator = @import("iterator.zig").Iterator
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L136)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L142)
 
 Resolved declaration:
 
@@ -9760,7 +11243,7 @@ How a bound column participates in each work call: read into the buffer before
 pub const Role = enum { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/iterator.zig#L132)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/iterator.zig#L134)
 
 #### `Iterator.Role.in`
 
@@ -9770,7 +11253,7 @@ _No API documentation comment._
 in
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/iterator.zig#L132)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/iterator.zig#L134)
 
 #### `Iterator.Role.out`
 
@@ -9780,7 +11263,7 @@ _No API documentation comment._
 out
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/iterator.zig#L132)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/iterator.zig#L134)
 
 #### `Iterator.Role.inout`
 
@@ -9790,7 +11273,7 @@ _No API documentation comment._
 inout
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/iterator.zig#L132)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/iterator.zig#L134)
 
 ### `Iterator.Binding`
 
@@ -9801,7 +11284,7 @@ One field-to-column binding: which column (`ref`), its `role`, and the name of t
 pub const Binding = struct { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/iterator.zig#L136)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/iterator.zig#L138)
 
 #### `Iterator.Binding.ref`
 
@@ -9811,7 +11294,7 @@ The table column, by 0-based index or (wildcard-capable) name.
 ref: ColumnRef
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/iterator.zig#L138)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/iterator.zig#L140)
 
 #### `Iterator.Binding.role`
 
@@ -9821,7 +11304,7 @@ Input / output / input-output participation.
 role: Role
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/iterator.zig#L140)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/iterator.zig#L142)
 
 #### `Iterator.Binding.field`
 
@@ -9831,7 +11314,7 @@ The `Cols` field name this binding drives (matched by `std.mem.eql`).
 field: []const u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/iterator.zig#L142)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/iterator.zig#L144)
 
 #### `Iterator.Binding.null_sentinel`
 
@@ -9843,7 +11326,7 @@ should match the column's element kind; `.none` ⇒ raw nulls (the default).
 null_sentinel: NullSentinel = .none
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/iterator.zig#L146)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/iterator.zig#L148)
 
 ### `Iterator.bindings`
 
@@ -9853,7 +11336,7 @@ The bindings, one per field of `Cols` (order-independent; matched by `field`).
 bindings: []const Binding
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/iterator.zig#L150)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/iterator.zig#L152)
 
 ### `Iterator.RunError`
 
@@ -9863,7 +11346,7 @@ The error set produced by `run`: every library error plus the caller's `E`.
 pub const RunError = errors.Error || E
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/iterator.zig#L153)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/iterator.zig#L155)
 
 #### `Iterator.RunError.EndOfStream`
 
@@ -9873,7 +11356,7 @@ _Error member._
 error.EndOfStream
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L12)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L12)
 
 #### `Iterator.RunError.ReadFailed`
 
@@ -9883,7 +11366,7 @@ _Error member._
 error.ReadFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L13)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L13)
 
 #### `Iterator.RunError.WriteFailed`
 
@@ -9893,7 +11376,7 @@ _Error member._
 error.WriteFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L14)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L14)
 
 #### `Iterator.RunError.SeekFailed`
 
@@ -9903,7 +11386,7 @@ _Error member._
 error.SeekFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L15)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L15)
 
 #### `Iterator.RunError.Unseekable`
 
@@ -9913,7 +11396,7 @@ _Error member._
 error.Unseekable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L16)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L16)
 
 #### `Iterator.RunError.NotWritable`
 
@@ -9923,7 +11406,7 @@ _Error member._
 error.NotWritable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L17)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L17)
 
 #### `Iterator.RunError.DeviceFull`
 
@@ -9933,7 +11416,7 @@ _Error member._
 error.DeviceFull
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L18)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L18)
 
 #### `Iterator.RunError.BlockMisaligned`
 
@@ -9943,7 +11426,7 @@ _Error member._
 error.BlockMisaligned
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L19)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L19)
 
 #### `Iterator.RunError.NonAsciiInHeader`
 
@@ -9953,7 +11436,7 @@ _Error member._
 error.NonAsciiInHeader
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L24)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L24)
 
 #### `Iterator.RunError.BadKeywordName`
 
@@ -9963,7 +11446,7 @@ _Error member._
 error.BadKeywordName
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L25)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L25)
 
 #### `Iterator.RunError.BadValueSyntax`
 
@@ -9973,7 +11456,7 @@ _Error member._
 error.BadValueSyntax
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L26)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L26)
 
 #### `Iterator.RunError.UnterminatedString`
 
@@ -9983,7 +11466,7 @@ _Error member._
 error.UnterminatedString
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L27)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L27)
 
 #### `Iterator.RunError.MissingEnd`
 
@@ -9993,7 +11476,7 @@ _Error member._
 error.MissingEnd
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L28)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L28)
 
 #### `Iterator.RunError.BadContinue`
 
@@ -10003,7 +11486,7 @@ _Error member._
 error.BadContinue
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L29)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L29)
 
 #### `Iterator.RunError.CardOverflow`
 
@@ -10013,7 +11496,47 @@ _Error member._
 error.CardOverflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L30)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L30)
+
+#### `Iterator.RunError.StructuralKeyword`
+
+_Error member._
+
+```zig
+error.StructuralKeyword
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L36)
+
+#### `Iterator.RunError.InvalidHeaderOperation`
+
+_Error member._
+
+```zig
+error.InvalidHeaderOperation
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L37)
+
+#### `Iterator.RunError.TransactionConflict`
+
+_Error member._
+
+```zig
+error.TransactionConflict
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L38)
+
+#### `Iterator.RunError.BufferTooSmall`
+
+_Error member._
+
+```zig
+error.BufferTooSmall
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L39)
 
 #### `Iterator.RunError.WrongValueType`
 
@@ -10023,7 +11546,7 @@ _Error member._
 error.WrongValueType
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L37)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L46)
 
 #### `Iterator.RunError.ValueUndefined`
 
@@ -10033,7 +11556,7 @@ _Error member._
 error.ValueUndefined
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L38)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L47)
 
 #### `Iterator.RunError.KeywordNotFound`
 
@@ -10043,7 +11566,7 @@ _Error member._
 error.KeywordNotFound
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L39)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L48)
 
 #### `Iterator.RunError.MissingRequiredKeyword`
 
@@ -10053,7 +11576,7 @@ _Error member._
 error.MissingRequiredKeyword
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L44)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L53)
 
 #### `Iterator.RunError.KeywordOrder`
 
@@ -10063,7 +11586,7 @@ _Error member._
 error.KeywordOrder
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L45)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L54)
 
 #### `Iterator.RunError.BadBitpix`
 
@@ -10073,7 +11596,7 @@ _Error member._
 error.BadBitpix
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L46)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L55)
 
 #### `Iterator.RunError.BadNaxis`
 
@@ -10083,7 +11606,7 @@ _Error member._
 error.BadNaxis
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L47)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L56)
 
 #### `Iterator.RunError.BadDimensions`
 
@@ -10093,7 +11616,7 @@ _Error member._
 error.BadDimensions
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L48)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L57)
 
 #### `Iterator.RunError.WrongHduType`
 
@@ -10103,7 +11626,7 @@ _Error member._
 error.WrongHduType
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L49)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L58)
 
 #### `Iterator.RunError.BadExtension`
 
@@ -10113,7 +11636,7 @@ _Error member._
 error.BadExtension
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L50)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L59)
 
 #### `Iterator.RunError.NoSuchColumn`
 
@@ -10123,7 +11646,7 @@ _Error member._
 error.NoSuchColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L55)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L64)
 
 #### `Iterator.RunError.AmbiguousColumn`
 
@@ -10133,7 +11656,7 @@ _Error member._
 error.AmbiguousColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L56)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L65)
 
 #### `Iterator.RunError.BadTform`
 
@@ -10143,7 +11666,7 @@ _Error member._
 error.BadTform
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L57)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L66)
 
 #### `Iterator.RunError.BadTdim`
 
@@ -10153,7 +11676,7 @@ _Error member._
 error.BadTdim
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L58)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L67)
 
 #### `Iterator.RunError.BadTbcol`
 
@@ -10163,7 +11686,7 @@ _Error member._
 error.BadTbcol
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L59)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L68)
 
 #### `Iterator.RunError.RowOutOfRange`
 
@@ -10173,7 +11696,7 @@ _Error member._
 error.RowOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L60)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L69)
 
 #### `Iterator.RunError.CellOutOfRange`
 
@@ -10183,7 +11706,7 @@ _Error member._
 error.CellOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L61)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L70)
 
 #### `Iterator.RunError.BadDescriptor`
 
@@ -10193,7 +11716,7 @@ _Error member._
 error.BadDescriptor
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L62)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L71)
 
 #### `Iterator.RunError.HeapOverflow`
 
@@ -10203,7 +11726,7 @@ _Error member._
 error.HeapOverflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L63)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L72)
 
 #### `Iterator.RunError.Overflow`
 
@@ -10213,7 +11736,7 @@ _Error member._
 error.Overflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L68)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L77)
 
 #### `Iterator.RunError.PrecisionLoss`
 
@@ -10223,7 +11746,7 @@ _Error member._
 error.PrecisionLoss
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L69)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L78)
 
 #### `Iterator.RunError.NotRepresentable`
 
@@ -10233,7 +11756,7 @@ _Error member._
 error.NotRepresentable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L70)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L79)
 
 #### `Iterator.RunError.NanToInt`
 
@@ -10243,7 +11766,7 @@ _Error member._
 error.NanToInt
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L71)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L80)
 
 #### `Iterator.RunError.ChecksumMismatch`
 
@@ -10253,7 +11776,7 @@ _Error member._
 error.ChecksumMismatch
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L76)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L85)
 
 #### `Iterator.RunError.DatasumMismatch`
 
@@ -10263,7 +11786,7 @@ _Error member._
 error.DatasumMismatch
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L77)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L86)
 
 #### `Iterator.RunError.UnsupportedCodec`
 
@@ -10273,7 +11796,7 @@ _Error member._
 error.UnsupportedCodec
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L83)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L92)
 
 #### `Iterator.RunError.CorruptTile`
 
@@ -10283,7 +11806,7 @@ _Error member._
 error.CorruptTile
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L84)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L93)
 
 #### `Iterator.RunError.BadTiling`
 
@@ -10293,7 +11816,7 @@ _Error member._
 error.BadTiling
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L85)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L94)
 
 #### `Iterator.RunError.DataConstraintViolated`
 
@@ -10303,7 +11826,7 @@ _Error member._
 error.DataConstraintViolated
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L86)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L95)
 
 #### `Iterator.RunError.BadWcs`
 
@@ -10313,7 +11836,7 @@ _Error member._
 error.BadWcs
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L91)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L100)
 
 #### `Iterator.RunError.UnsupportedProjection`
 
@@ -10323,7 +11846,7 @@ _Error member._
 error.UnsupportedProjection
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L92)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L101)
 
 #### `Iterator.RunError.NonInvertible`
 
@@ -10333,7 +11856,7 @@ _Error member._
 error.NonInvertible
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L93)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L102)
 
 #### `Iterator.RunError.LimitExceeded`
 
@@ -10343,7 +11866,7 @@ _Error member._
 error.LimitExceeded
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L98)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L107)
 
 #### `Iterator.RunError.OutOfMemory`
 
@@ -10353,7 +11876,7 @@ _Included through a compiler-reflected composed error set._
 error.OutOfMemory
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/iterator.zig#L153)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/iterator.zig#L155)
 
 ### `Iterator.run`
 
@@ -10370,7 +11893,7 @@ allocation (NFR-PERF-1/3).
 pub fn run(self: *Self, table: *BinTable, group: usize, work: *const fn (n: usize, cols: *Cols) E!void) RunError!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/iterator.zig#L163)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/iterator.zig#L165)
 
 ## `validate`
 
@@ -10380,7 +11903,7 @@ fitsverify-style conformance pass (FR-VAL-*).
 pub const validate = @import("validate.zig")
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L140)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L146)
 
 ### `validate.Severity`
 
@@ -10391,7 +11914,7 @@ How serious a finding is (FR-VAL-2). `err` is a hard FITS 4.0 conformance violat
 pub const Severity = enum { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/validate.zig#L43)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/validate.zig#L43)
 
 #### `validate.Severity.err`
 
@@ -10401,7 +11924,7 @@ _No API documentation comment._
 err
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/validate.zig#L43)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/validate.zig#L43)
 
 #### `validate.Severity.warning`
 
@@ -10411,7 +11934,7 @@ _No API documentation comment._
 warning
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/validate.zig#L43)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/validate.zig#L43)
 
 ### `validate.Finding`
 
@@ -10426,7 +11949,7 @@ never freed. Free a list of findings with `deinitFindings`.
 pub const Finding = struct { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/validate.zig#L51)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/validate.zig#L51)
 
 #### `validate.Finding.severity`
 
@@ -10436,7 +11959,7 @@ Error vs warning classification.
 severity: Severity
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/validate.zig#L53)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/validate.zig#L53)
 
 #### `validate.Finding.hdu`
 
@@ -10446,7 +11969,7 @@ severity: Severity
 hdu: u32
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/validate.zig#L55)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/validate.zig#L55)
 
 #### `validate.Finding.kw`
 
@@ -10456,7 +11979,7 @@ Offending keyword name, allocator-owned (freed by `deinitFindings`), or `null`.
 kw: ?[]const u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/validate.zig#L57)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/validate.zig#L57)
 
 #### `validate.Finding.msg`
 
@@ -10466,7 +11989,7 @@ Human-readable description; a static string literal (never freed).
 msg: []const u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/validate.zig#L59)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/validate.zig#L59)
 
 ### `validate.Findings`
 
@@ -10476,7 +11999,7 @@ The list type returned by `verify`. Caller-owned; release with `deinitFindings`.
 pub const Findings = std.ArrayList(Finding)
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/validate.zig#L63)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/validate.zig#L63)
 
 ### `validate.VerifyError`
 
@@ -10487,7 +12010,7 @@ Error set produced by `verify`: a genuine device failure or an allocation failur
 pub const VerifyError = errors.IoError || Allocator.Error
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/validate.zig#L67)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/validate.zig#L67)
 
 #### `validate.VerifyError.EndOfStream`
 
@@ -10497,7 +12020,7 @@ _Error member._
 error.EndOfStream
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L12)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L12)
 
 #### `validate.VerifyError.ReadFailed`
 
@@ -10507,7 +12030,7 @@ _Error member._
 error.ReadFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L13)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L13)
 
 #### `validate.VerifyError.WriteFailed`
 
@@ -10517,7 +12040,7 @@ _Error member._
 error.WriteFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L14)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L14)
 
 #### `validate.VerifyError.SeekFailed`
 
@@ -10527,7 +12050,7 @@ _Error member._
 error.SeekFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L15)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L15)
 
 #### `validate.VerifyError.Unseekable`
 
@@ -10537,7 +12060,7 @@ _Error member._
 error.Unseekable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L16)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L16)
 
 #### `validate.VerifyError.NotWritable`
 
@@ -10547,7 +12070,7 @@ _Error member._
 error.NotWritable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L17)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L17)
 
 #### `validate.VerifyError.DeviceFull`
 
@@ -10557,7 +12080,7 @@ _Error member._
 error.DeviceFull
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L18)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L18)
 
 #### `validate.VerifyError.BlockMisaligned`
 
@@ -10567,7 +12090,7 @@ _Error member._
 error.BlockMisaligned
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L19)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L19)
 
 ### `validate.verify`
 
@@ -10579,7 +12102,7 @@ of all findings (FR-VAL-1/2). The caller owns the result and must release it wit
 pub fn verify(alloc: Allocator, fits: *Fits) VerifyError!Findings
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/validate.zig#L72)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/validate.zig#L72)
 
 ### `validate.deinitFindings`
 
@@ -10590,7 +12113,7 @@ backing store. `msg` fields are static literals and are not freed.
 pub fn deinitFindings(alloc: Allocator, findings: *Findings) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/validate.zig#L109)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/validate.zig#L109)
 
 ## `Wcs`
 
@@ -10600,7 +12123,7 @@ The WCS keyword set parse/serialize (FR-WCS-1).
 pub const Wcs = @import("wcs/keys.zig").Wcs
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L144)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L150)
 
 Resolved declaration:
 
@@ -10616,7 +12139,7 @@ _No API documentation comment._
 alt: u8 = ' '
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/keys.zig#L34)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/keys.zig#L34)
 
 ### `Wcs.axes`
 
@@ -10626,7 +12149,7 @@ _No API documentation comment._
 axes: u16 = 0
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/keys.zig#L35)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/keys.zig#L35)
 
 ### `Wcs.ctype`
 
@@ -10636,7 +12159,7 @@ _No API documentation comment._
 ctype: [][]u8 = &.{}
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/keys.zig#L36)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/keys.zig#L36)
 
 ### `Wcs.cunit`
 
@@ -10646,7 +12169,7 @@ _No API documentation comment._
 cunit: [][]u8 = &.{}
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/keys.zig#L37)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/keys.zig#L37)
 
 ### `Wcs.crpix`
 
@@ -10656,7 +12179,7 @@ _No API documentation comment._
 crpix: []f64 = &.{}
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/keys.zig#L38)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/keys.zig#L38)
 
 ### `Wcs.crval`
 
@@ -10666,7 +12189,7 @@ _No API documentation comment._
 crval: []f64 = &.{}
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/keys.zig#L39)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/keys.zig#L39)
 
 ### `Wcs.cdelt`
 
@@ -10676,7 +12199,7 @@ _No API documentation comment._
 cdelt: []f64 = &.{}
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/keys.zig#L40)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/keys.zig#L40)
 
 ### `Wcs.crota`
 
@@ -10686,7 +12209,7 @@ _No API documentation comment._
 crota: []f64 = &.{}
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/keys.zig#L41)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/keys.zig#L41)
 
 ### `Wcs.transform`
 
@@ -10696,7 +12219,7 @@ _No API documentation comment._
 transform: Transform = .none
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/keys.zig#L42)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/keys.zig#L42)
 
 ### `Wcs.pv`
 
@@ -10706,7 +12229,7 @@ _No API documentation comment._
 pv: []PvTerm = &.{}
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/keys.zig#L43)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/keys.zig#L43)
 
 ### `Wcs.ps`
 
@@ -10716,7 +12239,7 @@ _No API documentation comment._
 ps: []PsTerm = &.{}
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/keys.zig#L44)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/keys.zig#L44)
 
 ### `Wcs.lonpole`
 
@@ -10726,7 +12249,7 @@ _No API documentation comment._
 lonpole: ?f64 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/keys.zig#L45)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/keys.zig#L45)
 
 ### `Wcs.latpole`
 
@@ -10736,7 +12259,7 @@ _No API documentation comment._
 latpole: ?f64 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/keys.zig#L46)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/keys.zig#L46)
 
 ### `Wcs.equinox`
 
@@ -10746,7 +12269,7 @@ _No API documentation comment._
 equinox: ?f64 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/keys.zig#L47)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/keys.zig#L47)
 
 ### `Wcs.radesys`
 
@@ -10756,7 +12279,7 @@ _No API documentation comment._
 radesys: ?[]u8 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/keys.zig#L48)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/keys.zig#L48)
 
 ### `Wcs.fromHeader`
 
@@ -10767,7 +12290,7 @@ defaults to `NAXIS`. Returns `error.BadWcs` if both `CDi_j` and `PCi_j` are pres
 pub fn fromHeader(a: Allocator, h: *const Header, alt: u8) (WcsError || std.mem.Allocator.Error)!Wcs
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/keys.zig#L52)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/keys.zig#L52)
 
 ### `Wcs.writeTo`
 
@@ -10779,7 +12302,7 @@ this appends the WCS cards.
 pub fn writeTo(self: *const Wcs, a: Allocator, h: *Header) (WcsError || @import("../errors.zig").HeaderError || std.mem.Allocator.Error)!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/keys.zig#L121)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/keys.zig#L121)
 
 ### `Wcs.deinit`
 
@@ -10789,7 +12312,7 @@ Release all allocator-owned strings and matrices in this WCS definition.
 pub fn deinit(self: *Wcs, a: Allocator) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/keys.zig#L154)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/keys.zig#L154)
 
 ## `Celestial`
 
@@ -10799,7 +12322,7 @@ Celestial pixel<->world transforms (FR-WCS-2).
 pub const Celestial = @import("wcs/celestial.zig").Celestial
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L146)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L152)
 
 Resolved declaration:
 
@@ -10815,27 +12338,27 @@ _No API documentation comment._
 proj: Projection
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/celestial.zig#L66)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/celestial.zig#L67)
 
 ### `Celestial.lon_axis`
 
-Index of the longitude axis (0) and latitude axis (1) in the WCS.
+Zero-based index of the longitude axis in the source WCS.
 
 ```zig
 lon_axis: usize = 0
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/celestial.zig#L68)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/celestial.zig#L69)
 
 ### `Celestial.lat_axis`
 
-_No API documentation comment._
+Zero-based index of the latitude axis in the source WCS.
 
 ```zig
 lat_axis: usize = 1
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/celestial.zig#L69)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/celestial.zig#L71)
 
 ### `Celestial.crpix`
 
@@ -10845,7 +12368,7 @@ _No API documentation comment._
 crpix: [2]f64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/celestial.zig#L70)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/celestial.zig#L72)
 
 ### `Celestial.crval`
 
@@ -10855,7 +12378,7 @@ _No API documentation comment._
 crval: [2]f64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/celestial.zig#L71)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/celestial.zig#L73)
 
 ### `Celestial.phi_p`
 
@@ -10865,7 +12388,7 @@ Native longitude of the celestial pole (`LONPOLE`, `φ_p`), radians.
 phi_p: f64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/celestial.zig#L73)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/celestial.zig#L75)
 
 ### `Celestial.alpha_p`
 
@@ -10876,7 +12399,7 @@ native→celestial spherical rotation, derived from the projection's reference p
 alpha_p: f64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/celestial.zig#L76)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/celestial.zig#L78)
 
 ### `Celestial.delta_p`
 
@@ -10886,7 +12409,7 @@ _No API documentation comment._
 delta_p: f64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/celestial.zig#L77)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/celestial.zig#L79)
 
 ### `Celestial.m`
 
@@ -10896,7 +12419,7 @@ The 2×2 linear transform (intermediate = M · (pixel − CRPIX)), absorbing CDE
 m: [2][2]f64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/celestial.zig#L79)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/celestial.zig#L81)
 
 ### `Celestial.minv`
 
@@ -10906,39 +12429,43 @@ Inverse of `m`.
 minv: [2][2]f64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/celestial.zig#L81)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/celestial.zig#L83)
 
 ### `Celestial.fromWcs`
 
-Build a celestial transform from a parsed `Wcs`. Requires ≥2 axes whose `CTYPEi` carry
-a supported projection. `error.UnsupportedProjection` / `error.BadWcs` otherwise.
+Build a celestial transform from a parsed `Wcs`. Requires exactly one complementary
+longitude/latitude pair whose `CTYPEi` values carry the same projection code.
+A PC/CD term from an omitted pixel axis into either celestial row is not representable
+by this two-pixel API and returns `error.BadWcs`.
+`error.UnsupportedProjection` / `error.BadWcs` otherwise.
 
 ```zig
 pub fn fromWcs(w: *const Wcs) WcsError!Celestial
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/celestial.zig#L85)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/celestial.zig#L90)
 
 ### `Celestial.pixelToWorld`
 
-Convert a pixel coordinate `[lon_pix, lat_pix]` (1-based, per FITS CRPIX) to celestial
-`[lon_deg, lat_deg]`.
+Convert a 1-based pixel coordinate `[longitude-axis pixel, latitude-axis pixel]` to
+celestial `[lon_deg, lat_deg]`. The pair need not be FITS Axes 1 and 2.
 
 ```zig
 pub fn pixelToWorld(self: *const Celestial, pix: [2]f64) WcsError![2]f64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/celestial.zig#L151)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/celestial.zig#L179)
 
 ### `Celestial.worldToPixel`
 
-Convert celestial `[lon_deg, lat_deg]` to a pixel coordinate `[lon_pix, lat_pix]`.
+Convert celestial `[lon_deg, lat_deg]` to a 1-based pixel coordinate ordered
+`[longitude-axis pixel, latitude-axis pixel]`. The pair need not be FITS Axes 1 and 2.
 
 ```zig
 pub fn worldToPixel(self: *const Celestial, world: [2]f64) WcsError![2]f64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/celestial.zig#L164)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/celestial.zig#L193)
 
 ## `Spectral`
 
@@ -10948,7 +12475,7 @@ Spectral coordinate keywords (FR-WCS-3).
 pub const Spectral = @import("wcs/spectral.zig").Spectral
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L148)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L154)
 
 Resolved declaration:
 
@@ -10964,7 +12491,7 @@ _No API documentation comment._
 axis: usize
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/spectral.zig#L81)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/spectral.zig#L81)
 
 ### `Spectral.type`
 
@@ -10974,7 +12501,7 @@ _No API documentation comment._
 type: SpectralType
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/spectral.zig#L82)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/spectral.zig#L82)
 
 ### `Spectral.ctype`
 
@@ -10984,7 +12511,7 @@ The full `CTYPEi` code (owned), e.g. `FREQ` or `VOPT-F2W`.
 ctype: []u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/spectral.zig#L84)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/spectral.zig#L84)
 
 ### `Spectral.unit`
 
@@ -10994,7 +12521,7 @@ _No API documentation comment._
 unit: ?[]u8 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/spectral.zig#L85)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/spectral.zig#L85)
 
 ### `Spectral.crpix`
 
@@ -11004,7 +12531,7 @@ _No API documentation comment._
 crpix: f64 = 1
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/spectral.zig#L86)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/spectral.zig#L86)
 
 ### `Spectral.crval`
 
@@ -11014,7 +12541,7 @@ _No API documentation comment._
 crval: f64 = 0
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/spectral.zig#L87)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/spectral.zig#L87)
 
 ### `Spectral.cdelt`
 
@@ -11024,7 +12551,7 @@ _No API documentation comment._
 cdelt: f64 = 1
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/spectral.zig#L88)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/spectral.zig#L88)
 
 ### `Spectral.restfrq`
 
@@ -11034,7 +12561,7 @@ _No API documentation comment._
 restfrq: ?f64 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/spectral.zig#L89)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/spectral.zig#L89)
 
 ### `Spectral.restwav`
 
@@ -11044,7 +12571,7 @@ _No API documentation comment._
 restwav: ?f64 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/spectral.zig#L90)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/spectral.zig#L90)
 
 ### `Spectral.specsys`
 
@@ -11054,7 +12581,7 @@ _No API documentation comment._
 specsys: RefFrame = .unknown
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/spectral.zig#L91)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/spectral.zig#L91)
 
 ### `Spectral.velosys`
 
@@ -11064,7 +12591,7 @@ _No API documentation comment._
 velosys: ?f64 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/spectral.zig#L92)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/spectral.zig#L92)
 
 ### `Spectral.fromHeader`
 
@@ -11075,7 +12602,7 @@ recognized spectral type). `error.BadWcs` if there is none.
 pub fn fromHeader(a: Allocator, h: *const Header) (WcsError || std.mem.Allocator.Error)!Spectral
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/spectral.zig#L96)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/spectral.zig#L96)
 
 ### `Spectral.deinit`
 
@@ -11085,7 +12612,7 @@ Release the allocator-owned coordinate type and optional unit strings.
 pub fn deinit(self: *Spectral, a: Allocator) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/spectral.zig#L132)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/spectral.zig#L132)
 
 ### `Spectral.valueAt`
 
@@ -11096,7 +12623,7 @@ crpix)`), in the axis's `CUNITi`.
 pub fn valueAt(self: *const Spectral, pix: f64) f64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/spectral.zig#L139)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/spectral.zig#L139)
 
 ### `Spectral.pixelAt`
 
@@ -11106,7 +12633,7 @@ The pixel for a given spectral value (inverse of `valueAt`).
 pub fn pixelAt(self: *const Spectral, value: f64) WcsError!f64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/spectral.zig#L144)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/spectral.zig#L144)
 
 ## `TimeCoords`
 
@@ -11116,7 +12643,7 @@ Global time-coordinate keywords (FR-WCS-4).
 pub const TimeCoords = @import("wcs/time.zig").TimeCoords
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L150)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L156)
 
 Resolved declaration:
 
@@ -11132,7 +12659,7 @@ _No API documentation comment._
 timesys: TimeSys = .unknown
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L367)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L367)
 
 ### `TimeCoords.trefpos`
 
@@ -11142,7 +12669,7 @@ _No API documentation comment._
 trefpos: RefPos = .unknown
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L368)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L368)
 
 ### `TimeCoords.timeunit`
 
@@ -11152,7 +12679,7 @@ Time unit string (`TIMEUNIT`), default `s` per §9.2.2 (owned).
 timeunit: ?[]u8 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L370)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L370)
 
 ### `TimeCoords.mjdref`
 
@@ -11162,7 +12689,7 @@ Reference epoch as an MJD, from `MJDREF` or `MJDREFI`+`MJDREFF` (Table 32).
 mjdref: ?f64 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L372)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L372)
 
 ### `TimeCoords.date_obs`
 
@@ -11172,7 +12699,7 @@ mjdref: ?f64 = null
 date_obs: ?DateTime = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L374)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L374)
 
 ### `TimeCoords.mjd_obs`
 
@@ -11182,7 +12709,7 @@ date_obs: ?DateTime = null
 mjd_obs: ?f64 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L376)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L376)
 
 ### `TimeCoords.tstart`
 
@@ -11192,7 +12719,7 @@ Exposure window relative to `MJDREF` (`TSTART`/`TSTOP`).
 tstart: ?f64 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L378)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L378)
 
 ### `TimeCoords.tstop`
 
@@ -11202,7 +12729,7 @@ _No API documentation comment._
 tstop: ?f64 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L379)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L379)
 
 ### `TimeCoords.timeoffs`
 
@@ -11212,7 +12739,7 @@ Time offset applied to all time values (`TIMEOFFS`, §9.2.4).
 timeoffs: ?f64 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L381)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L381)
 
 ### `TimeCoords.date_beg`
 
@@ -11222,7 +12749,7 @@ timeoffs: ?f64 = null
 date_beg: ?DateTime = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L383)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L383)
 
 ### `TimeCoords.date_avg`
 
@@ -11232,7 +12759,7 @@ _No API documentation comment._
 date_avg: ?DateTime = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L384)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L384)
 
 ### `TimeCoords.date_end`
 
@@ -11242,7 +12769,7 @@ _No API documentation comment._
 date_end: ?DateTime = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L385)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L385)
 
 ### `TimeCoords.mjd_beg`
 
@@ -11252,7 +12779,7 @@ date_end: ?DateTime = null
 mjd_beg: ?f64 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L387)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L387)
 
 ### `TimeCoords.mjd_avg`
 
@@ -11262,7 +12789,7 @@ _No API documentation comment._
 mjd_avg: ?f64 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L388)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L388)
 
 ### `TimeCoords.mjd_end`
 
@@ -11272,7 +12799,7 @@ _No API documentation comment._
 mjd_end: ?f64 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L389)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L389)
 
 ### `TimeCoords.fromHeader`
 
@@ -11282,7 +12809,7 @@ Parse the global time keywords from `h`.
 pub fn fromHeader(a: Allocator, h: *const Header) std.mem.Allocator.Error!TimeCoords
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L392)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L392)
 
 ### `TimeCoords.toHeader`
 
@@ -11295,7 +12822,7 @@ pair preserves the full precision of `mjdref` and round-trips through `fromHeade
 pub fn toHeader(self: *const TimeCoords, a: Allocator, h: *Header) (HeaderError || Allocator.Error)!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L457)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L457)
 
 ### `TimeCoords.writeTime`
 
@@ -11305,7 +12832,7 @@ Alias of `toHeader`: write the global time-coordinate cards into `h` (FR-WCS-4).
 pub fn writeTime(self: *const TimeCoords, a: Allocator, h: *Header) (HeaderError || Allocator.Error)!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L473)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L473)
 
 ### `TimeCoords.deinit`
 
@@ -11315,7 +12842,7 @@ Release the optional allocator-owned time-unit string.
 pub fn deinit(self: *TimeCoords, a: Allocator) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L486)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L486)
 
 ## `DateTime`
 
@@ -11325,7 +12852,7 @@ FITS date/time + Julian-Date helpers (FR-UTL-1).
 pub const DateTime = @import("wcs/time.zig").DateTime
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L154)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L160)
 
 Resolved declaration:
 
@@ -11341,7 +12868,7 @@ _No API documentation comment._
 year: i32
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L16)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L16)
 
 ### `DateTime.month`
 
@@ -11351,7 +12878,7 @@ _No API documentation comment._
 month: u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L17)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L17)
 
 ### `DateTime.day`
 
@@ -11361,7 +12888,7 @@ _No API documentation comment._
 day: u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L18)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L18)
 
 ### `DateTime.hour`
 
@@ -11371,7 +12898,7 @@ _No API documentation comment._
 hour: u8 = 0
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L19)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L19)
 
 ### `DateTime.minute`
 
@@ -11381,7 +12908,7 @@ _No API documentation comment._
 minute: u8 = 0
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L20)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L20)
 
 ### `DateTime.second`
 
@@ -11391,7 +12918,7 @@ _No API documentation comment._
 second: u8 = 0
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L21)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L21)
 
 ### `DateTime.frac`
 
@@ -11401,7 +12928,7 @@ Fractional seconds in `[0, 1)`.
 frac: f64 = 0
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L23)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L23)
 
 ### `DateTime.parse`
 
@@ -11415,7 +12942,7 @@ Malformed input returns `error.BadValueSyntax`.
 pub fn parse(s: []const u8) HeaderError!DateTime
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L30)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L30)
 
 ### `DateTime.format`
 
@@ -11426,7 +12953,7 @@ precision) only when nonzero, matching common FITS usage.
 pub fn format(self: *const DateTime, w: *std.Io.Writer) std.Io.Writer.Error!void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L128)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L128)
 
 ### `DateTime.toJulianDate`
 
@@ -11436,7 +12963,7 @@ The Julian Date of this instant (Gregorian calendar; Fliegel–Van Flandern).
 pub fn toJulianDate(self: *const DateTime) f64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L153)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L153)
 
 ### `DateTime.toMjd`
 
@@ -11446,7 +12973,7 @@ The Modified Julian Date of this instant.
 pub fn toMjd(self: *const DateTime) f64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L166)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L166)
 
 ### `DateTime.fromJulianDate`
 
@@ -11459,7 +12986,7 @@ builds) for Inf/NaN or any value whose floor exceeds i64.
 pub fn fromJulianDate(jd: f64) HeaderError!DateTime
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/wcs/time.zig#L174)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/wcs/time.zig#L174)
 
 ## `table_common`
 
@@ -11469,7 +12996,7 @@ Shared table column model: TFORM/TDISP parsing (FR-UTL-2).
 pub const table_common = @import("table/common.zig")
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L156)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L162)
 
 ### `table_common.BinaryType`
 
@@ -11481,7 +13008,7 @@ on disk as `I/J/K/B` + `TZEROn`, so they are not represented here.
 pub const BinaryType = enum { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L15)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L15)
 
 #### `table_common.BinaryType.logical`
 
@@ -11491,7 +13018,7 @@ _No API documentation comment._
 logical
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L16)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L16)
 
 #### `table_common.BinaryType.bit`
 
@@ -11501,7 +13028,7 @@ _No API documentation comment._
 bit
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L17)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L17)
 
 #### `table_common.BinaryType.byte`
 
@@ -11511,7 +13038,7 @@ _No API documentation comment._
 byte
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L18)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L18)
 
 #### `table_common.BinaryType.int16`
 
@@ -11521,7 +13048,7 @@ _No API documentation comment._
 int16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L19)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L19)
 
 #### `table_common.BinaryType.int32`
 
@@ -11531,7 +13058,7 @@ _No API documentation comment._
 int32
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L20)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L20)
 
 #### `table_common.BinaryType.int64`
 
@@ -11541,7 +13068,7 @@ _No API documentation comment._
 int64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L21)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L21)
 
 #### `table_common.BinaryType.char`
 
@@ -11551,7 +13078,7 @@ _No API documentation comment._
 char
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L22)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L22)
 
 #### `table_common.BinaryType.float32`
 
@@ -11561,7 +13088,7 @@ _No API documentation comment._
 float32
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L23)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L23)
 
 #### `table_common.BinaryType.float64`
 
@@ -11571,7 +13098,7 @@ _No API documentation comment._
 float64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L24)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L24)
 
 #### `table_common.BinaryType.complex32`
 
@@ -11581,7 +13108,7 @@ _No API documentation comment._
 complex32
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L25)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L25)
 
 #### `table_common.BinaryType.complex64`
 
@@ -11591,7 +13118,7 @@ _No API documentation comment._
 complex64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L26)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L26)
 
 #### `table_common.BinaryType.vla32`
 
@@ -11601,7 +13128,7 @@ _No API documentation comment._
 vla32
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L27)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L27)
 
 #### `table_common.BinaryType.vla64`
 
@@ -11611,7 +13138,7 @@ _No API documentation comment._
 vla64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L28)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L28)
 
 #### `table_common.BinaryType.fromChar`
 
@@ -11621,7 +13148,7 @@ Map a `TFORM` letter to its type, or null if not a valid binary code.
 pub fn fromChar(c: u8) ?BinaryType
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L31)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L31)
 
 #### `table_common.BinaryType.toChar`
 
@@ -11631,7 +13158,7 @@ The `TFORM` letter for this type.
 pub fn toChar(self: BinaryType) u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L51)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L51)
 
 #### `table_common.BinaryType.elemBytes`
 
@@ -11642,7 +13169,7 @@ Bytes per element (the on-disk size of one value). For `bit` this is meaningless
 pub fn elemBytes(self: BinaryType) u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L71)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L71)
 
 #### `table_common.BinaryType.isVla`
 
@@ -11652,7 +13179,7 @@ Whether this is a variable-length-array descriptor type.
 pub fn isVla(self: BinaryType) bool
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L82)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L82)
 
 ### `table_common.BinTform`
 
@@ -11662,7 +13189,7 @@ A parsed binary-table `TFORMn = rT[t(emax)]`.
 pub const BinTform = struct { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L88)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L88)
 
 #### `table_common.BinTform.repeat`
 
@@ -11672,7 +13199,7 @@ Repeat count `r` (default 1; 0 accepted). For `bit` (`X`) this is the bit count.
 repeat: u64 = 1
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L90)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L90)
 
 #### `table_common.BinTform.type`
 
@@ -11682,7 +13209,7 @@ _No API documentation comment._
 type: BinaryType
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L91)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L91)
 
 #### `table_common.BinTform.vla_elem`
 
@@ -11692,7 +13219,7 @@ For `P`/`Q`: the element type of the variable-length array (`t` in `rPt`).
 vla_elem: ?BinaryType = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L93)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L93)
 
 #### `table_common.BinTform.emax`
 
@@ -11702,7 +13229,7 @@ For `P`/`Q`: the optional declared maximum element count `(emax)`.
 emax: ?u64 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L95)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L95)
 
 #### `table_common.BinTform.parse`
 
@@ -11713,7 +13240,7 @@ Parse a binary `TFORM` value (already unquoted/trimmed). Examples: `1J`, `8A`, `
 pub fn parse(s_in: []const u8) TableError!BinTform
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L99)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L99)
 
 #### `table_common.BinTform.fieldBytes`
 
@@ -11725,7 +13252,7 @@ Number of bytes this field occupies within a table row. `X` packs `repeat` bits 
 pub fn fieldBytes(self: BinTform) TableError!u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L144)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L144)
 
 ### `table_common.AsciiType`
 
@@ -11735,7 +13262,7 @@ ASCII-table field type codes.
 pub const AsciiType = enum { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L160)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L160)
 
 #### `table_common.AsciiType.char`
 
@@ -11745,7 +13272,7 @@ _No API documentation comment._
 char
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L161)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L161)
 
 #### `table_common.AsciiType.int`
 
@@ -11755,7 +13282,7 @@ _No API documentation comment._
 int
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L162)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L162)
 
 #### `table_common.AsciiType.fixed`
 
@@ -11765,7 +13292,7 @@ _No API documentation comment._
 fixed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L163)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L163)
 
 #### `table_common.AsciiType.exp_single`
 
@@ -11775,7 +13302,7 @@ _No API documentation comment._
 exp_single
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L164)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L164)
 
 #### `table_common.AsciiType.exp_double`
 
@@ -11785,7 +13312,7 @@ _No API documentation comment._
 exp_double
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L165)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L165)
 
 #### `table_common.AsciiType.fromChar`
 
@@ -11795,7 +13322,7 @@ Map an ASCII-table `TFORM` letter to its field type, or return `null`.
 pub fn fromChar(c: u8) ?AsciiType
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L168)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L168)
 
 #### `table_common.AsciiType.toChar`
 
@@ -11805,7 +13332,7 @@ Return the ASCII-table `TFORM` letter for this field type.
 pub fn toChar(self: AsciiType) u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L180)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L180)
 
 ### `table_common.AsciiTform`
 
@@ -11815,7 +13342,7 @@ A parsed ASCII-table `TFORMn = Tw[.d]`.
 pub const AsciiTform = struct { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L192)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L192)
 
 #### `table_common.AsciiTform.type`
 
@@ -11825,7 +13352,7 @@ _No API documentation comment._
 type: AsciiType
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L193)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L193)
 
 #### `table_common.AsciiTform.width`
 
@@ -11835,7 +13362,7 @@ _No API documentation comment._
 width: u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L194)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L194)
 
 #### `table_common.AsciiTform.decimals`
 
@@ -11845,7 +13372,7 @@ _No API documentation comment._
 decimals: u8 = 0
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L195)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L195)
 
 #### `table_common.AsciiTform.parse`
 
@@ -11855,7 +13382,7 @@ Parse an ASCII `TFORM` value. `A`/`I` take only a width; `F`/`E`/`D` take `w.d`.
 pub fn parse(s_in: []const u8) TableError!AsciiTform
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L198)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L198)
 
 ### `table_common.asciiFieldRange`
 
@@ -11867,7 +13394,7 @@ The 0-based, end-exclusive byte range `[start, end)` a field with 1-based `TBCOL
 pub fn asciiFieldRange(tbcol_1based: u64, width: u16) TableError!struct { start: u64, end: u64 }
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L224)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L224)
 
 ### `table_common.Tdisp`
 
@@ -11879,7 +13406,7 @@ A parsed `TDISPn` display format. Supports the common forms: `Aw`, `Lw`, `Iw[.m]
 pub const Tdisp = struct { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L236)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L236)
 
 #### `table_common.Tdisp.code`
 
@@ -11889,7 +13416,7 @@ Display code letters (e.g. "I", "F", "EN", "ES", "E", "G", "D", "A", "L", "B", "
 code: [2]u8 = .{ 0, 0 }
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L238)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L238)
 
 #### `table_common.Tdisp.code_len`
 
@@ -11899,7 +13426,7 @@ _No API documentation comment._
 code_len: u8 = 1
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L239)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L239)
 
 #### `table_common.Tdisp.width`
 
@@ -11909,7 +13436,7 @@ _No API documentation comment._
 width: u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L240)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L240)
 
 #### `table_common.Tdisp.decimals`
 
@@ -11919,7 +13446,7 @@ _No API documentation comment._
 decimals: u8 = 0
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L241)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L241)
 
 #### `table_common.Tdisp.min_digits`
 
@@ -11929,7 +13456,7 @@ Minimum digit count (the `.m` of integer formats), 0 if unspecified.
 min_digits: u8 = 0
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L243)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L243)
 
 #### `table_common.Tdisp.exp_digits`
 
@@ -11939,7 +13466,7 @@ Exponent digit count (the `Ee` suffix), 0 if unspecified.
 exp_digits: u8 = 0
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L245)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L245)
 
 #### `table_common.Tdisp.codeText`
 
@@ -11949,7 +13476,7 @@ Return the parsed `TDISP` format code without unused buffer bytes.
 pub fn codeText(self: *const Tdisp) []const u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L248)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L248)
 
 #### `table_common.Tdisp.parse`
 
@@ -11959,7 +13486,7 @@ Parse a FITS `TDISP` display format, including width, precision, and exponent di
 pub fn parse(s_in: []const u8) TableError!Tdisp
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L253)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L253)
 
 ### `table_common.displayWidth`
 
@@ -11970,7 +13497,7 @@ The display width of a `TDISP` format — the field width `w` (≡ CFITSIO
 pub fn displayWidth(disp: Tdisp) u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L304)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L304)
 
 ### `table_common.renderFloat`
 
@@ -11987,7 +13514,7 @@ digits (the `Ee` suffix); otherwise it is at least two digits.
 pub fn renderFloat(disp: Tdisp, out: []u8, v: f64) error{BadTform}![]const u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L316)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L316)
 
 ### `table_common.renderInt`
 
@@ -11998,7 +13525,7 @@ right-justified into `out`.
 pub fn renderInt(disp: Tdisp, out: []u8, v: i64) error{BadTform}![]const u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L401)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L401)
 
 ### `table_common.renderString`
 
@@ -12008,7 +13535,7 @@ Render a string value per an `Aw` `disp`, left-justified and blank-padded into `
 pub fn renderString(disp: Tdisp, out: []u8, s: []const u8) error{BadTform}![]const u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/table/common.zig#L434)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/table/common.zig#L434)
 
 ## `FileSpec`
 
@@ -12018,7 +13545,7 @@ Parsed/programmatic file selection: path + HDU + image section (FR-EFN-1..5).
 pub const FileSpec = filename_mod.FileSpec
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L161)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L167)
 
 Resolved declaration:
 
@@ -12034,7 +13561,7 @@ The filesystem path (text before the first `[`), owned.
 path: []const u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/filename.zig#L105)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/filename.zig#L105)
 
 ### `FileSpec.hdu_index`
 
@@ -12044,7 +13571,7 @@ path: []const u8
 hdu_index: ?usize = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/filename.zig#L107)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/filename.zig#L107)
 
 ### `FileSpec.extname`
 
@@ -12054,7 +13581,7 @@ hdu_index: ?usize = null
 extname: ?[]const u8 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/filename.zig#L109)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/filename.zig#L109)
 
 ### `FileSpec.extver`
 
@@ -12064,7 +13591,7 @@ extname: ?[]const u8 = null
 extver: ?i64 = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/filename.zig#L111)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/filename.zig#L111)
 
 ### `FileSpec.section`
 
@@ -12074,7 +13601,7 @@ Image section to read; null means the whole array.
 section: ?Section = null
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/filename.zig#L113)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/filename.zig#L113)
 
 ### `FileSpec.deinit`
 
@@ -12084,7 +13611,7 @@ Release every owned allocation. Safe on both `parse` and `build` products.
 pub fn deinit(self: *FileSpec, alloc: Allocator) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/filename.zig#L116)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/filename.zig#L116)
 
 ### `FileSpec.eql`
 
@@ -12095,7 +13622,7 @@ produce identical specs, `FR-EFN-5`). Slices compare by content, not identity.
 pub fn eql(a: FileSpec, b: FileSpec) bool
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/filename.zig#L129)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/filename.zig#L129)
 
 ## `Section`
 
@@ -12105,7 +13632,7 @@ A 0-based inclusive image section (maps to `ImageView.readSection`).
 pub const Section = filename_mod.Section
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L163)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L169)
 
 Resolved declaration:
 
@@ -12121,7 +13648,7 @@ _No API documentation comment._
 lower: []u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/filename.zig#L87)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/filename.zig#L87)
 
 ### `Section.upper`
 
@@ -12131,7 +13658,7 @@ _No API documentation comment._
 upper: []u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/filename.zig#L88)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/filename.zig#L88)
 
 ### `Section.stride`
 
@@ -12141,7 +13668,7 @@ _No API documentation comment._
 stride: []u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/filename.zig#L89)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/filename.zig#L89)
 
 ### `Section.eql`
 
@@ -12151,7 +13678,7 @@ Element-wise equality (same rank and identical bounds/stride).
 pub fn eql(a: Section, b: Section) bool
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/filename.zig#L92)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/filename.zig#L92)
 
 ## `parseFileSpec`
 
@@ -12161,7 +13688,7 @@ Parse a CFITSIO-style extended filename into a `FileSpec`.
 pub const parseFileSpec = filename_mod.parse
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L165)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L171)
 
 Resolved declaration:
 
@@ -12177,7 +13704,7 @@ Build a `FileSpec` programmatically (the non-DSL path, FR-EFN-5).
 pub const buildFileSpec = filename_mod.build
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L167)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L173)
 
 Resolved declaration:
 
@@ -12193,7 +13720,7 @@ Build a FITS file from a CFITSIO-style ASCII header template (FR-TPL-1).
 pub const buildFromTemplate = template_mod.buildFromTemplate
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L172)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L178)
 
 Resolved declaration:
 
@@ -12209,7 +13736,7 @@ Options for the template loader.
 pub const TemplateOpts = template_mod.TemplateOpts
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L174)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L180)
 
 Resolved declaration:
 
@@ -12225,7 +13752,7 @@ Passed straight to `Fits.create` for the new file.
 open: OpenOpts = .{}
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/template.zig#L66)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/template.zig#L66)
 
 ## `GroupTable`
 
@@ -12235,7 +13762,7 @@ Read/edit FITS grouping BINTABLEs and resolve membership (FR-GRP-1/2).
 pub const GroupTable = group_table_mod.GroupTable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L179)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L185)
 
 Resolved declaration:
 
@@ -12251,7 +13778,7 @@ The underlying binary-table view (owns the column descriptors).
 table: BinTable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L80)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L80)
 
 ### `GroupTable.col_xtension`
 
@@ -12261,7 +13788,7 @@ _No API documentation comment._
 col_xtension: ?u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L81)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L81)
 
 ### `GroupTable.col_name`
 
@@ -12271,7 +13798,7 @@ _No API documentation comment._
 col_name: ?u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L82)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L82)
 
 ### `GroupTable.col_version`
 
@@ -12281,7 +13808,7 @@ _No API documentation comment._
 col_version: ?u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L83)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L83)
 
 ### `GroupTable.col_position`
 
@@ -12291,7 +13818,7 @@ _No API documentation comment._
 col_position: ?u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L84)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L84)
 
 ### `GroupTable.col_uri_type`
 
@@ -12301,7 +13828,7 @@ _No API documentation comment._
 col_uri_type: ?u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L85)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L85)
 
 ### `GroupTable.col_location`
 
@@ -12311,7 +13838,7 @@ _No API documentation comment._
 col_location: ?u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L86)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L86)
 
 ### `GroupTable.of`
 
@@ -12323,7 +13850,7 @@ present. `error.WrongHduType` if `hdu` is not a binary table, or if it carries n
 pub fn of(fits: *Fits, hdu: *Hdu) GroupError!GroupTable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L91)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L91)
 
 ### `GroupTable.create`
 
@@ -12334,7 +13861,7 @@ member columns and an optional `GRPNAME`. Returns the wrapped view (FR-GRP-2).
 pub fn create(fits: *Fits, name: ?[]const u8) GroupError!GroupTable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L101)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L101)
 
 ### `GroupTable.deinit`
 
@@ -12344,7 +13871,7 @@ Release the owned column descriptors of the underlying table.
 pub fn deinit(self: *GroupTable, alloc: Allocator) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L122)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L122)
 
 ### `GroupTable.memberCount`
 
@@ -12354,7 +13881,7 @@ Number of member rows (`NAXIS2`).
 pub fn memberCount(self: *const GroupTable) u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L127)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L127)
 
 ### `GroupTable.position`
 
@@ -12364,7 +13891,7 @@ The 1-based HDU position of this grouping table within its file (forces a full s
 pub fn position(self: *GroupTable) GroupError!usize
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L132)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L132)
 
 ### `GroupTable.groupName`
 
@@ -12374,7 +13901,7 @@ The grouping table's `GRPNAME` (owned, caller frees), or `null` when absent.
 pub fn groupName(self: *const GroupTable, alloc: Allocator) GroupError!?[]u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L139)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L139)
 
 ### `GroupTable.memberName`
 
@@ -12385,7 +13912,7 @@ absent or the cell is blank.
 pub fn memberName(self: *GroupTable, alloc: Allocator, row: u64) GroupError!?[]u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L150)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L150)
 
 ### `GroupTable.memberPosition`
 
@@ -12395,7 +13922,7 @@ The `MEMBER_POSITION` of `row` (1-based), or `null` if the column is absent.
 pub fn memberPosition(self: *GroupTable, row: u64) GroupError!?i64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L161)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L161)
 
 ### `GroupTable.resolveMember`
 
@@ -12406,7 +13933,7 @@ or inter-file member (FR-GRP-1). Tries `MEMBER_POSITION` first, then `EXTNAME`/`
 pub fn resolveMember(self: *GroupTable, row: u64) GroupError!?*Hdu
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L168)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L168)
 
 ### `GroupTable.members`
 
@@ -12417,7 +13944,7 @@ resolvable in-file members in row order. Unresolved/inter-file rows are skipped.
 pub fn members(self: *GroupTable, alloc: Allocator) GroupError![]*Hdu
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L224)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L224)
 
 ### `GroupTable.addMember`
 
@@ -12429,7 +13956,7 @@ Returns the new 0-based row index. `error.NotWritable` on a read-only handle.
 pub fn addMember(self: *GroupTable, member: *Hdu) GroupError!u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L237)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L237)
 
 ### `GroupTable.removeMember`
 
@@ -12441,7 +13968,7 @@ keywords from the member's header. Returns `true` if a member row was found and 
 pub fn removeMember(self: *GroupTable, member: *Hdu) GroupError!bool
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L269)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L269)
 
 ## `group_table`
 
@@ -12451,7 +13978,7 @@ Grouping-table convenience namespace (link helpers, `groupsOf`).
 pub const group_table = group_table_mod
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/root.zig#L181)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/root.zig#L187)
 
 ### `group_table.GroupError`
 
@@ -12464,7 +13991,7 @@ the single set every routine here may return.
 pub const GroupError = binary.OpenError
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L46)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L46)
 
 Resolved declaration:
 
@@ -12482,7 +14009,7 @@ _Error member._
 error.NoSuchColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L55)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L64)
 
 #### `group_table.GroupError.AmbiguousColumn`
 
@@ -12492,7 +14019,7 @@ _Error member._
 error.AmbiguousColumn
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L56)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L65)
 
 #### `group_table.GroupError.BadTform`
 
@@ -12502,7 +14029,7 @@ _Error member._
 error.BadTform
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L57)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L66)
 
 #### `group_table.GroupError.BadTdim`
 
@@ -12512,7 +14039,7 @@ _Error member._
 error.BadTdim
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L58)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L67)
 
 #### `group_table.GroupError.BadTbcol`
 
@@ -12522,7 +14049,7 @@ _Error member._
 error.BadTbcol
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L59)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L68)
 
 #### `group_table.GroupError.RowOutOfRange`
 
@@ -12532,7 +14059,7 @@ _Error member._
 error.RowOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L60)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L69)
 
 #### `group_table.GroupError.CellOutOfRange`
 
@@ -12542,7 +14069,7 @@ _Error member._
 error.CellOutOfRange
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L61)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L70)
 
 #### `group_table.GroupError.BadDescriptor`
 
@@ -12552,7 +14079,7 @@ _Error member._
 error.BadDescriptor
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L62)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L71)
 
 #### `group_table.GroupError.HeapOverflow`
 
@@ -12562,7 +14089,7 @@ _Error member._
 error.HeapOverflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L63)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L72)
 
 #### `group_table.GroupError.MissingRequiredKeyword`
 
@@ -12572,7 +14099,7 @@ _Error member._
 error.MissingRequiredKeyword
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L44)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L53)
 
 #### `group_table.GroupError.KeywordOrder`
 
@@ -12582,7 +14109,7 @@ _Error member._
 error.KeywordOrder
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L45)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L54)
 
 #### `group_table.GroupError.BadBitpix`
 
@@ -12592,7 +14119,7 @@ _Error member._
 error.BadBitpix
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L46)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L55)
 
 #### `group_table.GroupError.BadNaxis`
 
@@ -12602,7 +14129,7 @@ _Error member._
 error.BadNaxis
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L47)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L56)
 
 #### `group_table.GroupError.BadDimensions`
 
@@ -12612,7 +14139,7 @@ _Error member._
 error.BadDimensions
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L48)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L57)
 
 #### `group_table.GroupError.WrongHduType`
 
@@ -12622,7 +14149,7 @@ _Error member._
 error.WrongHduType
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L49)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L58)
 
 #### `group_table.GroupError.BadExtension`
 
@@ -12632,7 +14159,7 @@ _Error member._
 error.BadExtension
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L50)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L59)
 
 #### `group_table.GroupError.EndOfStream`
 
@@ -12642,7 +14169,7 @@ _Error member._
 error.EndOfStream
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L12)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L12)
 
 #### `group_table.GroupError.ReadFailed`
 
@@ -12652,7 +14179,7 @@ _Error member._
 error.ReadFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L13)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L13)
 
 #### `group_table.GroupError.WriteFailed`
 
@@ -12662,7 +14189,7 @@ _Error member._
 error.WriteFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L14)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L14)
 
 #### `group_table.GroupError.SeekFailed`
 
@@ -12672,7 +14199,7 @@ _Error member._
 error.SeekFailed
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L15)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L15)
 
 #### `group_table.GroupError.Unseekable`
 
@@ -12682,7 +14209,7 @@ _Error member._
 error.Unseekable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L16)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L16)
 
 #### `group_table.GroupError.NotWritable`
 
@@ -12692,7 +14219,7 @@ _Error member._
 error.NotWritable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L17)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L17)
 
 #### `group_table.GroupError.DeviceFull`
 
@@ -12702,7 +14229,7 @@ _Error member._
 error.DeviceFull
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L18)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L18)
 
 #### `group_table.GroupError.BlockMisaligned`
 
@@ -12712,7 +14239,7 @@ _Error member._
 error.BlockMisaligned
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L19)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L19)
 
 #### `group_table.GroupError.Overflow`
 
@@ -12722,7 +14249,7 @@ _Error member._
 error.Overflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L68)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L77)
 
 #### `group_table.GroupError.PrecisionLoss`
 
@@ -12732,7 +14259,7 @@ _Error member._
 error.PrecisionLoss
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L69)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L78)
 
 #### `group_table.GroupError.NotRepresentable`
 
@@ -12742,7 +14269,7 @@ _Error member._
 error.NotRepresentable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L70)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L79)
 
 #### `group_table.GroupError.NanToInt`
 
@@ -12752,7 +14279,7 @@ _Error member._
 error.NanToInt
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L71)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L80)
 
 #### `group_table.GroupError.WrongValueType`
 
@@ -12762,7 +14289,7 @@ _Error member._
 error.WrongValueType
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L37)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L46)
 
 #### `group_table.GroupError.ValueUndefined`
 
@@ -12772,7 +14299,7 @@ _Error member._
 error.ValueUndefined
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L38)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L47)
 
 #### `group_table.GroupError.KeywordNotFound`
 
@@ -12782,7 +14309,7 @@ _Error member._
 error.KeywordNotFound
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L39)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L48)
 
 #### `group_table.GroupError.NonAsciiInHeader`
 
@@ -12792,7 +14319,7 @@ _Error member._
 error.NonAsciiInHeader
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L24)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L24)
 
 #### `group_table.GroupError.BadKeywordName`
 
@@ -12802,7 +14329,7 @@ _Error member._
 error.BadKeywordName
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L25)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L25)
 
 #### `group_table.GroupError.BadValueSyntax`
 
@@ -12812,7 +14339,7 @@ _Error member._
 error.BadValueSyntax
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L26)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L26)
 
 #### `group_table.GroupError.UnterminatedString`
 
@@ -12822,7 +14349,7 @@ _Error member._
 error.UnterminatedString
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L27)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L27)
 
 #### `group_table.GroupError.MissingEnd`
 
@@ -12832,7 +14359,7 @@ _Error member._
 error.MissingEnd
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L28)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L28)
 
 #### `group_table.GroupError.BadContinue`
 
@@ -12842,7 +14369,7 @@ _Error member._
 error.BadContinue
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L29)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L29)
 
 #### `group_table.GroupError.CardOverflow`
 
@@ -12852,7 +14379,7 @@ _Error member._
 error.CardOverflow
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L30)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L30)
 
 #### `group_table.GroupError.LimitExceeded`
 
@@ -12862,7 +14389,7 @@ _Error member._
 error.LimitExceeded
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/errors.zig#L98)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/errors.zig#L107)
 
 ### `group_table.GroupLink`
 
@@ -12872,7 +14399,7 @@ One member-side linkage read from an HDU's header (`GRPIDn` and its optional `GR
 pub const GroupLink = struct { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L49)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L49)
 
 #### `group_table.GroupLink.grpid`
 
@@ -12883,7 +14410,7 @@ inter-file link keyed by `location`.
 grpid: i64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L52)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L52)
 
 #### `group_table.GroupLink.location`
 
@@ -12893,7 +14420,7 @@ Owned `GRPLCn` location URI (caller frees), or `null` for an in-file link.
 location: ?[]u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L54)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L54)
 
 ### `group_table.freeGroupLinks`
 
@@ -12903,7 +14430,7 @@ Free a slice returned by `groupsOf` (each owned `location` then the slice itself
 pub fn freeGroupLinks(alloc: Allocator, links: []GroupLink) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L58)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L58)
 
 ### `group_table.GroupTable`
 
@@ -12914,7 +14441,7 @@ member-column indices.
 pub const GroupTable = struct { ... };
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L78)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L78)
 
 #### `group_table.GroupTable.table`
 
@@ -12924,7 +14451,7 @@ The underlying binary-table view (owns the column descriptors).
 table: BinTable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L80)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L80)
 
 #### `group_table.GroupTable.col_xtension`
 
@@ -12934,7 +14461,7 @@ _No API documentation comment._
 col_xtension: ?u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L81)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L81)
 
 #### `group_table.GroupTable.col_name`
 
@@ -12944,7 +14471,7 @@ _No API documentation comment._
 col_name: ?u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L82)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L82)
 
 #### `group_table.GroupTable.col_version`
 
@@ -12954,7 +14481,7 @@ _No API documentation comment._
 col_version: ?u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L83)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L83)
 
 #### `group_table.GroupTable.col_position`
 
@@ -12964,7 +14491,7 @@ _No API documentation comment._
 col_position: ?u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L84)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L84)
 
 #### `group_table.GroupTable.col_uri_type`
 
@@ -12974,7 +14501,7 @@ _No API documentation comment._
 col_uri_type: ?u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L85)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L85)
 
 #### `group_table.GroupTable.col_location`
 
@@ -12984,7 +14511,7 @@ _No API documentation comment._
 col_location: ?u16
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L86)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L86)
 
 #### `group_table.GroupTable.of`
 
@@ -12996,7 +14523,7 @@ present. `error.WrongHduType` if `hdu` is not a binary table, or if it carries n
 pub fn of(fits: *Fits, hdu: *Hdu) GroupError!GroupTable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L91)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L91)
 
 #### `group_table.GroupTable.create`
 
@@ -13007,7 +14534,7 @@ member columns and an optional `GRPNAME`. Returns the wrapped view (FR-GRP-2).
 pub fn create(fits: *Fits, name: ?[]const u8) GroupError!GroupTable
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L101)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L101)
 
 #### `group_table.GroupTable.deinit`
 
@@ -13017,7 +14544,7 @@ Release the owned column descriptors of the underlying table.
 pub fn deinit(self: *GroupTable, alloc: Allocator) void
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L122)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L122)
 
 #### `group_table.GroupTable.memberCount`
 
@@ -13027,7 +14554,7 @@ Number of member rows (`NAXIS2`).
 pub fn memberCount(self: *const GroupTable) u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L127)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L127)
 
 #### `group_table.GroupTable.position`
 
@@ -13037,7 +14564,7 @@ The 1-based HDU position of this grouping table within its file (forces a full s
 pub fn position(self: *GroupTable) GroupError!usize
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L132)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L132)
 
 #### `group_table.GroupTable.groupName`
 
@@ -13047,7 +14574,7 @@ The grouping table's `GRPNAME` (owned, caller frees), or `null` when absent.
 pub fn groupName(self: *const GroupTable, alloc: Allocator) GroupError!?[]u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L139)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L139)
 
 #### `group_table.GroupTable.memberName`
 
@@ -13058,7 +14585,7 @@ absent or the cell is blank.
 pub fn memberName(self: *GroupTable, alloc: Allocator, row: u64) GroupError!?[]u8
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L150)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L150)
 
 #### `group_table.GroupTable.memberPosition`
 
@@ -13068,7 +14595,7 @@ The `MEMBER_POSITION` of `row` (1-based), or `null` if the column is absent.
 pub fn memberPosition(self: *GroupTable, row: u64) GroupError!?i64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L161)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L161)
 
 #### `group_table.GroupTable.resolveMember`
 
@@ -13079,7 +14606,7 @@ or inter-file member (FR-GRP-1). Tries `MEMBER_POSITION` first, then `EXTNAME`/`
 pub fn resolveMember(self: *GroupTable, row: u64) GroupError!?*Hdu
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L168)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L168)
 
 #### `group_table.GroupTable.members`
 
@@ -13090,7 +14617,7 @@ resolvable in-file members in row order. Unresolved/inter-file rows are skipped.
 pub fn members(self: *GroupTable, alloc: Allocator) GroupError![]*Hdu
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L224)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L224)
 
 #### `group_table.GroupTable.addMember`
 
@@ -13102,7 +14629,7 @@ Returns the new 0-based row index. `error.NotWritable` on a read-only handle.
 pub fn addMember(self: *GroupTable, member: *Hdu) GroupError!u64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L237)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L237)
 
 #### `group_table.GroupTable.removeMember`
 
@@ -13114,7 +14641,7 @@ keywords from the member's header. Returns `true` if a member row was found and 
 pub fn removeMember(self: *GroupTable, member: *Hdu) GroupError!bool
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L269)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L269)
 
 ### `group_table.groupsOf`
 
@@ -13126,7 +14653,7 @@ present `GRPIDn`.
 pub fn groupsOf(alloc: Allocator, hdu: *const Hdu) GroupError![]GroupLink
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L375)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L375)
 
 ### `group_table.resolveGroupLink`
 
@@ -13137,5 +14664,5 @@ or `null` for an inter-file or out-of-range link (forces a full scan).
 pub fn resolveGroupLink(fits: *Fits, link: GroupLink) GroupError!?*Hdu
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/src/group_table.zig#L403)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/src/group_table.zig#L403)
 

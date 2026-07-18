@@ -1,4 +1,4 @@
-<!-- zigfitsio-api-reference: tag=v0.1.5 sha=da0244d6bc346a1b777ecb55fd6ecd61b94feae4; do not edit -->
+<!-- zigfitsio-api-reference: tag=v0.1.6 sha=b2b9158dc8de16be3d8ff0d10f016ae3b02fae74; do not edit -->
 
 ### API reference
 

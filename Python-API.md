@@ -1,11 +1,11 @@
-<!-- zigfitsio-api-reference: tag=v0.1.5 sha=da0244d6bc346a1b777ecb55fd6ecd61b94feae4; do not edit -->
+<!-- zigfitsio-api-reference: tag=v0.1.6 sha=b2b9158dc8de16be3d8ff0d10f016ae3b02fae74; do not edit -->
 
 # Python API
 
 > Generated from the public ``zigfitsio.__all__`` contract. Do not edit this page by hand.
 
-Release: **v0.1.5**  
-Source commit: [`da0244d6bc346a1b777ecb55fd6ecd61b94feae4`](https://github.com/anhydrous99/zigfitsio/tree/da0244d6bc346a1b777ecb55fd6ecd61b94feae4)
+Release: **v0.1.6**  
+Source commit: [`b2b9158dc8de16be3d8ff0d10f016ae3b02fae74`](https://github.com/anhydrous99/zigfitsio/tree/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74)
 
 The high-level API is NumPy-first. The direct ctypes ABI is documented in [Python low-level API](Python-API-Low-Level).
 
@@ -51,7 +51,7 @@ open(path, mode: str = 'readonly', opts: ll.ZfOpenOpts | None = None) -> HDUList
 Open a FITS file. ``mode``: ``"readonly"``, ``"update"`` (read-write), or ``"append"``.
 ``path`` may be a str or an ``os.PathLike`` (e.g. ``pathlib.Path``).
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1681)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1851)
 
 <a id="py-zigfitsio-from-bytes"></a>
 ### from_bytes
@@ -62,7 +62,7 @@ from_bytes(data: bytes, mode: str = 'readonly') -> HDUList
 
 Open a FITS file held in a Python ``bytes`` object.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1705)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1879)
 
 <a id="py-zigfitsio-getdata"></a>
 ### getdata
@@ -73,7 +73,7 @@ getdata(path: str, ext: int = 0, header: bool = False)
 
 Read extension data, optionally returning ``(data, header)``.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1720)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1894)
 
 <a id="py-zigfitsio-getheader"></a>
 ### getheader
@@ -84,7 +84,7 @@ getheader(path: str, ext: int = 0) -> Header
 
 Read and return the header for extension ``ext``.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1713)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1887)
 
 <a id="py-zigfitsio-getval"></a>
 ### getval
@@ -95,7 +95,7 @@ getval(path: str, keyword: str, ext: int = 0)
 
 Read one header keyword value from extension ``ext``.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1737)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1911)
 
 <a id="py-zigfitsio-writeto"></a>
 ### writeto
@@ -106,7 +106,7 @@ writeto(path: str, data, header: Header | None = None, overwrite: bool = False, 
 
 Write ``data`` and an optional header as a primary HDU.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1744)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1918)
 
 <a id="py-zigfitsio-verify"></a>
 ### verify
@@ -117,7 +117,7 @@ verify(source) -> list[Finding]
 
 Run the fitsverify-style structural pass; return a list of `Finding`.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1768)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1942)
 
 <a id="py-zigfitsio-hdulist"></a>
 ### HDUList
@@ -129,7 +129,7 @@ HDUList(hdus = None)
 
 A sequence of HDUs. Open one with `open`, or build one for writing from HDU objects.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1362)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1489)
 
 <a id="py-zigfitsio-hdulist-getitem"></a>
 #### HDUList.__getitem__
@@ -140,7 +140,7 @@ HDUList.__getitem__(key)
 
 Select an HDU by integer/slice or by case-insensitive extension name.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1413)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1542)
 
 <a id="py-zigfitsio-hdulist-info"></a>
 #### HDUList.info
@@ -151,7 +151,7 @@ HDUList.info()
 
 Return a compact, one-line-per-HDU summary.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1423)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1552)
 
 <a id="py-zigfitsio-hdulist-flush"></a>
 #### HDUList.flush
@@ -162,7 +162,7 @@ HDUList.flush()
 
 Persist pending changes to an attached writable FITS file.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1432)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1561)
 
 <a id="py-zigfitsio-hdulist-close"></a>
 #### HDUList.close
@@ -173,7 +173,7 @@ HDUList.close()
 
 Flush writable changes and release the underlying FITS handle.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1579)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1751)
 
 <a id="py-zigfitsio-hdulist-enter"></a>
 #### HDUList.__enter__
@@ -184,7 +184,7 @@ HDUList.__enter__()
 
 Return this open HDU list for use as a context manager.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1593)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1765)
 
 <a id="py-zigfitsio-hdulist-exit"></a>
 #### HDUList.__exit__
@@ -195,7 +195,7 @@ HDUList.__exit__(*exc)
 
 Close the file handle when leaving a context-manager block.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1598)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1770)
 
 <a id="py-zigfitsio-hdulist-writeto"></a>
 #### HDUList.writeto
@@ -206,7 +206,7 @@ HDUList.writeto(path, overwrite: bool = False, checksum: bool = False)
 
 Write the HDU sequence atomically to ``path``.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1611)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1783)
 
 <a id="py-zigfitsio-hdulist-to-bytes"></a>
 #### HDUList.to_bytes
@@ -217,7 +217,7 @@ HDUList.to_bytes() -> bytes
 
 Serialize the HDU list to an in-memory FITS byte string.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1645)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1817)
 
 <a id="py-zigfitsio-primaryhdu"></a>
 ### PrimaryHDU
@@ -229,7 +229,7 @@ PrimaryHDU(data = None, header: Header | None = None, name: str | None = None)
 
 The primary image HDU at the start of a FITS file.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L796)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L912)
 
 <a id="py-zigfitsio-imagehdu"></a>
 ### ImageHDU
@@ -241,7 +241,7 @@ ImageHDU(data = None, header: Header | None = None, name: str | None = None)
 
 An image HDU (or extension). ``.data`` is a lazily-read NumPy array.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L566)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L698)
 
 <a id="py-zigfitsio-imagehdu-is-image"></a>
 #### ImageHDU.is_image
@@ -252,7 +252,7 @@ ImageHDU.is_image = True
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L569)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L701)
 
 <a id="py-zigfitsio-imagehdu-data"></a>
 #### ImageHDU.data
@@ -263,7 +263,7 @@ ImageHDU.data  # readable and writable
 
 The lazily loaded image as a native-endian NumPy array, or ``None``.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L573)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L705)
 
 <a id="py-zigfitsio-imagehdu-shape"></a>
 #### ImageHDU.shape
@@ -274,7 +274,7 @@ ImageHDU.shape
 
 The image array shape, or ``None`` for an empty HDU.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L596)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L728)
 
 <a id="py-zigfitsio-imagehdu-pix2world"></a>
 #### ImageHDU.pix2world
@@ -283,9 +283,12 @@ The image array shape, or ``None`` for an empty HDU.
 ImageHDU.pix2world(x: float, y: float, alt: str = ' ')
 ```
 
-Convert one-based FITS pixel coordinates to celestial longitude and latitude.
+Convert one-based longitude- and latitude-axis pixels to celestial coordinates.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L652)
+``x`` is the longitude-axis pixel and ``y`` the latitude-axis pixel; those axes need
+not be FITS Axes 1 and 2.
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L784)
 
 <a id="py-zigfitsio-imagehdu-world2pix"></a>
 #### ImageHDU.world2pix
@@ -294,9 +297,12 @@ Convert one-based FITS pixel coordinates to celestial longitude and latitude.
 ImageHDU.world2pix(lon: float, lat: float, alt: str = ' ')
 ```
 
-Convert celestial longitude and latitude to one-based FITS pixel coordinates.
+Convert celestial coordinates to one-based longitude- and latitude-axis pixels.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L661)
+The returned pair is ordered longitude-axis pixel then latitude-axis pixel; those axes
+need not be FITS Axes 1 and 2.
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L797)
 
 <a id="py-zigfitsio-imagehdu-header"></a>
 #### ImageHDU.header
@@ -307,7 +313,7 @@ ImageHDU.header: Header
 
 Public property inherited from ``_HDU``.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L458)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L622)
 
 <a id="py-zigfitsio-imagehdu-name"></a>
 #### ImageHDU.name
@@ -318,7 +324,7 @@ ImageHDU.name: str
 
 Public property inherited from ``_HDU``.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L553)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L685)
 
 <a id="py-zigfitsio-compimagehdu"></a>
 ### CompImageHDU
@@ -330,7 +336,7 @@ CompImageHDU(data = None, header = None, name = None, compression = 'RICE_1', ti
 
 A tile-compressed image. Reading is transparent; writing uses the codec in ``_comp``.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L802)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L918)
 
 <a id="py-zigfitsio-bintablehdu"></a>
 ### BinTableHDU
@@ -342,7 +348,7 @@ BinTableHDU(data = None, header: Header | None = None, name: str | None = None)
 
 A FITS binary-table HDU with NumPy structured-array data.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1345)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1472)
 
 <a id="py-zigfitsio-bintablehdu-data"></a>
 #### BinTableHDU.data
@@ -353,7 +359,7 @@ BinTableHDU.data  # readable and writable
 
 The lazily loaded table as a NumPy structured array, or ``None``.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L889)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1005)
 
 <a id="py-zigfitsio-bintablehdu-columns"></a>
 #### BinTableHDU.columns
@@ -364,7 +370,7 @@ BinTableHDU.columns
 
 Return the table's column names or detached `Column` specifications.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L992)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1108)
 
 <a id="py-zigfitsio-bintablehdu-from-columns"></a>
 #### BinTableHDU.from_columns
@@ -375,7 +381,7 @@ BinTableHDU.from_columns(columns: Sequence[Column], nrows: int | None = None, na
 
 Build a detached table HDU from `Column` specifications.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1326)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1453)
 
 <a id="py-zigfitsio-bintablehdu-is-image"></a>
 #### BinTableHDU.is_image
@@ -386,7 +392,7 @@ BinTableHDU.is_image = False
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L424)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L588)
 
 <a id="py-zigfitsio-bintablehdu-header"></a>
 #### BinTableHDU.header
@@ -397,7 +403,7 @@ BinTableHDU.header: Header
 
 Public property inherited from ``_HDU``.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L458)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L622)
 
 <a id="py-zigfitsio-bintablehdu-name"></a>
 #### BinTableHDU.name
@@ -408,7 +414,7 @@ BinTableHDU.name: str
 
 Public property inherited from ``_HDU``.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L553)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L685)
 
 <a id="py-zigfitsio-asciitablehdu"></a>
 ### AsciiTableHDU
@@ -420,7 +426,7 @@ AsciiTableHDU(data = None, header: Header | None = None, name: str | None = None
 
 A FITS ASCII-table HDU with NumPy structured-array data.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1352)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1479)
 
 <a id="py-zigfitsio-asciitablehdu-data"></a>
 #### AsciiTableHDU.data
@@ -431,7 +437,7 @@ AsciiTableHDU.data  # readable and writable
 
 The lazily loaded table as a NumPy structured array, or ``None``.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L889)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1005)
 
 <a id="py-zigfitsio-asciitablehdu-columns"></a>
 #### AsciiTableHDU.columns
@@ -442,7 +448,7 @@ AsciiTableHDU.columns
 
 Return the table's column names or detached `Column` specifications.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L992)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1108)
 
 <a id="py-zigfitsio-asciitablehdu-from-columns"></a>
 #### AsciiTableHDU.from_columns
@@ -453,7 +459,7 @@ AsciiTableHDU.from_columns(columns: Sequence[Column], nrows: int | None = None, 
 
 Build a detached table HDU from `Column` specifications.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1326)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1453)
 
 <a id="py-zigfitsio-asciitablehdu-is-image"></a>
 #### AsciiTableHDU.is_image
@@ -464,7 +470,7 @@ AsciiTableHDU.is_image = False
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L424)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L588)
 
 <a id="py-zigfitsio-asciitablehdu-header"></a>
 #### AsciiTableHDU.header
@@ -475,7 +481,7 @@ AsciiTableHDU.header: Header
 
 Public property inherited from ``_HDU``.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L458)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L622)
 
 <a id="py-zigfitsio-asciitablehdu-name"></a>
 #### AsciiTableHDU.name
@@ -486,7 +492,7 @@ AsciiTableHDU.name: str
 
 Public property inherited from ``_HDU``.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L553)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L685)
 
 <a id="py-zigfitsio-column"></a>
 ### Column
@@ -498,7 +504,7 @@ Column(name: str, format: str, array = None, unit: str | None = None)
 
 A table column specification (name + FITS ``format`` + optional data/unit).
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L380)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L544)
 
 <a id="py-zigfitsio-column-name"></a>
 #### Column.name
@@ -509,7 +515,7 @@ Column.name
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L384)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L548)
 
 <a id="py-zigfitsio-column-format"></a>
 #### Column.format
@@ -520,7 +526,7 @@ Column.format
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L385)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L549)
 
 <a id="py-zigfitsio-column-unit"></a>
 #### Column.unit
@@ -531,7 +537,7 @@ Column.unit
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L386)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L550)
 
 <a id="py-zigfitsio-column-array"></a>
 #### Column.array
@@ -542,7 +548,7 @@ Column.array
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L387)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L551)
 
 <a id="py-zigfitsio-header"></a>
 ### Header
@@ -554,7 +560,7 @@ Header()
 
 An ordered, case-insensitive collection of FITS keyword records.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/header.py#L215)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/header.py#L35)
 
 <a id="py-zigfitsio-header-contains"></a>
 #### Header.__contains__
@@ -565,7 +571,7 @@ Header.__contains__(key: str) -> bool
 
 Return whether a valued or commentary keyword is present.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/header.py#L248)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/header.py#L73)
 
 <a id="py-zigfitsio-header-getitem"></a>
 #### Header.__getitem__
@@ -576,7 +582,7 @@ Header.__getitem__(key: str) -> Any
 
 Return a keyword value or a mutable commentary-card view.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/header.py#L256)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/header.py#L81)
 
 <a id="py-zigfitsio-header-get"></a>
 #### Header.get
@@ -587,7 +593,7 @@ Header.get(key: str, default: Any = None) -> Any
 
 Return a keyword value, or ``default`` when it is absent.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/header.py#L268)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/header.py#L93)
 
 <a id="py-zigfitsio-header-setitem"></a>
 #### Header.__setitem__
@@ -598,7 +604,7 @@ Header.__setitem__(key: str, value: Any) -> None
 
 Insert or replace a keyword, persisting it when attached to a writable file.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/header.py#L276)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/header.py#L101)
 
 <a id="py-zigfitsio-header-delitem"></a>
 #### Header.__delitem__
@@ -609,7 +615,25 @@ Header.__delitem__(key: str) -> None
 
 Delete a valued keyword or every card for a commentary keyword.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/header.py#L302)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/header.py#L131)
+
+<a id="py-zigfitsio-header-edit"></a>
+#### Header.edit
+
+```python
+Header.edit()
+```
+
+Stage header mutations and persist them with one Zig validation/commit batch.
+
+Outside this context, attached writable headers retain their eager persistence behavior.
+If the body or commit raises, the Python card list is restored. Validation and revision
+failures happen before disk mutation; device failures use best-effort disk rollback rather
+than crash-safe journaling. Nested contexts share the outer transaction rather than creating
+savepoints. Detached/read-only headers use the same local staging semantics and are marked
+dirty once.
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/header.py#L207)
 
 <a id="py-zigfitsio-header-add-comment"></a>
 #### Header.add_comment
@@ -620,7 +644,7 @@ Header.add_comment(value: Any) -> None
 
 Append a COMMENT card (astropy-compatible). Long text spans multiple cards.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/header.py#L363)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/header.py#L243)
 
 <a id="py-zigfitsio-header-add-history"></a>
 #### Header.add_history
@@ -631,7 +655,7 @@ Header.add_history(value: Any) -> None
 
 Append a HISTORY card (astropy-compatible). Long text spans multiple cards.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/header.py#L367)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/header.py#L247)
 
 <a id="py-zigfitsio-header-iter"></a>
 #### Header.__iter__
@@ -642,7 +666,7 @@ Header.__iter__() -> Iterator[str]
 
 Iterate valued keyword names in card order.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/header.py#L371)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/header.py#L251)
 
 <a id="py-zigfitsio-header-len"></a>
 #### Header.__len__
@@ -653,7 +677,7 @@ Header.__len__() -> int
 
 Return the number of valued (non-commentary) keyword cards.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/header.py#L378)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/header.py#L258)
 
 <a id="py-zigfitsio-header-keys"></a>
 #### Header.keys
@@ -664,7 +688,7 @@ Header.keys()
 
 Return valued keyword names in card order.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/header.py#L383)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/header.py#L263)
 
 <a id="py-zigfitsio-header-items"></a>
 #### Header.items
@@ -675,7 +699,7 @@ Header.items()
 
 Return ``(keyword, value)`` pairs in card order.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/header.py#L388)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/header.py#L268)
 
 <a id="py-zigfitsio-header-values"></a>
 #### Header.values
@@ -686,7 +710,7 @@ Header.values()
 
 Return valued keyword values in card order.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/header.py#L393)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/header.py#L273)
 
 <a id="py-zigfitsio-header-comment-of"></a>
 #### Header.comment_of
@@ -697,7 +721,7 @@ Header.comment_of(key: str) -> str
 
 Return the comment belonging to ``key``, or an empty string.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/header.py#L398)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/header.py#L278)
 
 <a id="py-zigfitsio-header-cards"></a>
 #### Header.cards
@@ -706,9 +730,9 @@ Return the comment belonging to ``key``, or an empty string.
 Header.cards() -> list[tuple[str, Any, str]]
 ```
 
-Return all physical records as ``(keyword, value, comment)`` tuples.
+Return materialized logical entries as ``(keyword, value, comment)`` tuples.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/header.py#L404)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/header.py#L284)
 
 <a id="py-zigfitsio-header-comments"></a>
 #### Header.comments
@@ -719,7 +743,7 @@ Header.comments: list[str]
 
 COMMENT card text (in order).
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/header.py#L410)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/header.py#L290)
 
 <a id="py-zigfitsio-header-history"></a>
 #### Header.history
@@ -730,7 +754,7 @@ Header.history: list[str]
 
 HISTORY card text (in order).
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/header.py#L415)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/header.py#L295)
 
 <a id="py-zigfitsio-header-repr"></a>
 #### Header.__repr__
@@ -741,7 +765,7 @@ Header.__repr__() -> str
 
 Render the header as human-readable FITS-style card rows.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/header.py#L419)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/header.py#L299)
 
 <a id="py-zigfitsio-finding"></a>
 ### Finding
@@ -753,7 +777,7 @@ Finding(severity, hdu, keyword, message)
 
 One structural validation finding.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1750)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1924)
 
 <a id="py-zigfitsio-finding-severity"></a>
 #### Finding.severity
@@ -764,7 +788,7 @@ Finding.severity
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1756)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1930)
 
 <a id="py-zigfitsio-finding-hdu"></a>
 #### Finding.hdu
@@ -775,7 +799,7 @@ Finding.hdu
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1757)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1931)
 
 <a id="py-zigfitsio-finding-keyword"></a>
 #### Finding.keyword
@@ -786,7 +810,7 @@ Finding.keyword
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1758)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1932)
 
 <a id="py-zigfitsio-finding-message"></a>
 #### Finding.message
@@ -797,7 +821,7 @@ Finding.message
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1759)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1933)
 
 <a id="py-zigfitsio-finding-repr"></a>
 #### Finding.__repr__
@@ -808,7 +832,7 @@ Finding.__repr__()
 
 Return a compact diagnostic representation of this validation finding.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/core.py#L1761)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/core.py#L1935)
 
 <a id="py-zigfitsio-fitserror"></a>
 ### FitsError
@@ -820,7 +844,7 @@ FitsError(status: int, message: str = '')
 
 Base class for all errors from the FITS library. Carries the CFITSIO ``status`` code.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/lowlevel.py#L141)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L267)
 
 <a id="py-zigfitsio-fitserror-status"></a>
 #### FitsError.status
@@ -831,7 +855,7 @@ FitsError.status
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/lowlevel.py#L145)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L271)
 
 <a id="py-zigfitsio-fitserror-message"></a>
 #### FitsError.message
@@ -842,7 +866,7 @@ FitsError.message
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/lowlevel.py#L146)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L272)
 
 <a id="py-zigfitsio-fitsioerror"></a>
 ### FitsIOError
@@ -854,7 +878,7 @@ FitsIOError(status: int, message: str = '')
 
 An error while opening, reading, writing, or flushing FITS storage.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/lowlevel.py#L150)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L276)
 
 <a id="py-zigfitsio-fitsioerror-status"></a>
 #### FitsIOError.status
@@ -865,7 +889,7 @@ FitsIOError.status
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/lowlevel.py#L145)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L271)
 
 <a id="py-zigfitsio-fitsioerror-message"></a>
 #### FitsIOError.message
@@ -876,7 +900,7 @@ FitsIOError.message
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/lowlevel.py#L146)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L272)
 
 <a id="py-zigfitsio-fitsheadererror"></a>
 ### FitsHeaderError
@@ -888,7 +912,7 @@ FitsHeaderError(status: int, message: str = '')
 
 A FITS header or keyword is invalid.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/lowlevel.py#L158)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L284)
 
 <a id="py-zigfitsio-fitsheadererror-status"></a>
 #### FitsHeaderError.status
@@ -899,7 +923,7 @@ FitsHeaderError.status
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/lowlevel.py#L145)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L271)
 
 <a id="py-zigfitsio-fitsheadererror-message"></a>
 #### FitsHeaderError.message
@@ -910,7 +934,7 @@ FitsHeaderError.message
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/lowlevel.py#L146)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L272)
 
 <a id="py-zigfitsio-fitstableerror"></a>
 ### FitsTableError
@@ -922,7 +946,7 @@ FitsTableError(status: int, message: str = '')
 
 A FITS table operation or column definition is invalid.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/lowlevel.py#L170)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L296)
 
 <a id="py-zigfitsio-fitstableerror-status"></a>
 #### FitsTableError.status
@@ -933,7 +957,7 @@ FitsTableError.status
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/lowlevel.py#L145)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L271)
 
 <a id="py-zigfitsio-fitstableerror-message"></a>
 #### FitsTableError.message
@@ -944,7 +968,7 @@ FitsTableError.message
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/lowlevel.py#L146)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L272)
 
 <a id="py-zigfitsio-fitstypeerror"></a>
 ### FitsTypeError
@@ -956,7 +980,7 @@ FitsTypeError(status: int, message: str = '')
 
 A requested FITS or host-language datatype is unsupported.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/lowlevel.py#L174)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L300)
 
 <a id="py-zigfitsio-fitstypeerror-status"></a>
 #### FitsTypeError.status
@@ -967,7 +991,7 @@ FitsTypeError.status
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/lowlevel.py#L145)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L271)
 
 <a id="py-zigfitsio-fitstypeerror-message"></a>
 #### FitsTypeError.message
@@ -978,7 +1002,7 @@ FitsTypeError.message
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/lowlevel.py#L146)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L272)
 
 <a id="py-zigfitsio-fitswcserror"></a>
 ### FitsWcsError
@@ -990,7 +1014,7 @@ FitsWcsError(status: int, message: str = '')
 
 A world-coordinate-system transform or definition is invalid.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/lowlevel.py#L186)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L312)
 
 <a id="py-zigfitsio-fitswcserror-status"></a>
 #### FitsWcsError.status
@@ -1001,7 +1025,7 @@ FitsWcsError.status
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/lowlevel.py#L145)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L271)
 
 <a id="py-zigfitsio-fitswcserror-message"></a>
 #### FitsWcsError.message
@@ -1012,7 +1036,7 @@ FitsWcsError.message
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/lowlevel.py#L146)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L272)
 
 <a id="py-zigfitsio-keywordnotfound"></a>
 ### KeywordNotFound
@@ -1024,7 +1048,7 @@ KeywordNotFound(status: int, message: str = '')
 
 A header keyword does not exist (status 202). Also a ``KeyError`` for dict-like use.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/lowlevel.py#L162)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L288)
 
 <a id="py-zigfitsio-keywordnotfound-status"></a>
 #### KeywordNotFound.status
@@ -1035,7 +1059,7 @@ KeywordNotFound.status
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/lowlevel.py#L145)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L271)
 
 <a id="py-zigfitsio-keywordnotfound-message"></a>
 #### KeywordNotFound.message
@@ -1046,7 +1070,7 @@ KeywordNotFound.message
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/lowlevel.py#L146)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L272)
 
 <a id="py-zigfitsio-lowlevel"></a>
 ### lowlevel
@@ -1057,7 +1081,7 @@ from zigfitsio import lowlevel
 
 The explicitly supported ctypes namespace. See the [low-level reference](Python-API-Low-Level).
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/lowlevel.py#L1)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L1)
 
 <a id="py-zigfitsio-version"></a>
 ### __version__
@@ -1068,8 +1092,8 @@ __version__: str
 
 The version string returned by the loaded native library.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/da0244d6bc346a1b777ecb55fd6ecd61b94feae4/bindings/python/src/zigfitsio/__init__.py#L50)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/__init__.py#L50)
 
 ---
 
-Generated for v0.1.5 from `da0244d6bc346a1b777ecb55fd6ecd61b94feae4`.
+Generated for v0.1.6 from `b2b9158dc8de16be3d8ff0d10f016ae3b02fae74`.
