@@ -1,11 +1,11 @@
-<!-- zigfitsio-api-reference: tag=v0.1.6 sha=b2b9158dc8de16be3d8ff0d10f016ae3b02fae74; do not edit -->
+<!-- zigfitsio-api-reference: tag=v0.2.0 sha=adb3d10bbf8f152634d91db99e66fa14b8cc149a; do not edit -->
 
 # Python low-level API
 
 > Generated from ``zigfitsio.lowlevel.__all__`` and ``lowlevel._PROTOS``. Do not edit this page by hand.
 
-Release: **v0.1.6**  
-Source commit: [`b2b9158dc8de16be3d8ff0d10f016ae3b02fae74`](https://github.com/anhydrous99/zigfitsio/tree/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74)
+Release: **v0.2.0**  
+Source commit: [`adb3d10bbf8f152634d91db99e66fa14b8cc149a`](https://github.com/anhydrous99/zigfitsio/tree/adb3d10bbf8f152634d91db99e66fa14b8cc149a)
 
 Low-level ctypes bindings for the ``zigfitsio_capi`` C ABI.
 
@@ -25,7 +25,7 @@ lib: ctypes.CDLL
 
 Loaded native-library handle containing the runtime-bound ``zf_*`` functions.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L50)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L50)
 
 <a id="py-zigfitsio-lowlevel-void"></a>
 ### VOID
@@ -36,7 +36,7 @@ VOID = ctypes.c_void_p
 
 Public ctypes alias used by low-level function signatures.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L53)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L53)
 
 <a id="py-zigfitsio-lowlevel-int"></a>
 ### INT
@@ -47,7 +47,7 @@ INT = ctypes.c_int
 
 Public ctypes alias used by low-level function signatures.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L54)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L54)
 
 <a id="py-zigfitsio-lowlevel-long"></a>
 ### LONG
@@ -58,7 +58,7 @@ LONG = ctypes.c_long
 
 Public ctypes alias used by low-level function signatures.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L55)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L55)
 
 <a id="py-zigfitsio-lowlevel-ll"></a>
 ### LL
@@ -69,7 +69,7 @@ LL = ctypes.c_longlong
 
 Public ctypes alias used by low-level function signatures.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L56)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L56)
 
 <a id="py-zigfitsio-lowlevel-sz"></a>
 ### SZ
@@ -80,7 +80,7 @@ SZ = ctypes.c_size_t
 
 Public ctypes alias used by low-level function signatures.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L57)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L57)
 
 <a id="py-zigfitsio-lowlevel-flt"></a>
 ### FLT
@@ -91,7 +91,7 @@ FLT = ctypes.c_float
 
 Public ctypes alias used by low-level function signatures.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L58)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L58)
 
 <a id="py-zigfitsio-lowlevel-dbl"></a>
 ### DBL
@@ -102,7 +102,7 @@ DBL = ctypes.c_double
 
 Public ctypes alias used by low-level function signatures.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L59)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L59)
 
 <a id="py-zigfitsio-lowlevel-u32"></a>
 ### U32
@@ -113,7 +113,7 @@ U32 = ctypes.c_uint32
 
 Public ctypes alias used by low-level function signatures.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L60)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L60)
 
 <a id="py-zigfitsio-lowlevel-u64"></a>
 ### U64
@@ -124,7 +124,7 @@ U64 = ctypes.c_uint64
 
 Public ctypes alias used by low-level function signatures.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L61)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L61)
 
 <a id="py-zigfitsio-lowlevel-i64"></a>
 ### I64
@@ -135,7 +135,7 @@ I64 = ctypes.c_int64
 
 Public ctypes alias used by low-level function signatures.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L62)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L62)
 
 <a id="py-zigfitsio-lowlevel-charp"></a>
 ### CHARP
@@ -146,7 +146,7 @@ CHARP = ctypes.c_char_p
 
 Public ctypes alias used by low-level function signatures.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L63)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L63)
 
 <a id="py-zigfitsio-lowlevel-psz"></a>
 ### PSZ
@@ -157,7 +157,7 @@ PSZ = ctypes.POINTER(ctypes.c_size_t)
 
 Public ctypes alias used by low-level function signatures.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L64)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L64)
 
 <a id="py-zigfitsio-lowlevel-pvoid"></a>
 ### PVOID
@@ -168,7 +168,7 @@ PVOID = ctypes.POINTER(ctypes.c_void_p)
 
 Public ctypes alias used by low-level function signatures.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L65)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L65)
 
 <a id="py-zigfitsio-lowlevel-pint"></a>
 ### PINT
@@ -179,7 +179,7 @@ PINT = ctypes.POINTER(ctypes.c_int)
 
 Public ctypes alias used by low-level function signatures.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L66)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L66)
 
 <a id="py-zigfitsio-lowlevel-plong"></a>
 ### PLONG
@@ -190,7 +190,7 @@ PLONG = ctypes.POINTER(ctypes.c_long)
 
 Public ctypes alias used by low-level function signatures.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L67)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L67)
 
 <a id="py-zigfitsio-lowlevel-pll"></a>
 ### PLL
@@ -201,7 +201,7 @@ PLL = ctypes.POINTER(ctypes.c_longlong)
 
 Public ctypes alias used by low-level function signatures.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L68)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L68)
 
 <a id="py-zigfitsio-lowlevel-pdbl"></a>
 ### PDBL
@@ -212,7 +212,7 @@ PDBL = ctypes.POINTER(ctypes.c_double)
 
 Public ctypes alias used by low-level function signatures.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L69)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L69)
 
 <a id="py-zigfitsio-lowlevel-pu64"></a>
 ### PU64
@@ -223,7 +223,7 @@ PU64 = ctypes.POINTER(ctypes.c_uint64)
 
 Public ctypes alias used by low-level function signatures.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L70)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L70)
 
 <a id="py-zigfitsio-lowlevel-pcharp"></a>
 ### PCHARP
@@ -234,7 +234,7 @@ PCHARP = ctypes.POINTER(ctypes.c_char_p)
 
 Public ctypes alias used by low-level function signatures.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L71)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L71)
 
 <a id="py-zigfitsio-lowlevel-zf-uint8"></a>
 ### ZF_UINT8
@@ -245,7 +245,7 @@ ZF_UINT8 = 1
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L74)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L74)
 
 <a id="py-zigfitsio-lowlevel-zf-int8"></a>
 ### ZF_INT8
@@ -256,7 +256,7 @@ ZF_INT8 = 2
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L75)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L75)
 
 <a id="py-zigfitsio-lowlevel-zf-int16"></a>
 ### ZF_INT16
@@ -267,7 +267,7 @@ ZF_INT16 = 3
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L76)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L76)
 
 <a id="py-zigfitsio-lowlevel-zf-uint16"></a>
 ### ZF_UINT16
@@ -278,7 +278,7 @@ ZF_UINT16 = 4
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L77)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L77)
 
 <a id="py-zigfitsio-lowlevel-zf-int32"></a>
 ### ZF_INT32
@@ -289,7 +289,7 @@ ZF_INT32 = 5
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L78)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L78)
 
 <a id="py-zigfitsio-lowlevel-zf-uint32"></a>
 ### ZF_UINT32
@@ -300,7 +300,7 @@ ZF_UINT32 = 6
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L79)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L79)
 
 <a id="py-zigfitsio-lowlevel-zf-int64"></a>
 ### ZF_INT64
@@ -311,7 +311,7 @@ ZF_INT64 = 7
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L80)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L80)
 
 <a id="py-zigfitsio-lowlevel-zf-uint64"></a>
 ### ZF_UINT64
@@ -322,7 +322,7 @@ ZF_UINT64 = 8
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L81)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L81)
 
 <a id="py-zigfitsio-lowlevel-zf-float32"></a>
 ### ZF_FLOAT32
@@ -333,7 +333,7 @@ ZF_FLOAT32 = 9
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L82)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L82)
 
 <a id="py-zigfitsio-lowlevel-zf-float64"></a>
 ### ZF_FLOAT64
@@ -344,7 +344,7 @@ ZF_FLOAT64 = 10
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L83)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L83)
 
 <a id="py-zigfitsio-lowlevel-zf-bool"></a>
 ### ZF_BOOL
@@ -355,7 +355,7 @@ ZF_BOOL = 11
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L84)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L84)
 
 <a id="py-zigfitsio-lowlevel-zf-bit"></a>
 ### ZF_BIT
@@ -366,7 +366,7 @@ ZF_BIT = 12
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L85)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L85)
 
 <a id="py-zigfitsio-lowlevel-zf-string"></a>
 ### ZF_STRING
@@ -377,7 +377,7 @@ ZF_STRING = 13
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L86)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L86)
 
 <a id="py-zigfitsio-lowlevel-zf-complex64"></a>
 ### ZF_COMPLEX64
@@ -388,7 +388,7 @@ ZF_COMPLEX64 = 14
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L87)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L87)
 
 <a id="py-zigfitsio-lowlevel-zf-complex128"></a>
 ### ZF_COMPLEX128
@@ -399,7 +399,7 @@ ZF_COMPLEX128 = 15
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L88)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L88)
 
 <a id="py-zigfitsio-lowlevel-zf-str-trim"></a>
 ### ZF_STR_TRIM
@@ -410,7 +410,7 @@ ZF_STR_TRIM = 1 << 0
 
 Public low-level API symbol.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L91)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L91)
 
 <a id="py-zigfitsio-lowlevel-readonly"></a>
 ### READONLY
@@ -421,7 +421,7 @@ READONLY = 0
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L94)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L94)
 
 <a id="py-zigfitsio-lowlevel-readwrite"></a>
 ### READWRITE
@@ -432,7 +432,7 @@ READWRITE = 1
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L95)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L95)
 
 <a id="py-zigfitsio-lowlevel-create"></a>
 ### CREATE
@@ -443,7 +443,7 @@ CREATE = 2
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L96)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L96)
 
 <a id="py-zigfitsio-lowlevel-hdu-primary"></a>
 ### HDU_PRIMARY
@@ -454,7 +454,7 @@ HDU_PRIMARY = 0
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L99)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L99)
 
 <a id="py-zigfitsio-lowlevel-hdu-image"></a>
 ### HDU_IMAGE
@@ -465,7 +465,7 @@ HDU_IMAGE = 1
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L100)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L100)
 
 <a id="py-zigfitsio-lowlevel-hdu-ascii-table"></a>
 ### HDU_ASCII_TABLE
@@ -476,7 +476,7 @@ HDU_ASCII_TABLE = 2
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L101)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L101)
 
 <a id="py-zigfitsio-lowlevel-hdu-binary-table"></a>
 ### HDU_BINARY_TABLE
@@ -487,7 +487,7 @@ HDU_BINARY_TABLE = 3
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L102)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L102)
 
 <a id="py-zigfitsio-lowlevel-hdu-random-groups"></a>
 ### HDU_RANDOM_GROUPS
@@ -498,7 +498,7 @@ HDU_RANDOM_GROUPS = 4
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L103)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L103)
 
 <a id="py-zigfitsio-lowlevel-binary-tbl"></a>
 ### BINARY_TBL
@@ -509,7 +509,7 @@ BINARY_TBL = 0
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L106)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L106)
 
 <a id="py-zigfitsio-lowlevel-ascii-tbl"></a>
 ### ASCII_TBL
@@ -520,7 +520,7 @@ ASCII_TBL = 1
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L107)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L107)
 
 <a id="py-zigfitsio-lowlevel-zf-header-snapshot-include-raw"></a>
 ### ZF_HEADER_SNAPSHOT_INCLUDE_RAW
@@ -531,7 +531,7 @@ ZF_HEADER_SNAPSHOT_INCLUDE_RAW = 1
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L110)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L110)
 
 <a id="py-zigfitsio-lowlevel-zf-header-entry-value"></a>
 ### ZF_HEADER_ENTRY_VALUE
@@ -542,7 +542,7 @@ ZF_HEADER_ENTRY_VALUE = 1
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L112)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L112)
 
 <a id="py-zigfitsio-lowlevel-zf-header-entry-commentary"></a>
 ### ZF_HEADER_ENTRY_COMMENTARY
@@ -553,7 +553,7 @@ ZF_HEADER_ENTRY_COMMENTARY = 2
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L113)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L113)
 
 <a id="py-zigfitsio-lowlevel-zf-header-entry-blank"></a>
 ### ZF_HEADER_ENTRY_BLANK
@@ -564,7 +564,7 @@ ZF_HEADER_ENTRY_BLANK = 3
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L114)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L114)
 
 <a id="py-zigfitsio-lowlevel-zf-header-entry-other"></a>
 ### ZF_HEADER_ENTRY_OTHER
@@ -575,7 +575,7 @@ ZF_HEADER_ENTRY_OTHER = 4
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L115)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L115)
 
 <a id="py-zigfitsio-lowlevel-zf-header-value-none"></a>
 ### ZF_HEADER_VALUE_NONE
@@ -586,7 +586,7 @@ ZF_HEADER_VALUE_NONE = 0
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L117)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L117)
 
 <a id="py-zigfitsio-lowlevel-zf-header-value-undefined"></a>
 ### ZF_HEADER_VALUE_UNDEFINED
@@ -597,7 +597,7 @@ ZF_HEADER_VALUE_UNDEFINED = 1
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L118)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L118)
 
 <a id="py-zigfitsio-lowlevel-zf-header-value-logical"></a>
 ### ZF_HEADER_VALUE_LOGICAL
@@ -608,7 +608,7 @@ ZF_HEADER_VALUE_LOGICAL = 2
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L119)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L119)
 
 <a id="py-zigfitsio-lowlevel-zf-header-value-int64"></a>
 ### ZF_HEADER_VALUE_INT64
@@ -619,7 +619,7 @@ ZF_HEADER_VALUE_INT64 = 3
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L120)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L120)
 
 <a id="py-zigfitsio-lowlevel-zf-header-value-integer-text"></a>
 ### ZF_HEADER_VALUE_INTEGER_TEXT
@@ -630,7 +630,7 @@ ZF_HEADER_VALUE_INTEGER_TEXT = 4
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L121)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L121)
 
 <a id="py-zigfitsio-lowlevel-zf-header-value-float64"></a>
 ### ZF_HEADER_VALUE_FLOAT64
@@ -641,7 +641,7 @@ ZF_HEADER_VALUE_FLOAT64 = 5
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L122)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L122)
 
 <a id="py-zigfitsio-lowlevel-zf-header-value-string"></a>
 ### ZF_HEADER_VALUE_STRING
@@ -652,7 +652,7 @@ ZF_HEADER_VALUE_STRING = 6
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L123)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L123)
 
 <a id="py-zigfitsio-lowlevel-zf-header-value-raw-token"></a>
 ### ZF_HEADER_VALUE_RAW_TOKEN
@@ -663,7 +663,7 @@ ZF_HEADER_VALUE_RAW_TOKEN = 7
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L124)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L124)
 
 <a id="py-zigfitsio-lowlevel-zf-header-entry-hierarch"></a>
 ### ZF_HEADER_ENTRY_HIERARCH
@@ -674,7 +674,7 @@ ZF_HEADER_ENTRY_HIERARCH = 1
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L126)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L126)
 
 <a id="py-zigfitsio-lowlevel-zf-header-entry-continued"></a>
 ### ZF_HEADER_ENTRY_CONTINUED
@@ -685,7 +685,7 @@ ZF_HEADER_ENTRY_CONTINUED = 2
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L127)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L127)
 
 <a id="py-zigfitsio-lowlevel-zf-header-entry-malformed"></a>
 ### ZF_HEADER_ENTRY_MALFORMED
@@ -696,7 +696,7 @@ ZF_HEADER_ENTRY_MALFORMED = 4
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L128)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L128)
 
 <a id="py-zigfitsio-lowlevel-zf-header-op-upsert"></a>
 ### ZF_HEADER_OP_UPSERT
@@ -707,7 +707,7 @@ ZF_HEADER_OP_UPSERT = 1
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L130)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L130)
 
 <a id="py-zigfitsio-lowlevel-zf-header-op-delete-first"></a>
 ### ZF_HEADER_OP_DELETE_FIRST
@@ -718,7 +718,7 @@ ZF_HEADER_OP_DELETE_FIRST = 2
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L131)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L131)
 
 <a id="py-zigfitsio-lowlevel-zf-header-op-delete-all"></a>
 ### ZF_HEADER_OP_DELETE_ALL
@@ -729,7 +729,7 @@ ZF_HEADER_OP_DELETE_ALL = 3
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L132)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L132)
 
 <a id="py-zigfitsio-lowlevel-zf-header-op-rename"></a>
 ### ZF_HEADER_OP_RENAME
@@ -740,7 +740,7 @@ ZF_HEADER_OP_RENAME = 4
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L133)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L133)
 
 <a id="py-zigfitsio-lowlevel-zf-header-op-append-commentary"></a>
 ### ZF_HEADER_OP_APPEND_COMMENTARY
@@ -751,7 +751,7 @@ ZF_HEADER_OP_APPEND_COMMENTARY = 5
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L134)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L134)
 
 <a id="py-zigfitsio-lowlevel-zf-header-op-append-raw-run"></a>
 ### ZF_HEADER_OP_APPEND_RAW_RUN
@@ -762,7 +762,7 @@ ZF_HEADER_OP_APPEND_RAW_RUN = 6
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L135)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L135)
 
 <a id="py-zigfitsio-lowlevel-zf-header-op-insert-raw-run"></a>
 ### ZF_HEADER_OP_INSERT_RAW_RUN
@@ -773,7 +773,7 @@ ZF_HEADER_OP_INSERT_RAW_RUN = 7
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L136)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L136)
 
 <a id="py-zigfitsio-lowlevel-zf-header-op-reserve-blanks"></a>
 ### ZF_HEADER_OP_RESERVE_BLANKS
@@ -784,7 +784,7 @@ ZF_HEADER_OP_RESERVE_BLANKS = 8
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L137)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L137)
 
 <a id="py-zigfitsio-lowlevel-zf-header-op-comment-present"></a>
 ### ZF_HEADER_OP_COMMENT_PRESENT
@@ -795,7 +795,7 @@ ZF_HEADER_OP_COMMENT_PRESENT = 1
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L139)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L139)
 
 <a id="py-zigfitsio-lowlevel-zf-header-op-strict"></a>
 ### ZF_HEADER_OP_STRICT
@@ -806,7 +806,7 @@ ZF_HEADER_OP_STRICT = 2
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L140)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L140)
 
 <a id="py-zigfitsio-lowlevel-zf-header-op-force-hierarch"></a>
 ### ZF_HEADER_OP_FORCE_HIERARCH
@@ -817,7 +817,7 @@ ZF_HEADER_OP_FORCE_HIERARCH = 4
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L141)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L141)
 
 <a id="py-zigfitsio-lowlevel-zf-header-apply-check-revision"></a>
 ### ZF_HEADER_APPLY_CHECK_REVISION
@@ -828,7 +828,7 @@ ZF_HEADER_APPLY_CHECK_REVISION = 1
 
 Public C ABI constant.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L142)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L142)
 
 <a id="py-zigfitsio-lowlevel-zfopenopts"></a>
 ### ZfOpenOpts
@@ -840,7 +840,7 @@ ZfOpenOpts()
 
 Resource limits and close-time behavior accepted by the C ABI open functions.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L146)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L146)
 
 #### Fields
 
@@ -924,7 +924,7 @@ ZfScaling()
 
 Image scaling values passed to low-level image reads and writes.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L163)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L163)
 
 #### Fields
 
@@ -973,7 +973,7 @@ ZfColInfo()
 
 Metadata returned for a binary or ASCII table column.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L175)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L175)
 
 #### Fields
 
@@ -1050,7 +1050,7 @@ ZfHeaderSnapshotInfoV1()
 
 Exact capacities and generation for a logical-header snapshot.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L191)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L191)
 
 #### Fields
 
@@ -1106,7 +1106,7 @@ ZfHeaderEntryV1()
 
 One logical snapshot entry; byte ranges are offsets into the snapshot arena.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L204)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L204)
 
 #### Fields
 
@@ -1218,7 +1218,7 @@ ZfHeaderOpV1()
 
 One staged edit whose byte ranges reference a caller-owned input arena.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L225)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L225)
 
 #### Fields
 
@@ -1323,7 +1323,7 @@ ZfHeaderApplyOptsV1()
 
 Optimistic-revision options for one logical-header edit batch.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L245)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L245)
 
 #### Fields
 
@@ -1358,7 +1358,7 @@ ZfHeaderApplyResultV1()
 
 Revision, failure index, and physical-card counts returned by a header edit batch.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L255)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L255)
 
 #### Fields
 
@@ -1400,7 +1400,7 @@ FitsError(status: int, message: str = '')
 
 Base class for all errors from the FITS library. Carries the CFITSIO ``status`` code.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L267)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L267)
 
 <a id="py-zigfitsio-lowlevel-fitserror-status"></a>
 #### FitsError.status
@@ -1411,7 +1411,7 @@ FitsError.status
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L271)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L271)
 
 <a id="py-zigfitsio-lowlevel-fitserror-message"></a>
 #### FitsError.message
@@ -1422,7 +1422,7 @@ FitsError.message
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L272)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L272)
 
 <a id="py-zigfitsio-lowlevel-fitsioerror"></a>
 ### FitsIOError
@@ -1434,7 +1434,7 @@ FitsIOError(status: int, message: str = '')
 
 An error while opening, reading, writing, or flushing FITS storage.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L276)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L276)
 
 <a id="py-zigfitsio-lowlevel-fitsioerror-status"></a>
 #### FitsIOError.status
@@ -1445,7 +1445,7 @@ FitsIOError.status
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L271)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L271)
 
 <a id="py-zigfitsio-lowlevel-fitsioerror-message"></a>
 #### FitsIOError.message
@@ -1456,7 +1456,7 @@ FitsIOError.message
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L272)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L272)
 
 <a id="py-zigfitsio-lowlevel-fitsmemoryerror"></a>
 ### FitsMemoryError
@@ -1468,7 +1468,7 @@ FitsMemoryError(status: int, message: str = '')
 
 The FITS library could not allocate the requested memory.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L280)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L280)
 
 <a id="py-zigfitsio-lowlevel-fitsmemoryerror-status"></a>
 #### FitsMemoryError.status
@@ -1479,7 +1479,7 @@ FitsMemoryError.status
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L271)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L271)
 
 <a id="py-zigfitsio-lowlevel-fitsmemoryerror-message"></a>
 #### FitsMemoryError.message
@@ -1490,7 +1490,7 @@ FitsMemoryError.message
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L272)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L272)
 
 <a id="py-zigfitsio-lowlevel-fitsheadererror"></a>
 ### FitsHeaderError
@@ -1502,7 +1502,7 @@ FitsHeaderError(status: int, message: str = '')
 
 A FITS header or keyword is invalid.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L284)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L284)
 
 <a id="py-zigfitsio-lowlevel-fitsheadererror-status"></a>
 #### FitsHeaderError.status
@@ -1513,7 +1513,7 @@ FitsHeaderError.status
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L271)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L271)
 
 <a id="py-zigfitsio-lowlevel-fitsheadererror-message"></a>
 #### FitsHeaderError.message
@@ -1524,7 +1524,7 @@ FitsHeaderError.message
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L272)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L272)
 
 <a id="py-zigfitsio-lowlevel-keywordnotfound"></a>
 ### KeywordNotFound
@@ -1536,7 +1536,7 @@ KeywordNotFound(status: int, message: str = '')
 
 A header keyword does not exist (status 202). Also a ``KeyError`` for dict-like use.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L288)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L288)
 
 <a id="py-zigfitsio-lowlevel-keywordnotfound-status"></a>
 #### KeywordNotFound.status
@@ -1547,7 +1547,7 @@ KeywordNotFound.status
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L271)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L271)
 
 <a id="py-zigfitsio-lowlevel-keywordnotfound-message"></a>
 #### KeywordNotFound.message
@@ -1558,7 +1558,7 @@ KeywordNotFound.message
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L272)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L272)
 
 <a id="py-zigfitsio-lowlevel-fitsstructerror"></a>
 ### FitsStructError
@@ -1570,7 +1570,7 @@ FitsStructError(status: int, message: str = '')
 
 The FITS file has an invalid HDU or data-unit structure.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L292)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L292)
 
 <a id="py-zigfitsio-lowlevel-fitsstructerror-status"></a>
 #### FitsStructError.status
@@ -1581,7 +1581,7 @@ FitsStructError.status
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L271)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L271)
 
 <a id="py-zigfitsio-lowlevel-fitsstructerror-message"></a>
 #### FitsStructError.message
@@ -1592,7 +1592,7 @@ FitsStructError.message
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L272)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L272)
 
 <a id="py-zigfitsio-lowlevel-fitstableerror"></a>
 ### FitsTableError
@@ -1604,7 +1604,7 @@ FitsTableError(status: int, message: str = '')
 
 A FITS table operation or column definition is invalid.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L296)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L296)
 
 <a id="py-zigfitsio-lowlevel-fitstableerror-status"></a>
 #### FitsTableError.status
@@ -1615,7 +1615,7 @@ FitsTableError.status
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L271)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L271)
 
 <a id="py-zigfitsio-lowlevel-fitstableerror-message"></a>
 #### FitsTableError.message
@@ -1626,7 +1626,7 @@ FitsTableError.message
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L272)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L272)
 
 <a id="py-zigfitsio-lowlevel-fitstypeerror"></a>
 ### FitsTypeError
@@ -1638,7 +1638,7 @@ FitsTypeError(status: int, message: str = '')
 
 A requested FITS or host-language datatype is unsupported.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L300)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L300)
 
 <a id="py-zigfitsio-lowlevel-fitstypeerror-status"></a>
 #### FitsTypeError.status
@@ -1649,7 +1649,7 @@ FitsTypeError.status
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L271)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L271)
 
 <a id="py-zigfitsio-lowlevel-fitstypeerror-message"></a>
 #### FitsTypeError.message
@@ -1660,7 +1660,7 @@ FitsTypeError.message
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L272)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L272)
 
 <a id="py-zigfitsio-lowlevel-fitsoverflowerror"></a>
 ### FitsOverflowError
@@ -1672,7 +1672,7 @@ FitsOverflowError(status: int, message: str = '')
 
 A value or allocation size exceeds the supported range.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L304)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L304)
 
 <a id="py-zigfitsio-lowlevel-fitsoverflowerror-status"></a>
 #### FitsOverflowError.status
@@ -1683,7 +1683,7 @@ FitsOverflowError.status
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L271)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L271)
 
 <a id="py-zigfitsio-lowlevel-fitsoverflowerror-message"></a>
 #### FitsOverflowError.message
@@ -1694,7 +1694,7 @@ FitsOverflowError.message
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L272)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L272)
 
 <a id="py-zigfitsio-lowlevel-fitscompresserror"></a>
 ### FitsCompressError
@@ -1706,7 +1706,7 @@ FitsCompressError(status: int, message: str = '')
 
 A tile-compression or decompression operation failed.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L308)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L308)
 
 <a id="py-zigfitsio-lowlevel-fitscompresserror-status"></a>
 #### FitsCompressError.status
@@ -1717,7 +1717,7 @@ FitsCompressError.status
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L271)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L271)
 
 <a id="py-zigfitsio-lowlevel-fitscompresserror-message"></a>
 #### FitsCompressError.message
@@ -1728,7 +1728,7 @@ FitsCompressError.message
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L272)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L272)
 
 <a id="py-zigfitsio-lowlevel-fitswcserror"></a>
 ### FitsWcsError
@@ -1740,7 +1740,7 @@ FitsWcsError(status: int, message: str = '')
 
 A world-coordinate-system transform or definition is invalid.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L312)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L312)
 
 <a id="py-zigfitsio-lowlevel-fitswcserror-status"></a>
 #### FitsWcsError.status
@@ -1751,7 +1751,7 @@ FitsWcsError.status
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L271)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L271)
 
 <a id="py-zigfitsio-lowlevel-fitswcserror-message"></a>
 #### FitsWcsError.message
@@ -1762,7 +1762,7 @@ FitsWcsError.message
 
 Public attribute.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L272)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L272)
 
 <a id="py-zigfitsio-lowlevel-last-error-message"></a>
 ### last_error_message
@@ -1773,7 +1773,7 @@ last_error_message() -> str
 
 Read the thread-local last-error message set by the most recent failing call.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L353)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L353)
 
 <a id="py-zigfitsio-lowlevel-check"></a>
 ### check
@@ -1784,7 +1784,7 @@ check(status: int) -> int
 
 Raise the mapped `FitsError` subclass if ``status`` is nonzero; else return it.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L361)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L361)
 
 <a id="py-zigfitsio-lowlevel-version"></a>
 ### version
@@ -1795,7 +1795,7 @@ version() -> str
 
 The library version string.
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L504)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L520)
 
 ## Runtime-bound C ABI functions
 
@@ -1810,7 +1810,7 @@ These functions are attributes of ``zigfitsio.lowlevel.lib``. Their positional `
 lib.zf_version() -> CHARP
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L374)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L374)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-last-status"></a>
 #### lib.zf_last_status
@@ -1819,7 +1819,7 @@ lib.zf_version() -> CHARP
 lib.zf_last_status() -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L375)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L375)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-errmsg"></a>
 #### lib.zf_errmsg
@@ -1828,7 +1828,7 @@ lib.zf_last_status() -> INT
 lib.zf_errmsg(arg0: CHARP, arg1: SZ, arg2: PSZ) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L376)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L376)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-last-keyword"></a>
 #### lib.zf_last_keyword
@@ -1837,7 +1837,7 @@ lib.zf_errmsg(arg0: CHARP, arg1: SZ, arg2: PSZ) -> INT
 lib.zf_last_keyword(arg0: CHARP, arg1: SZ, arg2: PSZ) -> None
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L377)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L377)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-last-byte-offset"></a>
 #### lib.zf_last_byte_offset
@@ -1846,7 +1846,7 @@ lib.zf_last_keyword(arg0: CHARP, arg1: SZ, arg2: PSZ) -> None
 lib.zf_last_byte_offset() -> I64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L378)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L378)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-last-hdu-index"></a>
 #### lib.zf_last_hdu_index
@@ -1855,7 +1855,7 @@ lib.zf_last_byte_offset() -> I64
 lib.zf_last_hdu_index() -> I64
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L379)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L379)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-free"></a>
 #### lib.zf_free
@@ -1864,7 +1864,7 @@ lib.zf_last_hdu_index() -> I64
 lib.zf_free(arg0: VOID, arg1: SZ) -> None
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L380)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L380)
 
 ### Fingerprints
 
@@ -1875,7 +1875,7 @@ lib.zf_free(arg0: VOID, arg1: SZ) -> None
 lib.zf_fingerprint128_v1(arg0: VOID, arg1: SZ, arg2: VOID) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L382)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L382)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-fingerprint128-begin-v1"></a>
 #### lib.zf_fingerprint128_begin_v1
@@ -1884,7 +1884,7 @@ lib.zf_fingerprint128_v1(arg0: VOID, arg1: SZ, arg2: VOID) -> INT
 lib.zf_fingerprint128_begin_v1(arg0: PVOID) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L383)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L383)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-fingerprint128-update-v1"></a>
 #### lib.zf_fingerprint128_update_v1
@@ -1893,7 +1893,7 @@ lib.zf_fingerprint128_begin_v1(arg0: PVOID) -> INT
 lib.zf_fingerprint128_update_v1(arg0: VOID, arg1: VOID, arg2: SZ) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L384)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L384)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-fingerprint128-final-v1"></a>
 #### lib.zf_fingerprint128_final_v1
@@ -1902,7 +1902,7 @@ lib.zf_fingerprint128_update_v1(arg0: VOID, arg1: VOID, arg2: SZ) -> INT
 lib.zf_fingerprint128_final_v1(arg0: VOID, arg1: VOID) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L385)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L385)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-fingerprint128-free-v1"></a>
 #### lib.zf_fingerprint128_free_v1
@@ -1911,7 +1911,7 @@ lib.zf_fingerprint128_final_v1(arg0: VOID, arg1: VOID) -> INT
 lib.zf_fingerprint128_free_v1(arg0: VOID) -> None
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L386)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L386)
 
 ### Lifecycle
 
@@ -1922,7 +1922,7 @@ lib.zf_fingerprint128_free_v1(arg0: VOID) -> None
 lib.zf_open_file(arg0: CHARP, arg1: SZ, arg2: INT, arg3: VOID, arg4: PVOID) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L388)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L388)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-create-file"></a>
 #### lib.zf_create_file
@@ -1931,7 +1931,16 @@ lib.zf_open_file(arg0: CHARP, arg1: SZ, arg2: INT, arg3: VOID, arg4: PVOID) -> I
 lib.zf_create_file(arg0: CHARP, arg1: SZ, arg2: VOID, arg3: PVOID) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L389)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L389)
+
+<a id="py-zigfitsio-lowlevel-lib-zf-create-file-handle-v1"></a>
+#### lib.zf_create_file_handle_v1
+
+```python
+lib.zf_create_file_handle_v1(arg0: SZ, arg1: VOID, arg2: PVOID) -> INT
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L390)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-open-memory"></a>
 #### lib.zf_open_memory
@@ -1940,7 +1949,43 @@ lib.zf_create_file(arg0: CHARP, arg1: SZ, arg2: VOID, arg3: PVOID) -> INT
 lib.zf_open_memory(arg0: CHARP, arg1: SZ, arg2: INT, arg3: VOID, arg4: PVOID) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L390)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L391)
+
+<a id="py-zigfitsio-lowlevel-lib-zf-wopen-memory-begin-v1"></a>
+#### lib.zf_wopen_memory_begin_v1
+
+```python
+lib.zf_wopen_memory_begin_v1(arg0: SZ, arg1: PVOID, arg2: PVOID) -> INT
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L392)
+
+<a id="py-zigfitsio-lowlevel-lib-zf-wopen-memory-begin-v2"></a>
+#### lib.zf_wopen_memory_begin_v2
+
+```python
+lib.zf_wopen_memory_begin_v2(arg0: SZ, arg1: VOID, arg2: PVOID, arg3: PVOID) -> INT
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L393)
+
+<a id="py-zigfitsio-lowlevel-lib-zf-wopen-memory-commit-v1"></a>
+#### lib.zf_wopen_memory_commit_v1
+
+```python
+lib.zf_wopen_memory_commit_v1(arg0: VOID, arg1: INT, arg2: VOID, arg3: PVOID) -> INT
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L394)
+
+<a id="py-zigfitsio-lowlevel-lib-zf-wopen-memory-abort-v1"></a>
+#### lib.zf_wopen_memory_abort_v1
+
+```python
+lib.zf_wopen_memory_abort_v1(arg0: VOID) -> None
+```
+
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L395)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-create-memory"></a>
 #### lib.zf_create_memory
@@ -1949,7 +1994,7 @@ lib.zf_open_memory(arg0: CHARP, arg1: SZ, arg2: INT, arg3: VOID, arg4: PVOID) ->
 lib.zf_create_memory(arg0: VOID, arg1: PVOID) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L391)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L396)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-open-gzip"></a>
 #### lib.zf_open_gzip
@@ -1958,7 +2003,7 @@ lib.zf_create_memory(arg0: VOID, arg1: PVOID) -> INT
 lib.zf_open_gzip(arg0: CHARP, arg1: SZ, arg2: VOID, arg3: PVOID) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L392)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L397)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-flush"></a>
 #### lib.zf_flush
@@ -1967,7 +2012,7 @@ lib.zf_open_gzip(arg0: CHARP, arg1: SZ, arg2: VOID, arg3: PVOID) -> INT
 lib.zf_flush(arg0: VOID) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L393)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L398)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-save-gzip"></a>
 #### lib.zf_save_gzip
@@ -1976,7 +2021,7 @@ lib.zf_flush(arg0: VOID) -> INT
 lib.zf_save_gzip(arg0: VOID, arg1: CHARP, arg2: SZ) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L394)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L399)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-data-size"></a>
 #### lib.zf_data_size
@@ -1985,7 +2030,7 @@ lib.zf_save_gzip(arg0: VOID, arg1: CHARP, arg2: SZ) -> INT
 lib.zf_data_size(arg0: VOID, arg1: PU64) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L395)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L400)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-read-bytes"></a>
 #### lib.zf_read_bytes
@@ -1994,7 +2039,7 @@ lib.zf_data_size(arg0: VOID, arg1: PU64) -> INT
 lib.zf_read_bytes(arg0: VOID, arg1: U64, arg2: CHARP, arg3: SZ, arg4: PSZ) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L396)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L401)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-close"></a>
 #### lib.zf_close
@@ -2003,7 +2048,7 @@ lib.zf_read_bytes(arg0: VOID, arg1: U64, arg2: CHARP, arg3: SZ, arg4: PSZ) -> IN
 lib.zf_close(arg0: VOID) -> None
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L397)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L402)
 
 ### Navigation
 
@@ -2014,7 +2059,7 @@ lib.zf_close(arg0: VOID) -> None
 lib.zf_hdu_count(arg0: VOID, arg1: PLONG) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L399)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L404)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-select"></a>
 #### lib.zf_select
@@ -2023,7 +2068,7 @@ lib.zf_hdu_count(arg0: VOID, arg1: PLONG) -> INT
 lib.zf_select(arg0: VOID, arg1: LONG) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L400)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L405)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-move"></a>
 #### lib.zf_move
@@ -2032,7 +2077,7 @@ lib.zf_select(arg0: VOID, arg1: LONG) -> INT
 lib.zf_move(arg0: VOID, arg1: LONG) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L401)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L406)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-select-by-name"></a>
 #### lib.zf_select_by_name
@@ -2041,7 +2086,7 @@ lib.zf_move(arg0: VOID, arg1: LONG) -> INT
 lib.zf_select_by_name(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: LONG, arg4: INT) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L402)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L407)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-current-hdu"></a>
 #### lib.zf_current_hdu
@@ -2050,7 +2095,7 @@ lib.zf_select_by_name(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: LONG, arg4: INT) 
 lib.zf_current_hdu(arg0: VOID, arg1: PLONG) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L403)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L408)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-hdu-type"></a>
 #### lib.zf_hdu_type
@@ -2059,7 +2104,7 @@ lib.zf_current_hdu(arg0: VOID, arg1: PLONG) -> INT
 lib.zf_hdu_type(arg0: VOID, arg1: PINT) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L404)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L409)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-img-param"></a>
 #### lib.zf_img_param
@@ -2068,7 +2113,7 @@ lib.zf_hdu_type(arg0: VOID, arg1: PINT) -> INT
 lib.zf_img_param(arg0: VOID, arg1: PINT, arg2: PINT, arg3: PLONG, arg4: INT, arg5: PINT) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L405)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L410)
 
 ### Images
 
@@ -2079,7 +2124,7 @@ lib.zf_img_param(arg0: VOID, arg1: PINT, arg2: PINT, arg3: PLONG, arg4: INT, arg
 lib.zf_create_img(arg0: VOID, arg1: INT, arg2: INT, arg3: PLONG) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L407)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L412)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-resize-img"></a>
 #### lib.zf_resize_img
@@ -2088,7 +2133,7 @@ lib.zf_create_img(arg0: VOID, arg1: INT, arg2: INT, arg3: PLONG) -> INT
 lib.zf_resize_img(arg0: VOID, arg1: INT, arg2: INT, arg3: PLONG) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L408)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L413)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-read-img"></a>
 #### lib.zf_read_img
@@ -2097,7 +2142,7 @@ lib.zf_resize_img(arg0: VOID, arg1: INT, arg2: INT, arg3: PLONG) -> INT
 lib.zf_read_img(arg0: VOID, arg1: INT, arg2: LL, arg3: LL, arg4: VOID, arg5: VOID, arg6: VOID) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L409)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L414)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-write-img"></a>
 #### lib.zf_write_img
@@ -2106,7 +2151,7 @@ lib.zf_read_img(arg0: VOID, arg1: INT, arg2: LL, arg3: LL, arg4: VOID, arg5: VOI
 lib.zf_write_img(arg0: VOID, arg1: INT, arg2: LL, arg3: LL, arg4: VOID, arg5: VOID, arg6: VOID) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L410)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L415)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-read-subset"></a>
 #### lib.zf_read_subset
@@ -2115,7 +2160,7 @@ lib.zf_write_img(arg0: VOID, arg1: INT, arg2: LL, arg3: LL, arg4: VOID, arg5: VO
 lib.zf_read_subset(arg0: VOID, arg1: INT, arg2: INT, arg3: PLONG, arg4: PLONG, arg5: PLONG, arg6: LL, arg7: VOID, arg8: VOID, arg9: VOID) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L411)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L416)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-write-subset"></a>
 #### lib.zf_write_subset
@@ -2124,7 +2169,7 @@ lib.zf_read_subset(arg0: VOID, arg1: INT, arg2: INT, arg3: PLONG, arg4: PLONG, a
 lib.zf_write_subset(arg0: VOID, arg1: INT, arg2: INT, arg3: PLONG, arg4: PLONG, arg5: PLONG, arg6: LL, arg7: VOID, arg8: VOID, arg9: VOID) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L412)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L417)
 
 ### Header
 
@@ -2135,7 +2180,7 @@ lib.zf_write_subset(arg0: VOID, arg1: INT, arg2: INT, arg3: PLONG, arg4: PLONG, 
 lib.zf_card_count(arg0: VOID, arg1: PLONG) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L414)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L419)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-read-card"></a>
 #### lib.zf_read_card
@@ -2144,7 +2189,7 @@ lib.zf_card_count(arg0: VOID, arg1: PLONG) -> INT
 lib.zf_read_card(arg0: VOID, arg1: LONG, arg2: CHARP) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L415)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L420)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-key-exists"></a>
 #### lib.zf_key_exists
@@ -2153,7 +2198,7 @@ lib.zf_read_card(arg0: VOID, arg1: LONG, arg2: CHARP) -> INT
 lib.zf_key_exists(arg0: VOID, arg1: CHARP, arg2: SZ) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L416)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L421)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-read-key-lng"></a>
 #### lib.zf_read_key_lng
@@ -2162,7 +2207,7 @@ lib.zf_key_exists(arg0: VOID, arg1: CHARP, arg2: SZ) -> INT
 lib.zf_read_key_lng(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: PLL) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L417)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L422)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-read-key-dbl"></a>
 #### lib.zf_read_key_dbl
@@ -2171,7 +2216,7 @@ lib.zf_read_key_lng(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: PLL) -> INT
 lib.zf_read_key_dbl(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: PDBL) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L418)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L423)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-read-key-log"></a>
 #### lib.zf_read_key_log
@@ -2180,7 +2225,7 @@ lib.zf_read_key_dbl(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: PDBL) -> INT
 lib.zf_read_key_log(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: PINT) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L419)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L424)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-read-key-str"></a>
 #### lib.zf_read_key_str
@@ -2189,7 +2234,7 @@ lib.zf_read_key_log(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: PINT) -> INT
 lib.zf_read_key_str(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: CHARP, arg4: SZ, arg5: PSZ) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L420)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L425)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-read-key-longstr"></a>
 #### lib.zf_read_key_longstr
@@ -2198,7 +2243,7 @@ lib.zf_read_key_str(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: CHARP, arg4: SZ, ar
 lib.zf_read_key_longstr(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: PVOID, arg4: PSZ) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L421)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L426)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-key-comment"></a>
 #### lib.zf_key_comment
@@ -2207,7 +2252,7 @@ lib.zf_read_key_longstr(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: PVOID, arg4: PS
 lib.zf_key_comment(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: CHARP, arg4: SZ, arg5: PSZ) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L422)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L427)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-write-key-lng"></a>
 #### lib.zf_write_key_lng
@@ -2216,7 +2261,7 @@ lib.zf_key_comment(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: CHARP, arg4: SZ, arg
 lib.zf_write_key_lng(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: LL, arg4: CHARP, arg5: SZ) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L423)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L428)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-write-key-dbl"></a>
 #### lib.zf_write_key_dbl
@@ -2225,7 +2270,7 @@ lib.zf_write_key_lng(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: LL, arg4: CHARP, a
 lib.zf_write_key_dbl(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: DBL, arg4: CHARP, arg5: SZ) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L424)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L429)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-write-key-log"></a>
 #### lib.zf_write_key_log
@@ -2234,7 +2279,7 @@ lib.zf_write_key_dbl(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: DBL, arg4: CHARP, 
 lib.zf_write_key_log(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: INT, arg4: CHARP, arg5: SZ) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L425)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L430)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-write-key-str"></a>
 #### lib.zf_write_key_str
@@ -2243,7 +2288,7 @@ lib.zf_write_key_log(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: INT, arg4: CHARP, 
 lib.zf_write_key_str(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: CHARP, arg4: SZ, arg5: CHARP, arg6: SZ) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L426)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L431)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-write-key-longstr"></a>
 #### lib.zf_write_key_longstr
@@ -2252,7 +2297,7 @@ lib.zf_write_key_str(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: CHARP, arg4: SZ, a
 lib.zf_write_key_longstr(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: CHARP, arg4: SZ, arg5: CHARP, arg6: SZ) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L427)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L432)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-write-key-undef"></a>
 #### lib.zf_write_key_undef
@@ -2261,7 +2306,7 @@ lib.zf_write_key_longstr(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: CHARP, arg4: S
 lib.zf_write_key_undef(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: CHARP, arg4: SZ) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L428)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L433)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-delete-key"></a>
 #### lib.zf_delete_key
@@ -2270,7 +2315,7 @@ lib.zf_write_key_undef(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: CHARP, arg4: SZ)
 lib.zf_delete_key(arg0: VOID, arg1: CHARP, arg2: SZ) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L429)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L434)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-rename-key"></a>
 #### lib.zf_rename_key
@@ -2279,7 +2324,7 @@ lib.zf_delete_key(arg0: VOID, arg1: CHARP, arg2: SZ) -> INT
 lib.zf_rename_key(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: CHARP, arg4: SZ) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L430)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L435)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-write-record"></a>
 #### lib.zf_write_record
@@ -2288,7 +2333,7 @@ lib.zf_rename_key(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: CHARP, arg4: SZ) -> I
 lib.zf_write_record(arg0: VOID, arg1: CHARP) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L431)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L436)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-insert-record"></a>
 #### lib.zf_insert_record
@@ -2297,7 +2342,7 @@ lib.zf_write_record(arg0: VOID, arg1: CHARP) -> INT
 lib.zf_insert_record(arg0: VOID, arg1: LONG, arg2: CHARP) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L432)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L437)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-header-snapshot-query-v1"></a>
 #### lib.zf_header_snapshot_query_v1
@@ -2306,7 +2351,7 @@ lib.zf_insert_record(arg0: VOID, arg1: LONG, arg2: CHARP) -> INT
 lib.zf_header_snapshot_query_v1(arg0: VOID, arg1: U64, arg2: U32, arg3: ctypes.POINTER(ZfHeaderSnapshotInfoV1)) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L433)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L438)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-header-snapshot-fill-v1"></a>
 #### lib.zf_header_snapshot_fill_v1
@@ -2315,7 +2360,7 @@ lib.zf_header_snapshot_query_v1(arg0: VOID, arg1: U64, arg2: U32, arg3: ctypes.P
 lib.zf_header_snapshot_fill_v1(arg0: VOID, arg1: U64, arg2: U32, arg3: U64, arg4: ctypes.POINTER(ZfHeaderEntryV1), arg5: SZ, arg6: CHARP, arg7: SZ, arg8: CHARP, arg9: SZ, arg10: ctypes.POINTER(ZfHeaderSnapshotInfoV1)) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L434)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L439)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-header-apply-v1"></a>
 #### lib.zf_header_apply_v1
@@ -2324,7 +2369,7 @@ lib.zf_header_snapshot_fill_v1(arg0: VOID, arg1: U64, arg2: U32, arg3: U64, arg4
 lib.zf_header_apply_v1(arg0: VOID, arg1: U64, arg2: ctypes.POINTER(ZfHeaderApplyOptsV1), arg3: ctypes.POINTER(ZfHeaderOpV1), arg4: SZ, arg5: CHARP, arg6: SZ, arg7: ctypes.POINTER(ZfHeaderApplyResultV1)) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L438)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L443)
 
 ### Hdu Management
 
@@ -2335,7 +2380,7 @@ lib.zf_header_apply_v1(arg0: VOID, arg1: U64, arg2: ctypes.POINTER(ZfHeaderApply
 lib.zf_delete_hdu(arg0: VOID, arg1: LONG) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L443)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L448)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-copy-hdu"></a>
 #### lib.zf_copy_hdu
@@ -2344,7 +2389,7 @@ lib.zf_delete_hdu(arg0: VOID, arg1: LONG) -> INT
 lib.zf_copy_hdu(arg0: VOID, arg1: LONG) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L444)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L449)
 
 ### Tables
 
@@ -2355,7 +2400,7 @@ lib.zf_copy_hdu(arg0: VOID, arg1: LONG) -> INT
 lib.zf_create_tbl(arg0: VOID, arg1: INT, arg2: LL, arg3: INT, arg4: PCHARP, arg5: PCHARP, arg6: PCHARP, arg7: CHARP) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L446)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L451)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-create-tbl-heap"></a>
 #### lib.zf_create_tbl_heap
@@ -2364,7 +2409,7 @@ lib.zf_create_tbl(arg0: VOID, arg1: INT, arg2: LL, arg3: INT, arg4: PCHARP, arg5
 lib.zf_create_tbl_heap(arg0: VOID, arg1: INT, arg2: LL, arg3: INT, arg4: PCHARP, arg5: PCHARP, arg6: PCHARP, arg7: CHARP, arg8: LL) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L447)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L452)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-table-open"></a>
 #### lib.zf_table_open
@@ -2373,7 +2418,7 @@ lib.zf_create_tbl_heap(arg0: VOID, arg1: INT, arg2: LL, arg3: INT, arg4: PCHARP,
 lib.zf_table_open(arg0: VOID, arg1: PVOID) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L448)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L453)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-table-close"></a>
 #### lib.zf_table_close
@@ -2382,7 +2427,7 @@ lib.zf_table_open(arg0: VOID, arg1: PVOID) -> INT
 lib.zf_table_close(arg0: VOID) -> None
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L449)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L454)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-table-nrows"></a>
 #### lib.zf_table_nrows
@@ -2391,7 +2436,7 @@ lib.zf_table_close(arg0: VOID) -> None
 lib.zf_table_nrows(arg0: VOID, arg1: PLL) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L450)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L455)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-table-ncols"></a>
 #### lib.zf_table_ncols
@@ -2400,7 +2445,7 @@ lib.zf_table_nrows(arg0: VOID, arg1: PLL) -> INT
 lib.zf_table_ncols(arg0: VOID, arg1: PINT) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L451)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L456)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-table-colnum"></a>
 #### lib.zf_table_colnum
@@ -2409,7 +2454,7 @@ lib.zf_table_ncols(arg0: VOID, arg1: PINT) -> INT
 lib.zf_table_colnum(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: PINT) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L452)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L457)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-table-col-info"></a>
 #### lib.zf_table_col_info
@@ -2418,7 +2463,7 @@ lib.zf_table_colnum(arg0: VOID, arg1: CHARP, arg2: SZ, arg3: PINT) -> INT
 lib.zf_table_col_info(arg0: VOID, arg1: INT, arg2: ctypes.POINTER(ZfColInfo)) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L453)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L458)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-table-col-name"></a>
 #### lib.zf_table_col_name
@@ -2427,7 +2472,7 @@ lib.zf_table_col_info(arg0: VOID, arg1: INT, arg2: ctypes.POINTER(ZfColInfo)) ->
 lib.zf_table_col_name(arg0: VOID, arg1: INT, arg2: CHARP, arg3: SZ, arg4: PSZ) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L454)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L459)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-table-col-unit"></a>
 #### lib.zf_table_col_unit
@@ -2436,7 +2481,7 @@ lib.zf_table_col_name(arg0: VOID, arg1: INT, arg2: CHARP, arg3: SZ, arg4: PSZ) -
 lib.zf_table_col_unit(arg0: VOID, arg1: INT, arg2: CHARP, arg3: SZ, arg4: PSZ) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L455)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L460)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-read-col"></a>
 #### lib.zf_read_col
@@ -2445,7 +2490,7 @@ lib.zf_table_col_unit(arg0: VOID, arg1: INT, arg2: CHARP, arg3: SZ, arg4: PSZ) -
 lib.zf_read_col(arg0: VOID, arg1: INT, arg2: INT, arg3: LL, arg4: LL, arg5: VOID, arg6: VOID) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L456)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L461)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-read-col-strided-v1"></a>
 #### lib.zf_read_col_strided_v1
@@ -2454,7 +2499,7 @@ lib.zf_read_col(arg0: VOID, arg1: INT, arg2: INT, arg3: LL, arg4: LL, arg5: VOID
 lib.zf_read_col_strided_v1(arg0: VOID, arg1: INT, arg2: INT, arg3: LL, arg4: LL, arg5: VOID, arg6: CHARP, arg7: SZ, arg8: SZ) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L457)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L462)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-write-col"></a>
 #### lib.zf_write_col
@@ -2463,7 +2508,7 @@ lib.zf_read_col_strided_v1(arg0: VOID, arg1: INT, arg2: INT, arg3: LL, arg4: LL,
 lib.zf_write_col(arg0: VOID, arg1: INT, arg2: INT, arg3: LL, arg4: LL, arg5: VOID, arg6: VOID) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L458)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L463)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-read-col-str"></a>
 #### lib.zf_read_col_str
@@ -2472,7 +2517,7 @@ lib.zf_write_col(arg0: VOID, arg1: INT, arg2: INT, arg3: LL, arg4: LL, arg5: VOI
 lib.zf_read_col_str(arg0: VOID, arg1: INT, arg2: LL, arg3: LL, arg4: LL, arg5: LL, arg6: CHARP) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L459)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L464)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-read-col-str-strided-v1"></a>
 #### lib.zf_read_col_str_strided_v1
@@ -2481,7 +2526,7 @@ lib.zf_read_col_str(arg0: VOID, arg1: INT, arg2: LL, arg3: LL, arg4: LL, arg5: L
 lib.zf_read_col_str_strided_v1(arg0: VOID, arg1: INT, arg2: LL, arg3: LL, arg4: SZ, arg5: SZ, arg6: U32, arg7: CHARP, arg8: SZ) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L460)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L465)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-write-col-str"></a>
 #### lib.zf_write_col_str
@@ -2490,7 +2535,7 @@ lib.zf_read_col_str_strided_v1(arg0: VOID, arg1: INT, arg2: LL, arg3: LL, arg4: 
 lib.zf_write_col_str(arg0: VOID, arg1: INT, arg2: LL, arg3: LL, arg4: LL, arg5: LL, arg6: CHARP) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L461)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L466)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-append-rows"></a>
 #### lib.zf_append_rows
@@ -2499,7 +2544,7 @@ lib.zf_write_col_str(arg0: VOID, arg1: INT, arg2: LL, arg3: LL, arg4: LL, arg5: 
 lib.zf_append_rows(arg0: VOID, arg1: LL) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L462)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L467)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-insert-rows"></a>
 #### lib.zf_insert_rows
@@ -2508,7 +2553,7 @@ lib.zf_append_rows(arg0: VOID, arg1: LL) -> INT
 lib.zf_insert_rows(arg0: VOID, arg1: LL, arg2: LL) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L463)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L468)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-delete-rows"></a>
 #### lib.zf_delete_rows
@@ -2517,7 +2562,7 @@ lib.zf_insert_rows(arg0: VOID, arg1: LL, arg2: LL) -> INT
 lib.zf_delete_rows(arg0: VOID, arg1: LL, arg2: LL) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L464)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L469)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-insert-col"></a>
 #### lib.zf_insert_col
@@ -2526,7 +2571,7 @@ lib.zf_delete_rows(arg0: VOID, arg1: LL, arg2: LL) -> INT
 lib.zf_insert_col(arg0: VOID, arg1: INT, arg2: CHARP, arg3: CHARP) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L465)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L470)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-delete-col"></a>
 #### lib.zf_delete_col
@@ -2535,7 +2580,7 @@ lib.zf_insert_col(arg0: VOID, arg1: INT, arg2: CHARP, arg3: CHARP) -> INT
 lib.zf_delete_col(arg0: VOID, arg1: INT) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L466)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L471)
 
 ### Vla
 
@@ -2546,7 +2591,7 @@ lib.zf_delete_col(arg0: VOID, arg1: INT) -> INT
 lib.zf_read_descript(arg0: VOID, arg1: INT, arg2: LL, arg3: PLL, arg4: PLL) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L468)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L473)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-read-col-vla"></a>
 #### lib.zf_read_col_vla
@@ -2555,7 +2600,7 @@ lib.zf_read_descript(arg0: VOID, arg1: INT, arg2: LL, arg3: PLL, arg4: PLL) -> I
 lib.zf_read_col_vla(arg0: VOID, arg1: INT, arg2: INT, arg3: LL, arg4: LL, arg5: VOID, arg6: PLL) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L469)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L474)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-write-col-vla"></a>
 #### lib.zf_write_col_vla
@@ -2564,7 +2609,7 @@ lib.zf_read_col_vla(arg0: VOID, arg1: INT, arg2: INT, arg3: LL, arg4: LL, arg5: 
 lib.zf_write_col_vla(arg0: VOID, arg1: INT, arg2: INT, arg3: LL, arg4: VOID, arg5: LL) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L470)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L475)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-read-col-vla-layout"></a>
 #### lib.zf_read_col_vla_layout
@@ -2573,7 +2618,7 @@ lib.zf_write_col_vla(arg0: VOID, arg1: INT, arg2: INT, arg3: LL, arg4: VOID, arg
 lib.zf_read_col_vla_layout(arg0: VOID, arg1: INT, arg2: LL, arg3: LL, arg4: PU64, arg5: SZ, arg6: PU64) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L471)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L476)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-read-col-vla-packed"></a>
 #### lib.zf_read_col_vla_packed
@@ -2582,7 +2627,7 @@ lib.zf_read_col_vla_layout(arg0: VOID, arg1: INT, arg2: LL, arg3: LL, arg4: PU64
 lib.zf_read_col_vla_packed(arg0: VOID, arg1: INT, arg2: INT, arg3: LL, arg4: LL, arg5: VOID, arg6: U64) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L472)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L477)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-write-col-vla-packed"></a>
 #### lib.zf_write_col_vla_packed
@@ -2591,7 +2636,7 @@ lib.zf_read_col_vla_packed(arg0: VOID, arg1: INT, arg2: INT, arg3: LL, arg4: LL,
 lib.zf_write_col_vla_packed(arg0: VOID, arg1: INT, arg2: INT, arg3: LL, arg4: LL, arg5: PU64, arg6: SZ, arg7: VOID, arg8: U64) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L473)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L478)
 
 ### Integrity
 
@@ -2602,7 +2647,7 @@ lib.zf_write_col_vla_packed(arg0: VOID, arg1: INT, arg2: INT, arg3: LL, arg4: LL
 lib.zf_write_chksum(arg0: VOID) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L475)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L480)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-update-chksum-all"></a>
 #### lib.zf_update_chksum_all
@@ -2611,7 +2656,7 @@ lib.zf_write_chksum(arg0: VOID) -> INT
 lib.zf_update_chksum_all(arg0: VOID) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L476)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L481)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-verify-chksum"></a>
 #### lib.zf_verify_chksum
@@ -2620,7 +2665,7 @@ lib.zf_update_chksum_all(arg0: VOID) -> INT
 lib.zf_verify_chksum(arg0: VOID, arg1: PINT, arg2: PINT) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L477)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L482)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-datasum"></a>
 #### lib.zf_datasum
@@ -2629,7 +2674,7 @@ lib.zf_verify_chksum(arg0: VOID, arg1: PINT, arg2: PINT) -> INT
 lib.zf_datasum(arg0: VOID, arg1: PU64) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L478)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L483)
 
 ### Validation
 
@@ -2640,7 +2685,7 @@ lib.zf_datasum(arg0: VOID, arg1: PU64) -> INT
 lib.zf_validate(arg0: VOID, arg1: PVOID) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L480)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L485)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-findings-count"></a>
 #### lib.zf_findings_count
@@ -2649,7 +2694,7 @@ lib.zf_validate(arg0: VOID, arg1: PVOID) -> INT
 lib.zf_findings_count(arg0: VOID, arg1: PLONG) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L481)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L486)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-findings-get"></a>
 #### lib.zf_findings_get
@@ -2658,7 +2703,7 @@ lib.zf_findings_count(arg0: VOID, arg1: PLONG) -> INT
 lib.zf_findings_get(arg0: VOID, arg1: LONG, arg2: PINT, arg3: PINT, arg4: CHARP, arg5: SZ, arg6: PSZ, arg7: CHARP, arg8: SZ, arg9: PSZ) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L482)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L487)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-findings-free"></a>
 #### lib.zf_findings_free
@@ -2667,7 +2712,7 @@ lib.zf_findings_get(arg0: VOID, arg1: LONG, arg2: PINT, arg3: PINT, arg4: CHARP,
 lib.zf_findings_free(arg0: VOID) -> None
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L483)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L488)
 
 ### Wcs
 
@@ -2678,7 +2723,7 @@ lib.zf_findings_free(arg0: VOID) -> None
 lib.zf_wcs_pix2world(arg0: VOID, arg1: INT, arg2: DBL, arg3: DBL, arg4: PDBL, arg5: PDBL) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L485)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L490)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-wcs-world2pix"></a>
 #### lib.zf_wcs_world2pix
@@ -2687,7 +2732,7 @@ lib.zf_wcs_pix2world(arg0: VOID, arg1: INT, arg2: DBL, arg3: DBL, arg4: PDBL, ar
 lib.zf_wcs_world2pix(arg0: VOID, arg1: INT, arg2: DBL, arg3: DBL, arg4: PDBL, arg5: PDBL) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L486)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L491)
 
 ### Compression
 
@@ -2698,7 +2743,7 @@ lib.zf_wcs_world2pix(arg0: VOID, arg1: INT, arg2: DBL, arg3: DBL, arg4: PDBL, ar
 lib.zf_write_compressed(arg0: VOID, arg1: INT, arg2: INT, arg3: INT, arg4: PLONG, arg5: PLONG, arg6: CHARP, arg7: CHARP, arg8: LL, arg9: VOID, arg10: LL) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L488)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L493)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-write-compressed2"></a>
 #### lib.zf_write_compressed2
@@ -2707,7 +2752,7 @@ lib.zf_write_compressed(arg0: VOID, arg1: INT, arg2: INT, arg3: INT, arg4: PLONG
 lib.zf_write_compressed2(arg0: VOID, arg1: INT, arg2: INT, arg3: INT, arg4: PLONG, arg5: PLONG, arg6: CHARP, arg7: CHARP, arg8: LL, arg9: FLT, arg10: INT, arg11: VOID, arg12: LL) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L489)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L494)
 
 <a id="py-zigfitsio-lowlevel-lib-zf-write-compressed3"></a>
 #### lib.zf_write_compressed3
@@ -2716,8 +2761,8 @@ lib.zf_write_compressed2(arg0: VOID, arg1: INT, arg2: INT, arg3: INT, arg4: PLON
 lib.zf_write_compressed3(arg0: VOID, arg1: INT, arg2: INT, arg3: INT, arg4: PLONG, arg5: PLONG, arg6: CHARP, arg7: CHARP, arg8: LL, arg9: FLT, arg10: INT, arg11: FLT, arg12: INT, arg13: VOID, arg14: LL) -> INT
 ```
 
-[Source](https://github.com/anhydrous99/zigfitsio/blob/b2b9158dc8de16be3d8ff0d10f016ae3b02fae74/bindings/python/src/zigfitsio/lowlevel.py#L490)
+[Source](https://github.com/anhydrous99/zigfitsio/blob/adb3d10bbf8f152634d91db99e66fa14b8cc149a/bindings/python/src/zigfitsio/lowlevel.py#L495)
 
 ---
 
-Generated for v0.1.6 from `b2b9158dc8de16be3d8ff0d10f016ae3b02fae74`.
+Generated for v0.2.0 from `adb3d10bbf8f152634d91db99e66fa14b8cc149a`.

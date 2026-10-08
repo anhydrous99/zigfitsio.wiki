@@ -1,832 +1,836 @@
 {
-  "abiFunctionCount": 99,
+  "abiFunctionCount": 104,
   "files": [
     {
       "path": "API-Reference.md",
-      "sha256": "4d7d3d426b178fe8fb17570de4ba0b939946adf3bac78ede3d222c43e45eb4f4"
+      "sha256": "e525c0b5f18684cbb01a0006ed87719bf041646ce9c6391bc740bdff587be8e9"
     },
     {
       "path": "Home.md",
-      "sha256": "32563fd2fd3a07b10252711d29f5bbd60a25fb4afca497317c6584423685165d"
+      "sha256": "8e64889f3dfcf5810d8c3986fd7e2efcb7365b50dd0cebaadc8796fa5b01f3b1"
     },
     {
       "path": "Python-API-Low-Level.md",
-      "sha256": "056b2fbb146449eb98e069303ac7f799a85a1b95549554345c250f27cd5a90a0"
+      "sha256": "a23fba9a0f3452f21a3e8d5664870ab808240b4dbc77f94d7ae8321b9d957d2f"
     },
     {
       "path": "Python-API.md",
-      "sha256": "84fd1191ccf8bf22f27c0768d86a40115cfae7aef04c7a42ef9a2bfc92f83674"
+      "sha256": "b635e77f0eafc8e77304f67da8bf21f916ed670ada6f37bcea1f82f86ea17ba7"
     },
     {
       "path": "TypeScript-API-High-Level.Class.AsciiTableHDU.md",
-      "sha256": "0af13c8fc191b931232e232e66bdbd176b2ddc21a8315653323ab6ad8eb9060e"
+      "sha256": "ab2881176d2328c5d373302ed83783470df8406d56195246588c9fe0fc30b8eb"
     },
     {
       "path": "TypeScript-API-High-Level.Class.BaseHDU.md",
-      "sha256": "768e66736bac143816d3bef0d4f99e017f4c3c5c668432497844839449caa68b"
+      "sha256": "a54972b6fb8686cc2a1dc20778964615ba3f7d03bef3acf97568cd23fff4a16a"
     },
     {
       "path": "TypeScript-API-High-Level.Class.BinTableHDU.md",
-      "sha256": "1c70355813f027d311f3f336e9133950ad53726820a11586a7e44d8bd12ea9fa"
+      "sha256": "f9360a7138e4031d530bf470bfb7eceeae3056b3f44754bafd217515796fadfd"
     },
     {
       "path": "TypeScript-API-High-Level.Class.Column.md",
-      "sha256": "82d9fbd0cc7dc2147bd7744ba0d55b0644cace5fb997e268af94ffe2dad044c1"
+      "sha256": "13139173ab72166b26ad8ba7f6d510731cecb122229c3f9dd28b6482c7d3b64a"
     },
     {
       "path": "TypeScript-API-High-Level.Class.CompImageHDU.md",
-      "sha256": "7f026868aef921b0755f03300a73176c98be84ae9f1f1db9ec0f4f13b52e9f6f"
+      "sha256": "e6fe8fbff42c9612f698a8432673df0db6e51d92890ced188ce7258e6d8bdea3"
     },
     {
       "path": "TypeScript-API-High-Level.Class.Finding.md",
-      "sha256": "7517d01c7259bbdea05c043a03df9acd665b3458a1cfcd859c1c4a4e67fba8ce"
+      "sha256": "0f4b3ff20c12338b03d2497a2c3aa99f485b8bd20f89c04c90e8faa4783546c4"
     },
     {
       "path": "TypeScript-API-High-Level.Class.FitsArray.md",
-      "sha256": "7a50f9e21e1826c1dfb6bee578ac20600451c0d6bb5b1877dbfd6961d1a600d6"
+      "sha256": "cb8de542ef7b7086f26eb82f6394ad837c68be910107056e98e377b50a383175"
     },
     {
       "path": "TypeScript-API-High-Level.Class.FitsCompressError.md",
-      "sha256": "ab3b6fa641f861a602b9cf1b25518098e76b89e307c0f2167a2fecfff10ebd9c"
+      "sha256": "20f4a63ee579ad24ebba651f691fab55c6c827669c7966259e52a8aaff557968"
     },
     {
       "path": "TypeScript-API-High-Level.Class.FitsError.md",
-      "sha256": "9cceb370d8f5d7ec99a55a5d08a700c9a95cc7f860f3b88511c77b2a3f4d5c79"
+      "sha256": "af59531dabeb2e2fb1cdad67a5fca24dc95ced48f502241babe1a555934cc977"
     },
     {
       "path": "TypeScript-API-High-Level.Class.FitsHeaderError.md",
-      "sha256": "f236f78af0a82713a9e1f14eeff3bf18dc56a801dd31118999066042a3ac3b56"
+      "sha256": "7997d84d39369f68a81782a671ef6bb5e6a005642c31fd6e61eee154d8aa296f"
     },
     {
       "path": "TypeScript-API-High-Level.Class.FitsIOError.md",
-      "sha256": "a5036de9f8b6afcf4bb06aa8fdd1ed4dfa1d7ab953304e15142221551eec40fb"
+      "sha256": "ffde950d5a15722b45fdea4dff95c89f9adc21b398f8386ac8547e240787bc70"
     },
     {
       "path": "TypeScript-API-High-Level.Class.FitsMemoryError.md",
-      "sha256": "ef7be3a57ff079d9817a60aff4b8ebb4ced38e5c5db119f9c204a166a215ab24"
+      "sha256": "df90f558170b4bd92161aac29365b6b1a6e5d080f7f7e20790f12bc059ac36c9"
     },
     {
       "path": "TypeScript-API-High-Level.Class.FitsOverflowError.md",
-      "sha256": "1a5c9a7ae18a3f50fab236983d0366974c8ba81e566c55a088f72d0ffdf197a1"
+      "sha256": "6b6f2bbc6098a94e47a61208c9241469856e233869a5bfc62a95f5b442c14cb9"
     },
     {
       "path": "TypeScript-API-High-Level.Class.FitsStructError.md",
-      "sha256": "3b9b955abf8496e36c5f4ff153bf187b3109f91a9a69db05cfb8f8ad7c2e0882"
+      "sha256": "ca75d063611c56537d5858abdc5957eb6585de0491d9214910b315b9c87110d3"
     },
     {
       "path": "TypeScript-API-High-Level.Class.FitsTableError.md",
-      "sha256": "93634c63a1dbf9e65a65e2eca168024d2cc24d1758d121ac8a4b2cfbb709d76c"
+      "sha256": "6c5a73b6f0c273b3e888396ee79947430bbece9c43994a63d1f732bb94b8c2ac"
     },
     {
       "path": "TypeScript-API-High-Level.Class.FitsTypeError.md",
-      "sha256": "513014b5b0275199bbc67fb8072e503c7adfdb9d4b02965586796770f38ed9c1"
+      "sha256": "86d288b78df7445cfd2d48fa45283e38d2f3f276ae1dc135a73b8b0ceb2938d2"
     },
     {
       "path": "TypeScript-API-High-Level.Class.FitsWcsError.md",
-      "sha256": "2e7671ffda4ac0a08d884e76949dad756a601e819e857cdd8d6865d7f70d9f2d"
+      "sha256": "c91bcb93d9760af41036f9fccea05c81b6cb2e695598e843bb28d89168e5f6cb"
     },
     {
       "path": "TypeScript-API-High-Level.Class.HDUList.md",
-      "sha256": "065f005f62679be85d59d22a1cfdd043f5742809137dff74d9cfe3f2e26032cf"
+      "sha256": "4b54e32cf454b0c1543ee9a06bdc6b8e3965858d58e97cde706a0e1e8de655e2"
     },
     {
       "path": "TypeScript-API-High-Level.Class.Header.md",
-      "sha256": "dbd926755885a72fffc5513e19bcd5a3eb584ef3db894826f534c82b50a45881"
+      "sha256": "19405dd73d765b8156baae973d91106482a147859fd23a947a2f1e18c0761fbe"
     },
     {
       "path": "TypeScript-API-High-Level.Class.ImageHDU.md",
-      "sha256": "0b21ed71d51151999ce05e9c1196aa193d8337d796f5522a1c3d4cdf4803b597"
+      "sha256": "f1c460ad03c7c0ea0e68ebe1a7696944a14df06c474a59b73c196398f7371bbc"
     },
     {
       "path": "TypeScript-API-High-Level.Class.KeywordNotFound.md",
-      "sha256": "3e267407ca529c13d546a0f761153907e6de9894fd8be4a733e1fc98f96a7403"
+      "sha256": "b849c0959e35d99f30d28b905a973def158533569543de8eeb40db54f0efd7b5"
     },
     {
       "path": "TypeScript-API-High-Level.Class.NotSupportedError.md",
-      "sha256": "6674debaeae4d9c5fdb80d4e7f594ed3a5f850e649a7b0bdb1cb6332b11b30a0"
+      "sha256": "8246a7dafd3ae9b959c034b8a1079e0e3d783a08bba3bc283d414aaef6dfa600"
     },
     {
       "path": "TypeScript-API-High-Level.Class.PrimaryHDU.md",
-      "sha256": "c26910ef79b51d39209af113af54fb9539c0e0ffe7495db7d5769da01e938e34"
+      "sha256": "fad0f5421a749170fe824d15b7349c07a35ed2f353d2f86b745c56bd2871259c"
     },
     {
       "path": "TypeScript-API-High-Level.Class.TableData.md",
-      "sha256": "4ffc4cd59d81f15bddcf7c94e549313c48f19075b192ccd4d049286390301aa6"
+      "sha256": "e5a4dd69ed1e7d4601ec710243663c63daed1b1765f60601448d0e401e16da30"
     },
     {
       "path": "TypeScript-API-High-Level.Class.TableHDU.md",
-      "sha256": "9c0f14e203843daabfb3cb506f624d68ae3b44025fbd8908130320607f3018e6"
+      "sha256": "b70de4c6d7a412f18d61d8a9b8a2109e2d3cba2607c453b38c04b3d782c5d94e"
     },
     {
       "path": "TypeScript-API-High-Level.Function.asFitsArray.md",
-      "sha256": "0ee45bb861aba3fbbf2fda2473cbe8d235b30d72815666fba6dcc73785602f5f"
+      "sha256": "e942d4263de84217884f5fac307bc411abd77c16d133645b534915b83e55319c"
     },
     {
       "path": "TypeScript-API-High-Level.Function.fromBytes.md",
-      "sha256": "86c1b09f056796c60a839197c0e3ece8b71e7ccf2c97b30ecedfd5091445c20b"
+      "sha256": "acaf23aed59dd404c8638b39fec585c6252757cd64f62a4472321cec23b8139d"
     },
     {
       "path": "TypeScript-API-High-Level.Function.getData.md",
-      "sha256": "51e0fb293a7f6db151ac89bff560a89a68a6504abb44ac2edbce53cf2069c9ba"
+      "sha256": "9402f3c3a63e4fc6625ff14e00a334afcd03edfd5a1d17c7965dd7442e5ffbf4"
     },
     {
       "path": "TypeScript-API-High-Level.Function.getHeader.md",
-      "sha256": "8391b832989f6f2c4a9229d864781c3e1c7966bb4bf94142940a61fed1cdf1e6"
+      "sha256": "afd4249b802b144d0259b35d93ea78a813337285b828dc676f977a71b768fa6b"
     },
     {
       "path": "TypeScript-API-High-Level.Function.getVal.md",
-      "sha256": "cc1f0520945424d21a064904f1e8979987bb971b9954c7c52eb26adc56ee57cc"
+      "sha256": "d774aef77b9fcfeaeb42d030fe8c777982bc89533de208a8209c24d0e497d91f"
     },
     {
       "path": "TypeScript-API-High-Level.Function.imageFromArray.md",
-      "sha256": "d98c5b902fbee2280c3a17706a4830b8fcb9273d9880a64ad95b3bad4e9f19b8"
+      "sha256": "7bf34ef68b500a04e6cce492b07659cea88c0cb420ecd392b6ec93374e198c42"
     },
     {
       "path": "TypeScript-API-High-Level.Function.inferTform.md",
-      "sha256": "04fd6e84599088e3fa0b35d654567118badcd67997a404bc0abd7c3fb5da2c99"
+      "sha256": "2d44d999d07dcaeba03d71c1b87eda84ec0debb69da868cc922e1296c532f030"
     },
     {
       "path": "TypeScript-API-High-Level.Function.open.md",
-      "sha256": "2d464895dfcb2a64c18ffd508d63bfdbaf24fd9409cf38ae9025a46e90a836dd"
+      "sha256": "fdb70617e348c55b9fc06354f997c14d55bea876c2ec3a2862697126226811bb"
     },
     {
       "path": "TypeScript-API-High-Level.Function.parseCard.md",
-      "sha256": "96747f5ff0066ac21b89861674b3ff5e9bc3cfdf13dcce18491cd1b2382a2470"
+      "sha256": "70462d651b77e56653871157aaf1b960f946a0986076cbc843fb113feea4d0b1"
     },
     {
       "path": "TypeScript-API-High-Level.Function.parseCards.md",
-      "sha256": "dfaa0b09a1ade19928fe8001e1cb5413619072981512b20f5142d8942867c065"
+      "sha256": "0cb086e69881ebfa397af2d37e8fda3e28aac04ab8beba954b638ac96e26dbe1"
     },
     {
       "path": "TypeScript-API-High-Level.Function.parseValueComment.md",
-      "sha256": "16e7350bd792e33c1604cf2ae0901a82e13c16ee4cf3af92c57bd4070dbdf271"
+      "sha256": "3ae5337ee9706304ad1d767f4761a2bf98a8dcc45caeab684458f402dca7d09c"
     },
     {
       "path": "TypeScript-API-High-Level.Function.ready.md",
-      "sha256": "36f7f383c2f7cf8a2b6c3250401f8f33e69232b8332bb7d003521e7268b3ed40"
+      "sha256": "d8404b59cfb83506f528d9ebd46d6c5f76d58317d7537e0e98e19bff21cfd823"
     },
     {
       "path": "TypeScript-API-High-Level.Function.tableFromArrays.md",
-      "sha256": "04b4fcbb3c134fa4b1bd8590bc0e0762c76c19582679e50683ee402ae36a7517"
+      "sha256": "26fffdf0953150087b7928fefa7a9246fc397f057352f7a9ddf704d33d358e53"
     },
     {
       "path": "TypeScript-API-High-Level.Function.verify.md",
-      "sha256": "398a2ce6607de59c65f4c1ed89210294df8821a47f4046184ad45e39697b29c2"
+      "sha256": "b73398c3001865804c81eb98f2b7277f885791f8837e294dddd4ecb6d047e38b"
     },
     {
       "path": "TypeScript-API-High-Level.Function.wrapCommentary.md",
-      "sha256": "b36c4f3d64caf48f84005022d3bede1ea0385d3cfc8e6415b56943ad30b41967"
+      "sha256": "e9a3cf18ff9ec4d6d6611161c2fbee4aaa25bd7490d21e8a405ca1931206392f"
     },
     {
       "path": "TypeScript-API-High-Level.Function.writeTo.md",
-      "sha256": "97cffb99371ecb59c309a6419cdb34eed10791e010ddd8fa4575938da439817f"
+      "sha256": "6564fa159800696b0a79f95740f337473543475082d7e3dc23166cfefa6eaef8"
     },
     {
       "path": "TypeScript-API-High-Level.Interface.CardRec.md",
-      "sha256": "e55a09b20895b83d0ef8b629783753432c51e03269baac064482eda40c3bf4c6"
+      "sha256": "05e1f433680e6d7d19c6638f916d562327a0fa1ddb4b24ca235229b3bd290848"
     },
     {
       "path": "TypeScript-API-High-Level.Interface.ColumnOptions.md",
-      "sha256": "acbf38cfa1f3ed3b4b8823c47dc3e2003ea73b7513af8830b68f388657b2a3f0"
+      "sha256": "ddd9d724089cacdf5f7ba8800a3e2c60c38a46b44efcfa69a99baac3fd693b4f"
     },
     {
       "path": "TypeScript-API-High-Level.Interface.CommentaryView.md",
-      "sha256": "f9e359ec92332ec24e3dff20c5e6f76ee37d235a5eb5cb3f9085c39a9a9effdf"
+      "sha256": "71cd025500a642628995e19d51fe3034bb48b792321baf0973ad8a6369735e6f"
     },
     {
       "path": "TypeScript-API-High-Level.Interface.CompImageHDUOptions.md",
-      "sha256": "69a58fe42b790e1e72481032070e0dc6b4dfddb0bfaf9186b1494a487f21004e"
+      "sha256": "0729fd938c84def27e61370cb866dbbc8b990407709ac53bd042dd58f093191a"
     },
     {
       "path": "TypeScript-API-High-Level.Interface.ComplexColumn.md",
-      "sha256": "e9fc1b14d11408c11c520f0b291e488beb932cb9e164c206542fa22bd78866d9"
+      "sha256": "fb72bce950cd690481637e111a4a49efac5a708376abdd78bc5f156a4ed63566"
     },
     {
       "path": "TypeScript-API-High-Level.Interface.FromColumnsOptions.md",
-      "sha256": "4e600e242234522ce4cb529cb9b38192e1d4abf501527c843a089cdd74ea1eb8"
+      "sha256": "c05acef8ed948c98668833e56367dddc9f26da7927bd71ddcdf09f5dc3e69bf5"
     },
     {
       "path": "TypeScript-API-High-Level.Interface.HDUOptions.md",
-      "sha256": "c7f986db33e83fd1cfe5ce063bdc10de9b414b5155e577a4e8aacdba6cdadd93"
+      "sha256": "94b8d40eedfcb4eed5ca45927fbb40cc2ba6c7ffab185598c5c53d9b9061e338"
     },
     {
       "path": "TypeScript-API-High-Level.Interface.ImageFromArrayOptions.md",
-      "sha256": "c0fd12c3e5030dc9632b61b268d6fe331ba347377202906f549543ebf9d48ff1"
+      "sha256": "ba4168099efff0634cd8b60ec3947e7d4d12967a6d8a739ed52ab8bee9167e40"
     },
     {
       "path": "TypeScript-API-High-Level.Interface.ImageHDUOptions.md",
-      "sha256": "c4c344cc7c872844761104ff1b0692af5d41c25a50bd6746940c37feadcfe38b"
+      "sha256": "31a0ea2127ddc996a16634c24d692ec9e26a7bf291893f9e251124e619fd28bc"
     },
     {
       "path": "TypeScript-API-High-Level.Interface.NumericColumn.md",
-      "sha256": "4a18e90b353c9ac629d4e73b82f87281beb76f71ff717d8934e38b9f326d267a"
+      "sha256": "27a2fdb5c371e779921e523585bb9d45cffbc2b130523848ee34d8e06768c6a0"
     },
     {
       "path": "TypeScript-API-High-Level.Interface.StringColumn.md",
-      "sha256": "0a567196f55729165fa1a0d4551014c9843a5ae575c1cffc272cda90adc1f403"
+      "sha256": "93315c0fa25e32dc77839640e1637f024dcabc9f3127ba845eddb76b1ebc6fdd"
     },
     {
       "path": "TypeScript-API-High-Level.Interface.TableFromArraysOptions.md",
-      "sha256": "a714c3b430410119994052fea79fe50a92c96ff026753e281af6a6f6010b5c7f"
+      "sha256": "0c36d2fbc58bb701e43a56fcfd5d4401fd8499e8f512b9fe88800e85f33f7fcd"
     },
     {
       "path": "TypeScript-API-High-Level.Interface.TableHDUOptions.md",
-      "sha256": "2e5cd449377eadf735709724615430cbb7e6c127dea3b0f0dff503fc061f5284"
+      "sha256": "2a5806631dc77021d47af0e1b8a089a277f417e1fc20fde7df2b5023a4c315b8"
     },
     {
       "path": "TypeScript-API-High-Level.Interface.VlaColumn.md",
-      "sha256": "4483d1460cf742649f70280a815d69bd250afbaab96dc292e709d046b889cf45"
+      "sha256": "c1d1269793fc9f38bf6e0d587590e6d97c6a6ef6284f0a8909fc8c26b4aa8932"
     },
     {
       "path": "TypeScript-API-High-Level.Namespace.dtypes.md",
-      "sha256": "52d26edcaa45081f9b8f8df5bbdb203fd7c527728235227281895de9d952fe77"
+      "sha256": "381c7a7d31a88237b48b4c9a6fbeb0329f129cb0f1f223b41723aa9e613e66a6"
     },
     {
       "path": "TypeScript-API-High-Level.Namespace.loader.md",
-      "sha256": "decaa9f74884e7dc6cdc135828c8588265b4db981423b621f96dd5e30a885804"
+      "sha256": "285f0c4dfcd2e092ed2afc044d063863832bdc0cc776c0a369938f6c66368e85"
     },
     {
       "path": "TypeScript-API-High-Level.TypeAlias.AnyHDU.md",
-      "sha256": "7a7ff52a89385f8a5fb3387d103f7a93c0a5943c4df777416bd55bbecbbbc3ea"
+      "sha256": "5cb5a226b6f00182c479d33eb04da61d47287404f95f284fa1e4e08f7d3129dc"
     },
     {
       "path": "TypeScript-API-High-Level.TypeAlias.ColumnArray.md",
-      "sha256": "d736d9534cf6a8c8c900a626b180141a4795ac0740f4b5b0d8f885461c39e726"
+      "sha256": "accc884e301c93c7ded9f9921da2b07deb0b1e076582d8f45d31b1f819969dcc"
     },
     {
       "path": "TypeScript-API-High-Level.TypeAlias.ColumnData.md",
-      "sha256": "a1793c0f03c8c58d2b9eb2ae23c11696128a9638463f7f56294546ff001cc6ca"
+      "sha256": "4d3ce78c40eb561cc27846952b6c6276866c74b937f349edf4f4a0278ff8df87"
     },
     {
       "path": "TypeScript-API-High-Level.TypeAlias.ColumnKind.md",
-      "sha256": "1f7d3a401e404e771132a590966fc056a9d4cd7824b746c1b861a878a23f3a13"
+      "sha256": "9499c8b8bf25f555a45a04a1c89e0961b0cf3d208fd78ea742498ee54f319325"
     },
     {
       "path": "TypeScript-API-High-Level.TypeAlias.ColumnShape.md",
-      "sha256": "0dfa727eba3167bc7cfe2156d05bf681d650c2de17ed6367c25fb5eb2c8b2b0c"
+      "sha256": "c696563f8b0a25169b3ab2f1e4d216fa641d650f25c88f923c439ab9ead181dc"
     },
     {
       "path": "TypeScript-API-High-Level.TypeAlias.ColumnValues.md",
-      "sha256": "6aac2526e23cb973b1c2feed016b8cba7c1510bbe81abf97ce931022266b50a6"
+      "sha256": "a61f818d4f160ae9ef063b10a322e43296776f1bf14055bdae862870e075f292"
     },
     {
       "path": "TypeScript-API-High-Level.TypeAlias.Dtype.md",
-      "sha256": "af4c9a080c9a3b0b31a920f742291fa159fc168cce972ac8c0d4f484be8388ee"
+      "sha256": "b9227e908887517bcdf6ebf7ac7c3a95533458f86b00e43095735d49c028808e"
     },
     {
       "path": "TypeScript-API-High-Level.TypeAlias.ElementOf.md",
-      "sha256": "4c457398ecb52b787d0e2e6fe2eeb9de66762088e0d02054a0143d2eadb2d101"
+      "sha256": "29cc89b42b5e9d9b33473741dd7710fe5b3cc40b2873ac9f916576c0b1a00126"
     },
     {
       "path": "TypeScript-API-High-Level.TypeAlias.HDUData.md",
-      "sha256": "b0ebde8a34e492e0a871f12d1fde075e984cc53d296137b84d5166339435196b"
+      "sha256": "fcfedf7ed651dbec3127f58ef70b482c3aebf331731f597ba9ef10a95d6e1378"
     },
     {
       "path": "TypeScript-API-High-Level.TypeAlias.HDUKind.md",
-      "sha256": "4eaa924efb18f8de3a4ea9cadaf2742c60c1232c43695cb1464e96ec30e23b7d"
+      "sha256": "30d1356f2d2f298571b135c3cbf50309aee042ea46a3367be2ec9bbfef02d1f2"
     },
     {
       "path": "TypeScript-API-High-Level.TypeAlias.HeaderValue.md",
-      "sha256": "272963b53b91f3870b6180cfb0225b1c69ff8f2e2f83d2fe20c35f72e41617c6"
+      "sha256": "01a8710e805597782f900361198ba618e4b0b2106c8cd3f4dfb532a552cb6bca"
     },
     {
       "path": "TypeScript-API-High-Level.TypeAlias.OpenMode.md",
-      "sha256": "d8dadd35d62c954740094dcd2d88375e0e7a330b86560477bc557772bf55e21f"
+      "sha256": "243bd7a1629d1e74ce6ffc36e44c0ff12f05c5beaba5ba09dad2f565ad4c0c74"
     },
     {
       "path": "TypeScript-API-High-Level.TypeAlias.Row.md",
-      "sha256": "70d1332715ba20da0f217e6488468fa5feac7f6cb519a9ac4deab069bfa84603"
+      "sha256": "1f4dff580864a14a096380ee3a5257c067a9933b2195d04414e52634f5fe6c4e"
     },
     {
       "path": "TypeScript-API-High-Level.TypeAlias.RowCell.md",
-      "sha256": "d8f6bc3acc7e807a1bde040dc2018886bbff993a9ac1f4be9ef83a18140d3d2d"
+      "sha256": "ea6689c21128f34d3bd8e1d640bbe99ab9c8fe517e3923e91b82932951687805"
     },
     {
       "path": "TypeScript-API-High-Level.TypeAlias.TypedArray.md",
-      "sha256": "9cc398dfa56a692b781eb6a1c42dafe0cd73bd2220641b45fe8c3bf8eabc3b79"
+      "sha256": "9e71d366e52f2e4b26a5255832df029d0a58ad43ccac69d9d9e5faa24d4e6b43"
     },
     {
       "path": "TypeScript-API-High-Level.dtypes.Function.allocDtype.md",
-      "sha256": "83df6f80875d4d2fdd03e762597f5c21b6a25dffb76ec0a89e50098cac5d90ce"
+      "sha256": "7b3355c7683ca0fc611b2856fa4e4cd0c2ade6f02c27628e302d2254de61a727"
     },
     {
       "path": "TypeScript-API-High-Level.dtypes.Function.binElemDtype.md",
-      "sha256": "e14bd8fa92bd53ff410be962e9af82ba926a5a4d673ac41d8404b5713f83dc83"
+      "sha256": "22038b607698a8326a6a9d8cdd201fe4d2f542ee3a299819d4d55c671d5c153e"
     },
     {
       "path": "TypeScript-API-High-Level.dtypes.Function.bitpixToDtype.md",
-      "sha256": "42d9a9e2e27297dea94feca52314e50b7b479785ccc8f9dca4ab58d0fc7e39e4"
+      "sha256": "8b4294cc61efcb47d229c32c4aad8457a9ec0336b9d66ae25e0bb7477a6e07f6"
     },
     {
       "path": "TypeScript-API-High-Level.dtypes.Function.dtypeOf.md",
-      "sha256": "a7f2d85aec56712d8112d9e77531bcbe7d848efc5482f4e85393e6df301a6691"
+      "sha256": "dceb9c4980f711a043a6c0733e0aca65240608db9963722c8e02bea8e0cacd8c"
     },
     {
       "path": "TypeScript-API-High-Level.dtypes.Function.dtypeToBitpix.md",
-      "sha256": "c10dde11fa27110132abdf8d2f68ae1addc208057a91b87bf7c9276862f21f62"
+      "sha256": "713c611948f4ee7fa65db545971813766ce5ce83ae64a763e16241e44c139efc"
     },
     {
       "path": "TypeScript-API-High-Level.dtypes.Function.isComplexDtype.md",
-      "sha256": "21bbf75a75fd4255e46bc229fe040590b938a51544c0391a06a662eec828e84b"
+      "sha256": "b2f504197d7f3786665009d2f47b56b8c4270d65dc815abe1275342e6828b9be"
     },
     {
       "path": "TypeScript-API-High-Level.dtypes.Function.isIntegerDtype.md",
-      "sha256": "4c9c786a8a74ecc2a64ea61f1933ec16397790241de9faf058ca1ebee5d81e89"
+      "sha256": "aef5d544bd42483e2d7568ba39bf36efb1011891b5d3c012e43faecf7d932db0"
     },
     {
       "path": "TypeScript-API-High-Level.dtypes.Function.isUnsignedDtype.md",
-      "sha256": "5897f9412581c912877ac3b099aa441626764634936b68f5c01813476748c486"
+      "sha256": "de6420bd2eec6b0bbac29360b00d1ca668976a572499dfa59bbfdaa59dc28466"
     },
     {
       "path": "TypeScript-API-High-Level.dtypes.Function.itemBytes.md",
-      "sha256": "55539b35171dbc86a137a4a7d88f70fb83ade9b56bbbfcd3fae7dd0df7a289d9"
+      "sha256": "9055e5fde4479816bd4f9ed7725353eceecd2fb54180ed5c2d576653c88f8c4e"
     },
     {
       "path": "TypeScript-API-High-Level.dtypes.Function.unsignedColDtype.md",
-      "sha256": "0ffd6f8ba5eb40e7c9a10390cda73397c87c28dca938a5381b260505aefe2190"
+      "sha256": "c457e2fc3c4fb29d26979503d5fb9faa618188160995204f615bab10c4185c00"
     },
     {
       "path": "TypeScript-API-High-Level.dtypes.Function.unsignedColTzero.md",
-      "sha256": "89165e0b813d0742c5a585b6cf9b21e86d4834ee90cfae38e29b2f78036cbd73"
+      "sha256": "7fb30d8ca5f388015cf4fe7cf6609c19085119f8a227830706bf78003526e6bc"
     },
     {
       "path": "TypeScript-API-High-Level.dtypes.Function.unsignedImgPlan.md",
-      "sha256": "d83433b70ee03aec002abd1f27fb84beebedc00ad9c3cbfeb35a28fba3381f5f"
+      "sha256": "2476c128f62c77602c405bcb32b9bcfa38f805bf9114b65cf5f46672b78cad7d"
     },
     {
       "path": "TypeScript-API-High-Level.dtypes.Function.usesBigInt.md",
-      "sha256": "c347dfb0e6bbbea36146956b77e93204b6cff4b6b6188313389561eb47ecebac"
+      "sha256": "417aff9292fbcd00841bb655778c19943d4d8b13f44543286c20121f01132a29"
     },
     {
       "path": "TypeScript-API-High-Level.dtypes.Function.zfCode.md",
-      "sha256": "240a0682f7a36319d1b19cfe59bd9fd4d3405c319f1dabbbbff8f7c21a610e02"
+      "sha256": "6cca6a6f677b2a03d7dc9b84360f4465dbe54bb1ba197cf56d7db746a236d734"
     },
     {
       "path": "TypeScript-API-High-Level.dtypes.Function.zfToDtype.md",
-      "sha256": "ea9fe1b38b3788e67ede96dddaaf6904f1bdb851d801204043f7e964046a8314"
+      "sha256": "993e7ff93d087c4e52ed4d18e58eeaa03259268c837a5ee011205411dceee1e3"
     },
     {
       "path": "TypeScript-API-High-Level.dtypes.Interface.UnsignedImgPlan.md",
-      "sha256": "a0485260a8fed934233aea7563144f4dfed85f6bfa7f082556c1242e8dc771d4"
+      "sha256": "02c58a4eef82c894078342cb4506135a4026b8723d0ca94c28095ce20d01092c"
     },
     {
       "path": "TypeScript-API-High-Level.dtypes.Variable.DTYPE_TO_TFORM.md",
-      "sha256": "fc63175cc4c2ce682742686fd2eaf883608104ad2401d1ce0727d043d03711fe"
+      "sha256": "6241ee6159037afb51a331e5db7078d64f8fe97e44c6ff63ee1a93a6f61aa17c"
     },
     {
       "path": "TypeScript-API-High-Level.dtypes.Variable.UNSIGNED_BZERO.md",
-      "sha256": "78922699be1f0ae66922256f7e8adcf54e76085703ce8ff5f691067f52023cb6"
+      "sha256": "f3d81d13e18ea0d1dc4236560a6c29b787d00d6adfd3340a02a7dc73347a3ce5"
     },
     {
       "path": "TypeScript-API-High-Level.dtypes.Variable.UNSIGNED_DTYPE.md",
-      "sha256": "89f635db195ff144dec1aa521ac13ebb3912d1e9a18e9e929f7a51e2aec263fc"
+      "sha256": "71a6262e7e756292859a98e19d18c719fcbe7bed3af4a6f8399aacb9473eff42"
     },
     {
       "path": "TypeScript-API-High-Level.dtypes.Variable.ZF_TO_TFORM.md",
-      "sha256": "83c6a36440ee3349aad5bd5ed4dbdbf632a85e58c99f4e096c5c112fc225d6a0"
+      "sha256": "07af425a61570e290adcbef0d45aa28f8442099350135df1b15699d602bc9b27"
     },
     {
       "path": "TypeScript-API-High-Level.loader.Function.findWasm.md",
-      "sha256": "87d9b4d37f24a07bf025995f97aa0e9f0eb5a6bd33fe93b7bfac30d31ea71360"
+      "sha256": "89897939ecc817d392baa95f773c1f9fcbf53993383c485aa819048568bfd06d"
     },
     {
       "path": "TypeScript-API-High-Level.loader.Function.wasmBytesSync.md",
-      "sha256": "0b2ead864ef594a0ccade597f81e8a1b36153531719443962bfc28839ca63ed1"
+      "sha256": "d8f89ca67fb89adb9b7a586530a0937e7b044ae2b9cda61aba55ff4cfd86cf08"
     },
     {
       "path": "TypeScript-API-High-Level.loader.Function.wasmSourceAsync.md",
-      "sha256": "3e8b93b5a766fe93d7f11ea4c0fe678bb8e78655935a9b6bdc859b56b2dbd439"
+      "sha256": "5be5716e986aa76084abde58f36c1cba140086b9c26149714c59e67d28c457f4"
     },
     {
       "path": "TypeScript-API-High-Level.md",
-      "sha256": "76ff860bca493a5312f0f1027ccbdb21e33ebf86fb0db853e7c8c928a42c9b53"
+      "sha256": "f0310be8aadfd4263877c5c8ad5494041d64e25df925c5d66d731e62d0c18e6d"
     },
     {
       "path": "TypeScript-API-Low-Level-Prototypes.md",
-      "sha256": "08614d42772d23025a83196adac8b4d17570a5cfacffb71f5b712928786ffa7b"
+      "sha256": "7b915195ab2957f4e97c278f8269c8a0fe79604758711334cab23a3f28be34f5"
     },
     {
       "path": "TypeScript-API-Low-Level.Function.check.md",
-      "sha256": "2c7ebeee80b0b54d799fb13fda9fa976e816132ce0b339494d0102c7b7f2dc97"
+      "sha256": "2cefdad9de8e662c055afd7109baa19f034df60f4f6eba94d78df4d8852bf84e"
     },
     {
       "path": "TypeScript-API-Low-Level.Function.decodeColInfo.md",
-      "sha256": "ab3ef66bdd4a00338ad448e54ba16239cc4a8c54751770fa5b65e99f57f109e5"
+      "sha256": "f5fbedb7eb986aba08272d43be53b5763a8c8c490e7448cab679b751443f5c8a"
     },
     {
       "path": "TypeScript-API-Low-Level.Function.decodeHeaderApplyResultV1.md",
-      "sha256": "ab0004655b7e3bd419e8733ce1a07b1692e1d81eafca4a205bc1d5745f6f6c50"
+      "sha256": "bae6dc5a9aae880feea30713b3ba1b56c88fdd2754e6e903dbefd3619b942170"
     },
     {
       "path": "TypeScript-API-Low-Level.Function.decodeHeaderEntriesV1.md",
-      "sha256": "cfaa5c445b6ca7347d19f38b50af1bd7c4518b54dfffbac8161a3cb2cf99c887"
+      "sha256": "582273d0d014846bf26c751afaf0b03d428e1f374b0be76bcd3e068b9fb1daea"
     },
     {
       "path": "TypeScript-API-Low-Level.Function.decodeHeaderEntryV1.md",
-      "sha256": "0cc787adc0689d693849eb4e0b1f5b2af61aca3f953d7a88f4925d83dbd9b053"
+      "sha256": "55f7e19dc79bdaec883fbde6e9511fcbbf3a41bbe7f1c94b09c6d96f68c3d3de"
     },
     {
       "path": "TypeScript-API-Low-Level.Function.decodeHeaderSnapshotInfoV1.md",
-      "sha256": "6950fbfd4738f4f9b0f924d05acc384edd7f3d764efdadf16e198c6e42314b6d"
+      "sha256": "63b1538a191f910159e646e520e8d1c76e18d7547084771979c097f726337ed4"
+    },
+    {
+      "path": "TypeScript-API-Low-Level.Function.effectiveOpenAlloc.md",
+      "sha256": "dde2e48e5402e8c3eddafef5645a92338b143aca5d532a897028226c21105688"
     },
     {
       "path": "TypeScript-API-Low-Level.Function.encodeHeaderApplyOptsV1.md",
-      "sha256": "4368cae3b740f0b6927c9e06b7320e2e64a2d121f6a8a8380f50d02a7e98536b"
+      "sha256": "d91cb05ade23549691dad51468fb3be63ee21a7379e5b5bb0943fb37d04cd34d"
     },
     {
       "path": "TypeScript-API-Low-Level.Function.encodeHeaderOpsV1.md",
-      "sha256": "b252769165af187565b7f1945e7a011ad873c809b22035276663bdc02c019d40"
+      "sha256": "c00882a89ddba75a00e65553e3bab8b5d024586bfeaffe59e2141007cb0e0b9b"
     },
     {
       "path": "TypeScript-API-Low-Level.Function.encodeOpenOpts.md",
-      "sha256": "c6a5d65ec4f6a45750d43b4b5e952f699ca5000fb4d837ef61f9f951902a4b44"
+      "sha256": "516aacb1bb8d816cdfe089d16efd4ec64052517d173e57b2d72bfc7ed417f2fa"
     },
     {
       "path": "TypeScript-API-Low-Level.Function.encodeScaling.md",
-      "sha256": "eb545d5f5147a49b4800bd4b5e905865304d63c8d26c0f0bfa4f7201860ff6ab"
+      "sha256": "7d0d4317eaeada75866211ea7cff0e7c4ffa9e24496b171af9b58ef58c7c623d"
     },
     {
       "path": "TypeScript-API-Low-Level.Function.isReady.md",
-      "sha256": "952ae33fb50a06454f3caca7cc637ee73f2f269a8c65590d43c4bd93f74725f7"
+      "sha256": "267204370929779666ca97d8f40302b6f47adf07ae6a2f9b9123251d58ea3939"
     },
     {
       "path": "TypeScript-API-Low-Level.Function.lastErrorMessage.md",
-      "sha256": "1fa78c8d5896e1c55ce0adbf1a9c788cb348d268081685402958886e337e7d9f"
+      "sha256": "0e41566e933bfb824daf132d3337e9f65532d8acc23a13ee63dadbcfb63b1037"
     },
     {
       "path": "TypeScript-API-Low-Level.Function.longArray.md",
-      "sha256": "bf7a588f46c2a0851491b37ade1959cd9d1443d6652a1c7791404b4aef58df08"
+      "sha256": "aed942551ee516492891dbae95050291f3413f1f27f94a88cba822db355f2ffc"
     },
     {
       "path": "TypeScript-API-Low-Level.Function.newColInfoBuf.md",
-      "sha256": "247c3ad29ce2287d1b0af36a38d298c97eae5f0d57181ed86a14673cb14179f6"
+      "sha256": "a3f1bf772b2c0a76a30afa79634b2125820ab359a5ea2fe9e9b3699169e0d6d9"
     },
     {
       "path": "TypeScript-API-Low-Level.Function.newHeaderApplyResultV1Buf.md",
-      "sha256": "4fc4087e228930165f3ead738a8ee77914c9b941f788821c9be6944bc9dcef1f"
+      "sha256": "81015e687cb998e8bb722b09b3f74dd7998e31371481ee824e4e2b990c15200f"
     },
     {
       "path": "TypeScript-API-Low-Level.Function.newHeaderSnapshotInfoV1Buf.md",
-      "sha256": "1be6149d95c7c4e46891c42d8a456e9a2777d4bc32e5c084ebe4415dfcef8c27"
+      "sha256": "af5e2912b4cd40943c4a1263e78b0e4eb23e4393fb903f07c59f29cf5843199b"
     },
     {
       "path": "TypeScript-API-Low-Level.Function.newLongArray.md",
-      "sha256": "211e20d4ffaba0167e6049f0586dddb6116f2a97e249b31caeaf4b07e90ca52a"
+      "sha256": "59a60a0c0fac410779e89829774eecda2f1a3f9a8869881c09faeb220f025d3c"
     },
     {
       "path": "TypeScript-API-Low-Level.Function.outF64.md",
-      "sha256": "88e43ac8a545dc8e69d2d8c2267f8db10f912b800740b0e68b58a98c03ca2994"
+      "sha256": "29f0e9d87f59c4557d9a9c58f994794027e401c3ac1b52ffd8859a324f67330c"
     },
     {
       "path": "TypeScript-API-Low-Level.Function.outI32.md",
-      "sha256": "fb9769c6c65b28904c81f03394a062fb5910ffc42376c41c708d8de7ba87518c"
+      "sha256": "2cbf915a04eab7a5c0484b07d3aa4a2bcae9488626aa6c76e7c580386bf9c590"
     },
     {
       "path": "TypeScript-API-Low-Level.Function.outI64.md",
-      "sha256": "26e2ac1f31246826261460dedf14d00bf4f154c17133ddd46024928d1fa45571"
+      "sha256": "f0b4cebae88e9d51b124753dc8c6bd72c19540648f77f75ebabb3a7c07b9d386"
     },
     {
       "path": "TypeScript-API-Low-Level.Function.outU64.md",
-      "sha256": "a1ae5e61e3afb046a187b1c9276d5396ba82ddc2cd44411e3558a1742a247e22"
+      "sha256": "63c1a8444b165f8d0268690ef12b98c9bbf22707154403d8d4a46636a320e28e"
     },
     {
       "path": "TypeScript-API-Low-Level.Function.readLongAt.md",
-      "sha256": "88b1ea965dfdcaed75883e7f6cbe3de2e773873cab9af2eb26145efcde9bb206"
+      "sha256": "f77d05c9fb8a56e5c9058f09c7c252e3fc114f42d21845d5432e0770709994e1"
     },
     {
       "path": "TypeScript-API-Low-Level.Function.ready.md",
-      "sha256": "1594f14a23c85587b017f98623c9c451ad25587111c8e673f83b5f7956b33358"
+      "sha256": "04cabfc11b3a36022a4af1af69444753e216ab7a85de95d2a69c41d4a653c430"
     },
     {
       "path": "TypeScript-API-Low-Level.Function.version.md",
-      "sha256": "dcc5de4ea94b52a2223dc24e92daef4c85e779107e9eb98868e04bfe777c9c7e"
+      "sha256": "56ee0908bbd783bfe4ee519fce1b8b907f2cabab514846a3588017986f6aec8c"
     },
     {
       "path": "TypeScript-API-Low-Level.Interface.ColInfo.md",
-      "sha256": "c0b3c2a283f18e0865aba57784ab6b17492b77ac4f4cbe6156c1f0112c8f49f6"
+      "sha256": "2c84ef767042dce7f13ccfdb283c9fff94904a3f52b61ef0bee26f5d7786d2f0"
     },
     {
       "path": "TypeScript-API-Low-Level.Interface.HeaderApplyOptsV1.md",
-      "sha256": "9c5ef31ece53c808de1a1206717dc3ba0c781e259c200cf9ac3f244d134d5b64"
+      "sha256": "a4368221a9d99130aa8f106dcf24259f40f70ec7c65870254e6a955b1f02ba6b"
     },
     {
       "path": "TypeScript-API-Low-Level.Interface.HeaderApplyResultV1.md",
-      "sha256": "6862547699d9db246d58f96f89f1ef737b2b4ffc57943bd20c57cb499a3bc3c3"
+      "sha256": "d194b450e06d4c7670583dac56f9556283618b927bbadcd4a29bb910b8f353bd"
     },
     {
       "path": "TypeScript-API-Low-Level.Interface.HeaderEntryV1.md",
-      "sha256": "221289dde7ae7683f78cecd0e7a5d1a8e55e39086715f30027ce910b991134ca"
+      "sha256": "488281f14ab4f1bb86c9e25bae8cac9004f003185f9ce189a4b79605d07da7b0"
     },
     {
       "path": "TypeScript-API-Low-Level.Interface.HeaderOpV1.md",
-      "sha256": "dd165ebc102abb4112ff9e484bbf81b7fe040dc8c1d4b396a225c4feaa423f01"
+      "sha256": "c4bd1081f8b7d7d4b6c7337863a60d34eaeb4cc23473b84d516e923e5a758c85"
     },
     {
       "path": "TypeScript-API-Low-Level.Interface.HeaderSnapshotInfoV1.md",
-      "sha256": "02fb86b9499fafc57864821c182d605b12a1a0db0168ac0954cb9d85afb95c2e"
+      "sha256": "817ea2c4cd05106e9e4d208b86e9d46ae89c110377a5e175fadb014b5399d8e5"
     },
     {
       "path": "TypeScript-API-Low-Level.Interface.OpenOptions.md",
-      "sha256": "3c1f31d52a0949b41cd5376d529160f74e5bd7b25de970cf90b06198dd4ab589"
+      "sha256": "59d32a5301c48271a0eb8624c3ff80aad75d35926402fff8a9dd8696f54c44ea"
     },
     {
       "path": "TypeScript-API-Low-Level.Interface.ReadyOptions.md",
-      "sha256": "5d230308f6bb22967115223effd571a48970f04cbd47658dc448a19a34b67e35"
+      "sha256": "4f5742bd8cce432afb5422eca62e2c3f04f301b8803f05e26c8bff9183da36cc"
     },
     {
       "path": "TypeScript-API-Low-Level.Interface.Scaling.md",
-      "sha256": "7252ab513583ecf3b9ca038dc56253ef6b7dbfc693faa40e07c9f197b8b50173"
+      "sha256": "8cf5dd9e48fa21901c831a4b20e3a421f06cc74ae4cc5854438aaa19caf4fab2"
     },
     {
       "path": "TypeScript-API-Low-Level.TypeAlias.LongArray.md",
-      "sha256": "3410f64f5a47c1ef483047c0b8cf8ad83548f9f821953e73f87268ab8dc74b8b"
+      "sha256": "7288304e85d635075e5833ca0676a34fbcbac072a2a6868c4e61d6e3bab58757"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ASCII_TBL.md",
-      "sha256": "d0dd719485cb20321d0324942ab78bf83e4f6f9684c3badc8b38bfb21104cdb7"
+      "sha256": "b28c34015acf91a69d0af8cc440d7b8cb9292013045bca749db2744f5163c2ad"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.BINARY_TBL.md",
-      "sha256": "b51abf1f43ac4ceaab195d14f84b3733e55a32b42c5c0333295ceb816fc1321f"
+      "sha256": "445bf7ecb1df941d548438f57f4b6a6bd8b48cc6479478a022126f2863f8416c"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.CREATE.md",
-      "sha256": "03f81c3dd515d79e84c6dcb32cae1f2afd44dbb3102c1153b7de96e7bab7a707"
+      "sha256": "8c8b839c7d5bb6bc38cd00383ca16e43340367723a41abcd04aa3112cc193ad3"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.HDU_ASCII_TABLE.md",
-      "sha256": "fd1cdcfd2fd4b3de8325e5df1492fdf5376030806e8e94a32e17335f3bc7fe4a"
+      "sha256": "b4487ab04d54b3dd574fc77a9863c7c04fada526b061ef3ffddb015ef5d4d6e1"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.HDU_BINARY_TABLE.md",
-      "sha256": "dc7ef822b8d2410fb52652c4850e8a4f70d56622228679fbc215d9423cd38018"
+      "sha256": "781da8da69ce42348e6f1b26e367824f477d67c3d766e77a9d79d85a4629e3f2"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.HDU_IMAGE.md",
-      "sha256": "e40cfbb6a9c2aa7a98199e777a0b4d96f55e41cc2680f482728c4400f6bc9d91"
+      "sha256": "8694798243ebe0d2ecdf10f1d5e6ac4458a6e4384a5f9014864658c027be7a3e"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.HDU_PRIMARY.md",
-      "sha256": "8bc3ffca1063f573bf82104582c694d4f056c8b1e5a47e1ec90a085ac6ba948a"
+      "sha256": "e90675135c25b272f60db199d7b4b6b10be920cf29c83de9cdc960f10b31ac3b"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.HDU_RANDOM_GROUPS.md",
-      "sha256": "e8dafceacc33ef0e04450019899be5e92235c080331da7253582130a119bd173"
+      "sha256": "d95d6355c030280ebc7f32a0fe9e868a8bc4d1a1a9ca29c418d4df9a1cc44e97"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.HEADER_APPLY_OPTS_V1_SIZE.md",
-      "sha256": "dc712023ea867ba88b63cdeb2efd4fdeb4d22e61efb98bde1c413f173d76d5be"
+      "sha256": "f35b3acb5c24926b766966bc2a799f8f1918c4fb02cc0fdea1a706d59246c8d6"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.HEADER_APPLY_RESULT_V1_SIZE.md",
-      "sha256": "e33d828a73c91c4bc5f14de3e58464ea7640a8e5ff471045022598943e9024e7"
+      "sha256": "f84b8a18daa3602294009cd018baeeb3a1713826b0e2bafa23a3d6374c6b7d11"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.HEADER_ENTRY_V1_SIZE.md",
-      "sha256": "7f1a55d1d291fa979b5626093aa06fbad4892cf006ce64251e019c59243d2e6b"
+      "sha256": "770576548818010ccaf13151bc7cd2f8b716d725fb8c61810d0f3f7791e12f15"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.HEADER_OP_V1_SIZE.md",
-      "sha256": "dc6efefd4cb80ffa49ecb1605132ad5a6711d0e8d03631d96eb34ed6de03acde"
+      "sha256": "3429488e6c7319ba3ad1c013efc8973b4be4ed4ddb8c97e8367d5a0abaaf5906"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.HEADER_SNAPSHOT_INFO_V1_SIZE.md",
-      "sha256": "f2e2e0b4787e26088f97a48af6ba8e1a8b59f79468af938a160bb13fe5e481d2"
+      "sha256": "e8711420792636a1cfe5fcbe6d2460028f87e0090d579baedbad07d02cbaad29"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.LONG_BYTES.md",
-      "sha256": "97f2db563fc0351b2b445570a6e0e4db45395f80b14c2f6ea7d70c43e504cdf3"
+      "sha256": "3c7998920cb0512d793b6a93e2c989a405167f19a12509c59765694b5a567bd8"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.PROTOS.md",
-      "sha256": "7361fbf61478a810fe753d68ba4c1db7a5f6eeadfc924206b445c5d564876ca1"
+      "sha256": "46e76072e63a50bab1ef134713a81dcd7192108d503619b2c08dfbf4a681d927"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.READONLY.md",
-      "sha256": "41ab52136ced6d86e5f600226843cc48f81c2a3833ce36eb39dbdca0d490a318"
+      "sha256": "8baf847a31b26dcb1f5264cd2a49504e0fe9924356fead55f9526257dee76bfc"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.READWRITE.md",
-      "sha256": "0592346676638078c18a4565698686fdd042e2b57c21e380799a32cc5a9bdd50"
+      "sha256": "6f3ad9da610134aa815695fe16526c962fb8d98270e092e59891860f335321df"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.VERSION.md",
-      "sha256": "f8dfa0481faa05a9d08564d98b5089bda5a39e3ed67d5ff3f47b8c4ef2b3971d"
+      "sha256": "89f5f00ea09d6978e0397f96ef5d6dfda8c3cae3a82fe8ac35a5ccd7e0104209"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_BIT.md",
-      "sha256": "6910b904e67f8f2a5ba5fd5c8044e4572db17e29e4b29d175ac143de50630102"
+      "sha256": "7e10381900a0dc9079c3b08e4becc8750ddb92206d431e099e9cd6922b2b9e36"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_BOOL.md",
-      "sha256": "e73fb687b40f6be27d2e3c2dc3984cb09b8d424578475258d63476a383c0c903"
+      "sha256": "075b6d86ce71d9bebcad9424d1deffa739fdf732490b6d84577a01c8d7f214c0"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_COMPLEX128.md",
-      "sha256": "9314760fa6f22e208d8919b4fb3c3e520a8618ed76e60c157e6b5315ba5f5428"
+      "sha256": "d94f774f64ae6d1ec97acf3c00b010372d60d999ca9b6c2c01c37f03dc4c1815"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_COMPLEX64.md",
-      "sha256": "13bce38f94ea6770b806137afae9dcba24e836b1a1f6123c94d1834cc3b3d95e"
+      "sha256": "ad6a2fbc4cf7e49b422527c95080fac5cc337983bf8cd43a54ba0a08a19455c9"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_FLOAT32.md",
-      "sha256": "e16e654a97655869e7252499cad00d462c3d4e56e6b3152c2e271b069bf471f5"
+      "sha256": "07ca53c0555f4aff2d3a65ffcc131622d2724df5f073505419134aa55a5d15bc"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_FLOAT64.md",
-      "sha256": "6b6bd84fd5c40d3934adcc4ee7afc805f558f92ce6c8662e170e9602db28ab12"
+      "sha256": "3f7e1b5295e0f87697cc54a0c5f5108fa8b8299f6431fb8751e9fa015b38c820"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_APPLY_CHECK_REVISION.md",
-      "sha256": "13d70f4b76d3167cce56fc7d71cb9251a591635aa0664ea6787caa43f76b4277"
+      "sha256": "1a6cae99d09f51e7df69ba00e6f0036ac1b8296fb85ea9e27e5b71e2887a8387"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_ENTRY_BLANK.md",
-      "sha256": "b96f4789187172f07f08f65e4806b29e56f386c64839c7b0f3962def47e80944"
+      "sha256": "7cf21cd3e537576a5e4cfd3675fc0e75a8ee591183a8992e661aeded44ca0f22"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_ENTRY_COMMENTARY.md",
-      "sha256": "3c34340f55a0ee4ea37185cca6289479da6f044de87c9b2aaf2bb05a9aba41d5"
+      "sha256": "3be8586fe02c27c9f2245cd83b423c3325f904a99f542e3fdbef084d81ec40d7"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_ENTRY_CONTINUED.md",
-      "sha256": "204f6b59e92af2cbdee43935cff8ae3e7416d0959726370cc7fae07f3e3a0ab1"
+      "sha256": "e7cf502bd7dcc84e1eda4699c57888b415be58f9f2469ff9dee081d81789cbaa"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_ENTRY_HIERARCH.md",
-      "sha256": "c53d1973e225fde39c10f5628b1c631c334efdfbadc12fa5ee93e2055e4de386"
+      "sha256": "941b937fed84b394d22fb009ee69267004322e75392cb7e48cba22ec629e0a0d"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_ENTRY_MALFORMED.md",
-      "sha256": "ff2569bdf62676f5baa7c967f0cf74d7fb485a2e4935f5a51cafc721d0f669bc"
+      "sha256": "2d61a5bf48331706cd4c794d1f9f30890a860852d935ffa4709eba92fdf194c0"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_ENTRY_OTHER.md",
-      "sha256": "5ed8bac7b41b71fdc1424f816702211f4ae00704b5efbb2df8f5e1b3e26872d9"
+      "sha256": "8eb145d383aa5f8ca20db0bdd0eaf7ffdec6c26b1e9a4c896365abe6056ef9c8"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_ENTRY_VALUE.md",
-      "sha256": "b7327111fcc2d7bbc1f39002b37711584d72b192a028776356508506f602de45"
+      "sha256": "d2d83fe063a592e95a4c0470ee8af628fad9039e6ba8b6c8db5ef97dd4b29fcf"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_OP_APPEND_COMMENTARY.md",
-      "sha256": "009d194e161477e467a176c27e33ca1b71eae419b43c33dc6c8cca0be13e5931"
+      "sha256": "5fdc506fca88416bafc54bc31c6ec837b82dafe74a37bf31fd7166938c8771c7"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_OP_APPEND_RAW_RUN.md",
-      "sha256": "d181d0994078e572c1068207923d5d01f5272f5e4a44769f4bc525ba1a74c854"
+      "sha256": "a464d82e9d7e79651f359bee4bd0029a353b7d083f7e10f423c84e52824acadb"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_OP_COMMENT_PRESENT.md",
-      "sha256": "73eff6dc876c1a14e8fd33e961ff2c357a3e8ef944bd0a6261a33b6fcd1d6702"
+      "sha256": "5fb64836685b1691041242b79a7f56747832fbe40b70a7ad24c6b6dca1176337"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_OP_DELETE_ALL.md",
-      "sha256": "19eeb7bfc1d5d563c98bb725cf3e4a9b16130bd07981e005910497f907b06e86"
+      "sha256": "51766118758019faa3abe586a1016c26127d45677a12c73ab197b2045aad0bf6"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_OP_DELETE_FIRST.md",
-      "sha256": "0179d6ca5d866b8c7ce228608cd900f18b2389ed3379add613358952bb41f705"
+      "sha256": "eb622e92289a86e23ce94311d276e6738b60b0e623d8f27c0c2e9e288a43d462"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_OP_FORCE_HIERARCH.md",
-      "sha256": "1eeb3d1d3671ae83eeb26c489fc112aa504862421b1dbc22ab2ccd93e3f38c38"
+      "sha256": "14fc5beeaf1efaaad6ab6c1e1c3ee449d92cd94f140cd23a56bcbfbd7aadb02c"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_OP_INSERT_RAW_RUN.md",
-      "sha256": "f3bc148319b71d5f868030bb88ad66a1f02541c3751f8785f055b07c261c9ffc"
+      "sha256": "89d9edbcafb6a5d0a1ea287129f104aa64bb0c4ce9e7c39e189dc3d618ca2771"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_OP_RENAME.md",
-      "sha256": "729e12e5a8e8a31c058acf27d9158aa7f383c5ee6a9e476973fe75c62b8a2079"
+      "sha256": "9bec32143f413745f7b990b36ad9e7eaa44d0040ab37b6d359f69a7060534cc5"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_OP_RESERVE_BLANKS.md",
-      "sha256": "625cb15587e0a072e1a2b9304d7cdbbeb2bbba121a0c52c8b153b6ec84557c75"
+      "sha256": "62ec47e53299d1edb418e6e359ec2272c468b5ed2323d36bf860021a0f96e0db"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_OP_STRICT.md",
-      "sha256": "244b97b87c0ca762c3345a4e3ede10a1ad8e91fa768ab38d2234af0042707273"
+      "sha256": "2f234d9b5bb422e95ee23848fca07a15f63306ddf23f860a6ac1d418ff1cee28"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_OP_UPSERT.md",
-      "sha256": "5a4ddeb52d6e27ab5c7670316a408904b341b93691e46da08860e39944ed1cd5"
+      "sha256": "de805c0ddf3315fe20c9f665d2ef7c1584a5fd4f49c9e10dca0cffd2d38c4411"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_SNAPSHOT_INCLUDE_RAW.md",
-      "sha256": "0eaaf036e74b8a37f55c87cadca4511225b78ef7413b9f1e218e8b5c2290cd6d"
+      "sha256": "8352870902bc9b900510b8704a7d30b2e633537efe43a901acba9044fb9c3d23"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_VALUE_FLOAT64.md",
-      "sha256": "9b03fefaa1e40dbc66ed31d624010a91d2571d2a2ea7024e1853d59a7c183483"
+      "sha256": "e5ef79f5c17eca47d6e25cb4c2b061f392b9b4bf96e3392a611828c49eca6182"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_VALUE_INT64.md",
-      "sha256": "cb1e0f0c60c101df0f0c2bde4dfdd61c83afb8ae9a25a68d1a848d243134d0aa"
+      "sha256": "af243d7725f6d77c6219e9ca957ff05cd31bf86a094d0a0fecdd25eccf788e07"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_VALUE_INTEGER_TEXT.md",
-      "sha256": "f2c0108dffb03067d4a701dd014470eba39a06d4a60003d85c4693a237700293"
+      "sha256": "e7344b6f19cdeddeceeca31d5c4ccc35d96a0f8b76768ee9f0e35ceb0464c0e2"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_VALUE_LOGICAL.md",
-      "sha256": "420721e1170cd5b761defbdbbfd0ea111916200c9c06ccc3a7e18d9a8a91c541"
+      "sha256": "206a8ed2aaaef0ce3c53f6ce3b64ab756f3c7be5e42ac7148054c6f2b227cee0"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_VALUE_NONE.md",
-      "sha256": "0f17d59964eb61f829f4ffcd27609ae16252f4f4c981d6443b92b3e59b3e97b3"
+      "sha256": "144fc244d236daf8ab079c38b8b086d92a8781bdb9e28fd167e095fda90aefb6"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_VALUE_RAW_TOKEN.md",
-      "sha256": "c0357fe8511bdcb29d91eb6c6d5bdc9cf99e43bdab6eafddc1cfb27fc6ef2ae0"
+      "sha256": "e6e00e38c203365965addd4a7e04f9489adac459632812b035f1ae6122ddb6a5"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_VALUE_STRING.md",
-      "sha256": "80a0a0456d3f5ab64b747789ae51cef308fed0cfdd6829fb222daca257ad3838"
+      "sha256": "cba3b6189fa5e6e59af8dc3ad741d4f7bfef8776626c70cc18dead10ff23e714"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_HEADER_VALUE_UNDEFINED.md",
-      "sha256": "b7d16c05639a5593371ae978af6a9bfd917df687ea2643e92f69932a62f9e737"
+      "sha256": "be64be669509e16eeb3b5f64c599052d029ff009a64b0eff8d4fb3e928af3eb5"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_INT16.md",
-      "sha256": "29124bbcf6ed8cc157b99706363f5ce259cf79f1128b6a84521245bdd4124bc4"
+      "sha256": "7b6347fc3dd254bc243adef0db0aa43a1afcbf9d3cbd8f4abb9911a64b9a8fe4"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_INT32.md",
-      "sha256": "011e9fa3a20aff33e5729f63164332eebaf1fb39951a7a00c0594bb14595f129"
+      "sha256": "4df2ccf8862d7f8f5ced5c38b2416ed14906508144312e519912b2d5591f84a6"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_INT64.md",
-      "sha256": "11bf75c39b817f140e293f96f018897dd4368ebab0e00901142d1bdd7fd08c18"
+      "sha256": "01bec182478ab614120a6c9226ddf08ea6ac1b45d586818a32cd4f5b3cbd7029"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_INT8.md",
-      "sha256": "d27b3f17e67aefbf2bc00302dabcba5157844965f12f2b77cb8a065ec9bc2959"
+      "sha256": "8ffa416f31495047113c825fbe75db3f8455ac5089bd5a44e8262b1f37946b85"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_STRING.md",
-      "sha256": "06200ed49da7998e8fdc431791617f3a593a0e3a904a272048c05471a88ab6ad"
+      "sha256": "8f625cc0acd25f62c8d874441fa72b8d7e6664e6c45f455c3ad19837b7d884f8"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_UINT16.md",
-      "sha256": "397ba6f27772e9cd19baf960dbcf499dd2eef43321b1cd8457e107c659410484"
+      "sha256": "eea4434714edf8ab4cbe951516114f8909da948f76afaf473de9f3532e94af08"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_UINT32.md",
-      "sha256": "1a1cb28677860f48eaf8d7a5b697f52a5548f5e8b9b1e2e7a9038f3777ec0383"
+      "sha256": "4cd96b8aa22d67bd92be035fe0f1a6c45d14f95f3fdea9975496378c26cdb9f1"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_UINT64.md",
-      "sha256": "0d9a3f045aa3625f27f6052306309b61405e5934526347e79801a655f8384923"
+      "sha256": "62693031f5c7b63108e55004e660825e5ee1310c640482528f4fad478870fbf9"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.ZF_UINT8.md",
-      "sha256": "597c3e60f7d5f53bd41fc394d4859dbb6e5b93363357d567305b765983b68a3e"
+      "sha256": "6e4eeb79c1a6ba4ace6e44821114702756cb21282b5642dbefd2b0b14716be2e"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.lib.md",
-      "sha256": "7476e098dbb80f16bccfe145da39298a01fdda712e36cba01b1428ddf3304751"
+      "sha256": "113891409ffff03d5cbd2d71c5886219c1b7c6f224b6d48d871bf36bea9b9b7b"
     },
     {
       "path": "TypeScript-API-Low-Level.Variable.native.md",
-      "sha256": "707c2226aa9a4a2c9c6933381c5cd2bf6009a29878540b7da02aca91836b9ba2"
+      "sha256": "71928dc5e75700d570a21acc1c1c0ac5d64a924dfb3ebeb7a7a5153d814c511c"
     },
     {
       "path": "TypeScript-API-Low-Level.md",
-      "sha256": "a9d53c4f24f7a60d6a24e677c898057c58c0b60e2ea4b426c242fddd24895fe1"
+      "sha256": "fdb45e2d8f8a6f4d8124dcd98a3dae1e184fc5f9739fdbc35c3aa543fa571619"
     },
     {
       "path": "TypeScript-API.md",
-      "sha256": "bcbda2c533f3d039d34bc1bd074b80f64591868e4fea3b1d63871469bd06ad44"
+      "sha256": "ee20ae70301df68c723e8c8247479d172f83aa65d54c76586ba1f3cb138832f9"
     },
     {
       "path": "Zig-API.md",
-      "sha256": "b02c34c480a6c58be9a9b9196719fa7d02b4d3f18e352f881a311bd7d58bd8ce"
+      "sha256": "1c57ffa06263d68b80ac786cefce9802a296417846d8481888c4b8f915900155"
     },
     {
       "path": "_Footer.md",
-      "sha256": "f00e2536b4a214d95ecd3788049ba0fa27469395fb34e9ceed2f68bc42ff32d3"
+      "sha256": "62ca03e008a280371d89ce27f6ad82d13ba721fba9636a1ee851e3b9bfdc3c2b"
     },
     {
       "path": "_Sidebar.md",
-      "sha256": "73da71d190f5b7aad9d98c09ae152dc15b85f2467c249abb99ef7e84b16bf441"
+      "sha256": "046e3cfdda2a3d308ac52579f61032d6a21d7678b383292e5e05c063dbb694de"
     }
   ],
   "languageSymbolCounts": {
-    "python": 374,
-    "typescript": 663,
-    "zig": 1356
+    "python": 379,
+    "typescript": 669,
+    "zig": 1364
   },
   "repository": "anhydrous99/zigfitsio",
   "schemaVersion": 1,
-  "sha": "b2b9158dc8de16be3d8ff0d10f016ae3b02fae74",
-  "tag": "v0.1.6",
+  "sha": "adb3d10bbf8f152634d91db99e66fa14b8cc149a",
+  "tag": "v0.2.0",
   "tools": {
     "pythonRendererSchema": 1,
     "typedoc": "0.28.20",
-    "zig": "0.16.0"
+    "zig": "0.17.0"
   },
-  "version": "0.1.6"
+  "version": "0.2.0"
 }

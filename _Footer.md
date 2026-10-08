@@ -1,3 +1,3 @@
-<!-- zigfitsio-api-reference: tag=v0.1.6 sha=b2b9158dc8de16be3d8ff0d10f016ae3b02fae74; do not edit -->
+<!-- zigfitsio-api-reference: tag=v0.2.0 sha=adb3d10bbf8f152634d91db99e66fa14b8cc149a; do not edit -->
 
-zigfitsio 0.1.6 · `v0.1.6` · `b2b9158dc8de16be3d8ff0d10f016ae3b02fae74` · generated API reference
+zigfitsio 0.2.0 · `v0.2.0` · `adb3d10bbf8f152634d91db99e66fa14b8cc149a` · generated API reference
